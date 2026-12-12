@@ -1,0 +1,390 @@
+[00:02] 停停停丑死了！  ||  Stopstop stop,thatsnotelegant！
+[00:03] 你会吃披萨吗？  ||  You knownothing about eating pizza!
+[00:04] 你把它这个边这么一卷  ||  Youjust need rollup theedge likethis
+[00:06] 它不就坚挺了吗？  ||  And it's sturdy now!
+[00:08] 竟有如此秘籍？！！  ||  What a sorcery!
+[00:09] 你到底是谁？  ||  Who are you exactly?
+[00:10] 在下不才  ||  Thinehumble
+[00:11] 数子生子高老师
+[00:13] 啊谢谢王老师  ||  Oh thank you Mr. Prince
+[00:14] 什么王老师  ||  What Mr. Prince?!
+[00:15] 我是数学王子！  ||  I'm thePrince of math!
+[00:17] 高斯！  ||  Gauss!
+[00:20] 虽然高斯本人很可能没见过披萨  ||  ThoughGauss himself probably never sawpizza
+[00:22] 也不会自称数学王子啦  ||  anddefinitelywouldn'tcall himself Math Prince
+[00:24] 但他绝对会很喜欢这种吃披萨的手法  ||  But hewould absolutely love thispizza-eating technique
+[00:27] 一块扇形的披萨  ||  Afan-shaped slice of pizza
+[00:29] 本来软软的  ||  originally allfloppy
+[00:31] 为什么让它这条边卷卷的  ||  Why does curling up this edge
+[00:33] 突然它就硬硬的了呢  ||  suddenly make it allstiff?
+[00:35] 这个问题看着有点蠢  ||  Thisquestion seems kind of silly
+[00:37] 但它背后  ||  But behind it
+[00:38] 是高斯一生最骄傲的数学成果之一  ||  isoneofGauss'sproudest achievements
+[00:41] 高斯绝妙定理
+[00:41] 向斯绝妙足理
+[00:43] 高斯绝妙定理  ||  Theorema Egregium
+[00:45] 名字就很绝  ||  The name itself is Amazing
+[00:46] 但其实它只告诉了你一件很简单的事  ||  But actually itjust tells you one simple thing
+[00:58] 你永远展不平一块橘子皮  ||  You can neverflatten outanorangepeel
+[01:01] 什么？？？  ||  What?C
+[01:01] 你说你不信？！  ||  You don't believe me?
+[01:03] 来我们剥一个橘子  ||  Come on,et's peelanrange
+[01:04] 先从最大块的半个橘子皮开始  ||  Startingwith thebiggestpiece-half the orangepeel
+[01:07] 它是弧形的  ||  It'scurved
+[01:08] 如果我想把它压平  ||  IfItryto flatten it out
+[01:10] 不出意外  ||  no surprise here
+[01:10] 它很快就裂开了  ||  it cracksopenpretty quick
+[01:12] 但裂开的橘子皮  ||  But is this cracked orange peel
+[01:13] 就是平铺在桌子上的吗？  ||  actually lying flaton the table?
+[01:15] 我们仔细凌近看  ||  Let'stake a closer look
+[01:16] 这块橘子皮其实还是凸出来的  ||  This orangepeel is still bulging out!
+[01:20] 你再怎么剥小块儿  ||  Nomatter how small you peel it
+[01:21] 弯曲的橘子皮永远是弯的  ||  Curvedorangepeel stayscurved forever
+[01:23] 它永远不可能贴合地平铺在桌子上  ||  Itcanneverliecompletelyflaton thetable
+[01:27] 剥鸡蛋就更明显了  ||  Peeling an egg makesit even more obvious
+[01:28] 即使把蛋壳压得碎碎的  ||  Evenif you crushtheshelltobits
+[01:30] 但每块小碎片还是翘翘的  ||  eachtinyfragment stillcurvesup
+[01:32] 依旧不可能平铺在桌子上  ||  still impossibletolayflatonthetable
+[01:34] 有的观众可能会说  ||  Someviewersmight say
+[01:36] 这不是废话吗？！  ||  Well,that'sobvious!
+[01:37] 橘子皮和蛋壳都是三维立体的东西  ||  Orangepeels and eggshellsare3Dobjects
+[01:40] 你非要把它们变成二维平面的  ||  You'reforcing themtobecome 2Dplanes
+[01:41] 一波降维打击  ||  That'sdimensional destruction!
+[01:42] 怎么可能不裂开呢  ||  Of course they're gonna crack！
+[01:44] 但其实不是  ||  Butactually,thatsnottrue.
+[01:46] 即使是立体的曲面  ||  Even3D curved surfaces
+[01:47] 也有能展成平面的  ||  Can sometimesbe flattened out
+[01:49] 比如....  ||  Like...
+[01:50] 这是一卷纸！  ||  This is aroll of paper!
+[01:51] 它是立体的圆柱  ||  It's a 3Dcylinder
+[01:53] 把它滚出去  ||  Roll it out
+[01:55] 这些纸就能完美地平铺在地上  ||  and the paper lies perfectlyflaton the ground
+[01:58] 这是坚硬的钢卷  ||  Here's a hard steel coil
+[01:59] 如果你是擎天柱  ||  If youwere OptimusPrime
+[02:01] 也可以把它拉开铺成平面  ||  you could unrollit intoaflatplanetoo
+[02:03] 这是可爱多  ||  Thisisa Cornetto
+[02:05] 你搁这儿装什么可爱呢！  ||  Not thisone!
+[02:07] 这是可爱多  ||  Thisisa Cornetto
+[02:08] 撕开它的圆锥形包装纸  ||  Tear open its cone-shapedwrapper
+[02:10] 它可以完全展平在桌子上  ||  and itcan liecompletelyflaton thetable
+[02:12] 甚至最奇怪的啊  ||  Even weirderthan that
+[02:14] 这个图形叫oloid形  ||  This shape is called an Oloid
+[02:16] 这个叫Sphericon形  ||  This one's called a Sphericon Cnhariaan.
+[02:18] 它们居然也可以完全展平  ||  They can actuallybeflattened completely too
+[02:21] 请看表演  ||  Watch the magic!
+[02:28] 所以一定有更深层次的性质  ||  So there mustbesomedeeper property
+[02:31] 在决定一个物体到底能不能展平  ||  Thatdetermines whetheran objectcan beflattened or not
+[02:34] 而高斯得到的结果  ||  And what Gaussdiscovered
+[02:35] 就是我们小学二年级就学过的  ||  issomethingwe learned insecondgrade
+[02:39] 曲率我们高中都学过  ||  Weall learned aboutcurvature inhighschool
+[02:41] 就是一个东西有多弯曲  ||  It'sjust howbent somethingis
+[02:43] 啊越弯的东西曲率越大  ||  Themorebentitisthegreaterthecurvature
+[02:44] 一段圆弧的曲率  ||  The curvature of a circular arc
+[02:46] 就是它对应的圆的半径分之一  ||  isonedivided bytheradiusof itscircle
+[02:48] 那一条曲线呢  ||  Whataboutacurved line?
+[02:49] 每个点的曲率  ||  The curvature ateach point
+[02:50] 就用它附近最紧密相切的圆的曲率来计算  ||  iscalculatedusing thetightestfitting circle at that spot
+[02:53] 比如这条曲线啊  ||  Like this curve here
+[02:55] 这里比较弯曲率大  ||  Thispart isvery bent-highcurvature
+[02:56] 这里比较平缓曲率小  ||  Thispart is gentler-lowcurvature
+[02:58] 如果曲率越来越小  ||  If the curvaturegetssmallerand smaller
+[03:00] 越来越小  ||  and smaller
+[03:00] 直到变成0  ||  until itbecomeszero
+[03:02] 它就成了半径无限大的圆  ||  it becomesacirclewithinfiniteradius
+[03:04] 也就是世界上最不弯的东西一一直线  ||  whichistheleastbent thing in theworld-a straight line!
+[03:07] 但一个面的曲率  ||  But the curvature of a surface
+[03:09] 就没这么简单了  ||  isn'tquite so simple
+[03:10] 数学家们很早就发现  ||  Mathematiciansdiscoveredearlyon
+[03:11] 一条线有多弯曲  ||  that curvature of a line
+[03:13] 一目了然  ||  isprettyobvious
+[03:14] 但一个面有多弯曲  ||  But curvature of asurface
+[03:15] 就很难定义  ||  isreally hard to define
+[03:16] 因为曲面上的点  ||  Because points oncurved surfaces
+[03:17] 在不同方向的曲率往往是不同的  ||  have differentcurvaturesindifferent directions
+[03:20] 比如  ||  Forexample
+[03:21] 我们在这个半径为1的圆柱面上  ||  On thiscylinderwithradius1
+[03:23] 问你这个点的曲率是多少？  ||  what's the curvature at this point?
+[03:25] 在水平方向上  ||  In the horizontal direction
+[03:26] 它是个圆  ||  it'sa circle
+[03:27] 曲率是1  ||  curvatureis1
+[03:28] 在竖直方向上  ||  Inthe vertical direction
+[03:30] 它是一条直线  ||  it'sa straight line
+[03:31] 曲率是0  ||  curvature is0
+[03:32] 在斜着的方向上呢？  ||  What about diagonal directions?
+[03:33] 曲率又是1和0中间某个数  ||  Thecurvature issomewherebetween1and0
+[03:35] 你说它又是0又是1的  ||  So it's both 0and1
+[03:37] 这个曲面到底有多弯曲呢？  ||  How curved is this surface really?
+[03:39] 所以数学家们都很懵  ||  So mathematicians were totally confused
+[03:41] 这时候高斯说  ||  Then Gauss said
+[03:42] 难办啊？  ||  Isit difficult?
+[03:43] 那要不就别办了？  ||  Then don't do it!
+[03:46] 我来定义曲面上一点的曲率  ||  I'll define the curvature atapointona surface
+[03:48] 它就是这个点在各个方向上  ||  as theproductof themaximum
+[03:50] 曲率的最大值和最小值的乘积  ||  andminimum curvatures inall directionsat thatpoint
+[03:52] 就叫高斯曲率  ||  Let's callit Gaussian curvature
+[03:54] 我话讲完  ||  I'vespoken
+[03:55] 谁赞成？谁反对？  ||  Who's for it?Who's against it?
+[03:57] 我反对！  ||  lobject!
+[04:02] 比如一个球面  ||  Takea sphere forexample
+[04:03] 每一个方向曲率都一样  ||  The curvatureisthesameinevery direction
+[04:05] 最大最小值都是半径分之一  ||  Bothmaxandminvaluesare1overtheradius
+[04:07] 高斯曲率就是半径的平方分之一  ||  SoGaussiancurvatureis1overradiussquared
+[04:09] 哎是个正数  ||  it's a positive number
+[04:11] 类似的呢  ||  Similarly
+[04:11] 还有碗、西瓜、橘子皮  ||  Bowlswatmelonsrang
+[04:14] 它们各点的高斯曲率都是正数  ||  All havepositiveGaussiancurvatureateverypoint
+[04:16] 再像圆柱面、圆锥面  ||  Then there'scylinders andcones
+[04:18] 它们曲率最小值是0  ||  Theirminimum curvature is0
+[04:19] 和谁相乘都是0  ||  Multiplyby anything andyouget0
+[04:21] 所以它们各点的高斯曲率都是0  ||  So theirGaussiancurvatureisOeverywhere
+[04:24] 再比如薯片这样的双曲抛物面  ||  Potato chips are hyperbolicparaboloids
+[04:26] 一边朝上弯  ||  Curved uponeway
+[04:28] 两个曲率一正一负  ||  Onepositive,onenegativecurvature
+[04:29] 高斯曲率就是负数  ||  SoGaussian curvature isnegative
+[04:31] 类似的还有香蕉、马鞍、坐垫  ||  Samewithbananas,saddles,cushions
+[04:34] 以及坐在上面的...  ||  And what sits on them..
+[04:35] 王生seuu 以及坐在上面的..  ||  And what sits on the...
+[04:35] 裤裆...  ||  Your butt...
+[04:36] 不是你讲一大半天  ||  Wait,youvebeentalkingforever
+[04:37] 和你开头说的披萨、橘子、蛋壳有什么关系啊？？？  ||  What does thishave to dowith pizza,oranges,andeggshells???
+[04:40]   ||  Gau
+[04:41] 高斯曲  ||  Gaussian curvat
+[04:41] 高斯曲率在等  ||  Gaussiancurvaturestays th
+[04:42] 高斯曲率在等距变换下保  ||  Gaussiancurvaturestays thesameunderisometric
+[04:44] 啊？  ||  Huh?
+[04:45] 没错这就是数学中鼎鼎大名的  ||  That'sright!Thisisithefamoustheorem inmath
+[04:50] 啥叫等距变换呢？  ||  What's an isometric transformation?
+[04:52] 啊这张纸  ||  Well,thispaper
+[04:53] 你可以这么卷  ||  You canroll it like this
+[04:54] 这么卷  ||  Orlike this
+[04:55] 怎么卷都有面  ||  Roll anywayface everyway
+[04:56] 啊不  ||  Ohwait
+[04:57] 怎么卷  ||  Rollany way
+[04:57] 纸上相邻的点在纸面上的距离都不变  ||  The distancebetween neighboring points on thepaper stays the same
+[05:00] 这就是等距变换  ||  That'san isometrictransformation
+[05:02] 但这块布  ||  But thisfabric
+[05:03] 如果你这么一拉  ||  Ifyou stretchit likethis
+[05:04] 它被拉长形变了  ||  Itgetsstretched anddeformed
+[05:06] 点点距离就变了  ||  The.distancesbetween pointschange
+[05:07] 这就是不等距变换  ||  That's a non-isometric transformation
+[05:09] 高斯绝妙定理呢就是说  ||  Theorema Egregium says
+[05:11] 一个曲面  ||  For any surface
+[05:12] 只要你别让它发生这种形变  ||  as long asyou dontletit deformlkethat
+[05:14] 那不管怎么弯怎么卷  ||  No matter how you bend orroll it
+[05:16] 曲面上各点的曲率都保持不变  ||  The curvature at each point stays exactlythe same
+[05:19] 所以尽管平面、柱面、锥面  ||  So even thoughplanes,cylinders,cones
+[05:22] 这个怪面看着很不一样  ||  and thisweirdsurface looktotallydifferent
+[05:24] 但它们的高斯曲率都是0  ||  Theyallhave Gaussian curvature of zero
+[05:26] 所以它们之间才能相互变形  ||  That'swhy theycan transform into each other
+[05:28] 平面可以弯成这些曲面  ||  Aplane canbebentinto these curved surfaces
+[05:30] 这些曲面也可以铺展成平面  ||  And these surfacescanbeflattened intoplanes
+[05:33] 如果高斯曲率不同  ||  If theGaussiancurvaturesarediferent
+[05:35] 就不能相互转化  ||  They can't transform into each other
+[05:36] 橘子皮呢  ||  Orange peel
+[05:37] 本来像个球面  ||  Originally sphere-like
+[05:37] 高斯曲率是正数  ||  Has positive Gaussian curvature
+[05:39] 你再怎么剥  ||  No matter howyou peel it
+[05:40] 高斯曲率都是正数  ||  The Gaussian curvature stayspositive
+[05:41] 永远不可能展成高斯曲率是0的平面  ||  Itcanneverbeflattened intoaplanewithzeroGaussiancurvature
+[05:45] 真是非常的Amazing啊  ||  Thisis truly amazing!
+[05:46] 我不知道高斯比我提前出生  ||  Idon't know if Gauss being born beforeme
+[05:48] 是笨鸟先飞还是避我锋芒  ||  wasthe earlybirdgettingthewormoravoidingmybriliance
+[05:50] 但他史无前例地  ||  But he was the firstinhistory
+[05:51] 在乱七八糟的曲面当中  ||  To lookat allthese messycurvedsurfaces
+[05:53] 敏锐地找到了它们之间最本质的区别  ||  Andbrilliantlyfind themostfundamentaldifferencebetweenthem
+[05:56] 高斯曲率不同  ||  Different Gaussian curvatures
+[05:58] 起初呢人们只能想象出啊  ||  Atfirst,people couldonlyimagine
+[05:59] 柱面、锥面的高斯曲率是0  ||  That cylinders and cones have zero Gaussian curvature
+[06:02] 能展开成平面  ||  and can unfold intoplanes
+[06:03] 但后来脑洞大的人  ||  Butlater,creativeminds
+[06:03] Sphericon形 但后来脑洞大的人  ||  Butlater,creativeminds
+[06:04] Sphericon形 发明了前面说的oloid型和Sphericon型  ||  invented thoseOloidsandSphericonswementioned before
+[06:07] Sphericon形 它们看着是个不规则的曲面  ||  Theylooklikeweird irregularsurfaces
+[06:09] Sphericon形 但实际上完全可以从平面弯出来  ||  Butcan actuallybebentfrom flatplanes
+[06:12] Sphericon形 除了高斯  ||  WithoutGauss
+[06:13] Sphericon形 谁看得出你们和平面是同一种东西啊？？？  ||  Whowould've guessedyou're the same asaflat plane???
+[06:15] 这个定理  ||  Thistheorem
+[06:15] 当然不止能用在平面间的变换  ||  doesn'tjustworkfortransforming toplanes
+[06:17] 还能用在曲面之间的变换  ||  Itworksbetweencurved surfacestoo
+[06:19] 这个呢可能稍微有点难以想象啊  ||  Thismightbeabit hard tovisualize
+[06:21] 所以我特意展示了一个  ||  So I specially demonstrated
+[06:23] 把悬链面转变成一个螺旋面的过程  ||  transformingacatenoidintoahelicoid
+[06:26] 它俩看着完全不同  ||  Theylookcompletely different
+[06:28] 但因为它们的高斯曲率一样  ||  But because theyhave the same Gaussian curvature
+[06:30] 就可以相互变换  ||  They cantransformintoeachother
+[06:33] 有的同学可能不服了  ||  Some of you may disagree.
+[06:35] 为什么等距变换下高斯曲率就不变呢？  ||  WhydoesGaussian curvatureremainunchanged under isometrictransformation?
+[06:38] 而且这定理听着也没啥用  ||  Moreover,thistheorem doesnot seem tobevery useful.
+[06:40] 感觉高斯也就那样啊  ||  Gauss seems to be just so so.
+[06:41]   ||  ACTIVE
+[06:42] 不要急  ||  TIVE Don't worry,
+[06:42] 我的好兄弟漫士沉思录  ||  mybuddy Manshi_math will soon update
+[06:44] 马上会更新一个更深入讲解的视频  ||  a videowith amore in-depth explanation.
+[06:46] 这期视频的知识  ||  IVE The knowledge in this video
+[06:47] 就是我请他吃披萨的时候他告诉我的  ||  iswhat hetoldmewhentreatedhim topizza
+[06:50] 先来看个预告！  ||  TIVE Let's take alook at the preview first.
+[06:51] Hello大家好我是漫士
+[06:53] 高斯绝妙定理
+[06:54] 敢叫这个名字
+[06:55] 肯定是担得起绝妙两个字的
+[06:57] 它的妙处就在于
+[06:58] 等距变换
+[06:59] 只是保持了曲面内部的距离关系
+[07:02] 保证它没有拉伸和压缩
+[07:04] 而高斯曲率却是曲面外在的特性
+[07:07] 它衡量了曲面究竟怎么弯、有多弯
+[07:11] 一个曲面可以很软
+[07:12] 只要保持曲面上所有的距离不变
+[07:15] 平面可以弯成圆柱和圆锥
+[07:17] 但是曲面又很硬
+[07:19] 每个位置的高斯曲率必须保持不变
+[07:22] 圆柱和圆锥虽然弯曲
+[07:23] 但高斯曲率和平面一样
+[07:25] 处处都是0
+[07:26] 它们永远不可能完美的变成
+[07:28] 处处是正曲率的球面
+[07:30] 内在的距离
+[07:31] 居然决定了曲面外在的弯曲性质
+[07:34] 它柔中带刚
+[07:35] 这便是绝妙的所在
+[07:37] 在我之后的视频里
+[07:39] 将会用小学二年级就能看懂的推导
+[07:41] 证明高斯绝妙定理
+[07:42] 庞加莱圆盘 并为你打开非欧几何的大门
+[07:44] 庞加莱圆盘 快来关注并感受曲面神奇的奥秘吧
+[07:47] 高斯绝妙定理  ||  Theorema Egregium
+[07:48] 可以解释很多让你头疼的例子  ||  Can explain lotsof annoying everydayproblems
+[07:50] 比如你的手机膜要是起了个泡  ||  Like when your phone screen protector gets abubble
+[07:52] 不管你怎么刮  ||  No matter howyou scrape it
+[07:54] 都没法把泡消掉  ||  You just can't get rid of that bubble
+[07:55] 以前你可能觉得  ||  You might have thought that
+[07:56] 是不是自己刮的手法不对  ||  you're just doing it wrong
+[07:58] 现在你知道了  ||  Now youknow
+[07:59] 平的膜高斯曲率是0  ||  Theflatprotector haszero Gaussiancurvature
+[08:01] 泡的高斯曲率大于0  ||  Thebubblehaspositive Gaussian curvature
+[08:03] 你刮它是等距变换  ||  Whenuraeitsansmetrictransformatn
+[08:05] 这个泡永远消不掉  ||  That bubblewillneverdisappear!
+[08:07] 如果你膝盖受伤  ||  If you hurt yourknees
+[08:08] 贴了个膏药  ||  and stick ona patch
+[08:09] 膏药是个高斯曲率为0的矩形  ||  Thepatch isarectangle with zero Gaussian curvature
+[08:12] 你的膝盖高斯曲率不为0  ||  Your knee has non-zero Gaussian curvature
+[08:14] 所以膏药永远不可能完美贴合膝盖  ||  So the patch can never fitperfectly onyour knees
+[08:16] 一定得起褶子  ||  It's gotta wrinkle up!
+[08:18] 但肩、背、腿的高斯曲率  ||  ButGaussiancurvaturfshouldrbacksand
+[08:20] 哎差不多都是0  ||  isalmostzero
+[08:21] 贴上去就很美观  ||  Sopatches stick on beautifully
+[08:24] 不是...哥们伤成这样.  ||  Wait...dude got hurt thisbad..
+[08:25] 是打球了还是跳楼了呀..?  ||  Were youplaying sports orjumping off a building
+[08:27] 甚至我们的地球也是一样  ||  Evenour Earthworksthe sameway
+[08:29] 几百年来  ||  For centuries
+[08:30] 制图学家一直想搞懂一个问题  ||  Cartographershavebeen trying to figure out
+[08:32] 能画出完美的世界地图吗？  ||  Canwedrawaperfectworldmap?
+[08:35] 高斯说了  ||  Gauss said
+[08:36] 地球是个球面  ||  Earth isa sphere
+[08:37] 地图是个平面  ||  Maps areplanes
+[08:38] 球面永远不可能展开成平面  ||  A sphere canneverbe unfolded into aplane
+[08:40] 所以世界上就是不存在完美的地图  ||  So there's simply no such thing as a perfect map
+[08:43] 地图一定会扭曲一些国家  ||  Mapswill always distortsomecountries
+[08:46] 我们最常见的地图  ||  Themostcommon mapswe see
+[08:47] 使用的是墨卡托投影  ||  use Mercator projection
+[08:48] 它把地球展平的代价是  ||  The price of flattening Earthis
+[08:50] 越往南北极面积的变形越严重  ||  theclosertothepoles,theworse theareadistortiongets
+[08:53] 格陵兰岛很靠近北极  ||  Greenlandisclose to theNorthPole
+[08:55] 所以你看着它好像和非洲差不多大  ||  Soit looks about the same sizeasAfrica
+[08:57] 但实际上  ||  But actually
+[08:58] 它只有1/13个非洲大  ||  it'sonly1/13ththe sizeofAfrica!
+[09:00] 我们现在也终于能解释  ||  Nowwe canifinally explain
+[09:02] 高斯吃披萨法了  ||  Gauss's pizza-eating method!
+[09:03] 块披萨本来是个平面  ||  Apizza slice starts asa flatplane
+[09:06] 高斯曲率为0  ||  withzero Gaussian curvature
+[09:07] 但这个披萨知道  ||  But this pizza knows
+[09:08] 自己是不能违背高斯绝妙定理的  ||  It can't violate Theorema Egregium
+[09:10] 所以它不管被人怎么拿起来  ||  Sonomatterhow someonepicksitup
+[09:13] 都会记得  ||  Itremembers
+[09:13] 要时刻保持自己的高斯曲率为0  ||  toalwayskeepitsGaussian curvatureatzero
+[09:18] 喷  ||  Tsk
+[09:19] 我不是个披萨吗  ||  Aren't Ijust a pizza?
+[09:22] 怎么学会高斯绝妙定理了  ||  HowdidIlearnTheoremaEgregium?
+[09:25] 我现在这个方向是直的  ||  Right nowmythis directionis straight
+[09:27] 曲率为0  ||  Curvature iszero
+[09:28] 那这个方向就可以随便弯曲  ||  So thisdirectioncanbend howeveritwants
+[09:30] 因为0乘以任何数都是0  ||  Becausezero times anythingiszero
+[09:32] 啊哈哈哈哈哈  ||  Ahahahahaha!
+[09:35] 啊？  ||  Huh?
+[09:36] 谁把我捏起来了？  ||  Who's picking me up?
+[09:39] 现在我这个方向曲率不是0  ||  Now this direction's curvature isn'tzero
+[09:40] 那这个方向曲率就必须是0  ||  So this direction'scurvaturemust bezero
+[09:43] 不然高斯酱会骂我的呀  ||  Otherwise Gauss-sensei will scold me!
+[09:46] 这条边你快支棱起来啊！  ||  This edge,youbetterstiffenup!
+[09:48] 八嘎牙路！  ||  Bakayaro!
+[09:49] 哈哈哈哈哈哈  ||  Hahahahahaha!
+[09:50] 总之为了保持自己的高斯曲率为0  ||  So tokeep its Gaussian curvature atzero
+[09:53] 披萨总会有一个方向不能弯曲  ||  Pizza willalways have one direction.thatcan'tbend
+[09:56] 我们也就能优雅地吃上披萨尖尖了  ||  and we can elegantly eat our pizza tip!
+[09:58] 有的同学可能会问：  ||  Some students might ask
+[10:00] 一个披萨怎么会知道 阿  ||  How does a pizza know
+[10:01] 自己不能违背高斯绝妙定理  ||  It can't violateTheorema Egregium
+[10:03] 所以要支棱起来呢？  ||  So it needs to stiffen up?
+[10:04] 这不应该是力学的问题吗  ||  Shouldn't this be a mechanics problem?
+[10:06] 当然  ||  Ofcourse
+[10:07] 在材料力学当中  ||  Inmaterialsscience
+[10:08] 把披萨弯起来  ||  bending thepizza
+[10:10] 会让它y方向惯性矩变大  ||  increases itsmomentof inertiain they-direction
+[10:12] 内部应力力矩变大  ||  and increasesinternal stressmoments
+[10:13] 足以抵抗自身的重力矩了  ||  and enoughtoresistits own weight
+[10:15] 但我觉得  ||  ButIthink
+[10:16] 高斯绝妙定理  ||  Theorema Egregium
+[10:17] 是蕴藏在其中的更深层次的规律  ||  is the deeper principle hiding within
+[10:20] 披萨再柔软  ||  Nomatterhowsoft thepizza
+[10:21] 为了维持它内在的几何结构  ||  Tomaintain its innergeometricstructure
+[10:23] 必须爆发出足够强的力量  ||  Itmustunleash enough force
+[10:26] 物理上的应力是几何带来的必然  ||  Physical stressisgeometry'sinevitableconsequence
+[10:29] 聪明的人类还发明了瓦楞纸  ||  Smarthumansalsoinvented corrugatedcardboard
+[10:31] 啊无非就是弯曲的纸嘛  ||  Justwavypaperbasically
+[10:33] 在平行波浪的方向上  ||  In the directionparalleltothewaves
+[10:35] 徒手弯它们轻而易举  ||  Youcanbend it withyourbare handseasily
+[10:37] 但在垂直波浪的方向上  ||  But perpendicular to the waves
+[10:39] 它们为了守护自己为0的高斯曲率  ||  toprotect theirzeroGaussiancurvature
+[10:41] 抗弯能力可以增长几十倍  ||  theirbendingresistanceincreases dozensof times
+[10:44] 甚至哪怕只是一株柔弱的小草  ||  Evenjust afragileblade of grass
+[10:47] 一片软软的叶子  ||  a soft leaf
+[10:48] 仔细观察后你会发现  ||  If youlookcloselyyoullfind
+[10:50] 它们往往会长成中间低两边高的弧形  ||  they oftengrowinarcs-lowinthemiddle,highonthe sides
+[10:53] 它们靠高斯绝妙定理抵御自然的摧残  ||  They use Theorema Egregium to resist nature's assault
+[10:57] 昂起了头  ||  and hold their heads up high
+[10:58] 在亿万斯年的进化中  ||  Throughmillions of yearsof evolution
+[10:59] 它们成为了天生的数学家  ||  theybecamenatural-bornmathematicians
+[11:01] 在看这个视频之前  ||  Beforewatching thisvideo
+[11:03] 你可能还不如楼下的树懂几何呢  ||  youmight notunderstand geometryaswellasthe treedownstairs!
+[11:06] 我们印象中的数学  ||  In our minds
+[11:07] 是非常高大上的东西  ||  mathisthissuperhighbrow thing
+[11:08] 医学 站在所有学科鄙视链的顶端  ||  standingat the top of the academicfoodchain
+[11:11] 生物学 脾睨众生  ||  and lookingdown on everyone
+[11:12] 这是因为数学太难了  ||  That's because math is so hard!
+[11:14] 所以常常有人觉得  ||  So people often think
+[11:16] 数学和生活没有什么关系  ||  Math has nothingto do with real life
+[11:18] 高斯绝妙定理当然也很难  ||  -cobx Theorema Egregium iscertainly difficult too
+[11:20] 它是现代微分几何的开端  ||  Itsthebeginningofmodern differential geometry
+[11:22] 高斯的学生黎曼  ||  Gauss's student Riemann
+[11:23] 在它的基础上发展出了黎曼几何  ||  builtonit todevelopRiemanniangeometry
+[11:26] 这又奠定了广义相对论的基础  ||  whichlaid thefoundationforgeneralrelativity
+[11:28] 但我觉得高斯绝妙定理  ||  ButIthinkTheorema Egregium
+[11:30] 它妙就妙在  ||  ebecause remarkable
+[11:32] 物理世界的一切  ||  everything in the physical world-
+[11:33] 披萨、橘子、纸  ||  Pizza,ranges,a-
+[11:36] 并不懂如此复杂的数学  ||  don'tunderstand such complexmath
+[11:38] 但它们生来就在无意间  ||  But they'rebornnaturally following
+[11:39] 遵循了如此深邃的规律  ||  such profound principleswithout knowing it
+[11:42] 高斯绝妙定理  ||  Theorema Egregium
+[11:43] 是沟通数学和现实的桥梁  ||  isthebridge connecting math and reality
+[11:45] 是数学的简洁与优雅在现实中的写照  ||  It'smath'seleganceandbeautyreflected inthereal world
+[11:48] 的确称得上是绝妙二字啊  ||  It truly deserves to be called"Egregium"!
+[11:51] 各位以后吃披萨的时候请记得用这招  ||  Remember tousethistrickwhenyoueatpizzafrom now on
+[11:54] 不要怕  ||  Don't worry
+[11:54] 数学王子高斯会在下面帮你拖着它  ||  MathPrinceGausswillbedown theresupporting itforyou
+[11:57] 享受这国王般尊贵的服务吧  ||  Enjoythisroyaltreatment!
+[12:01] 这种高斯绝妙手法你们都学会了吗？  ||  Doyou alllearn this amazing Gaussiantechnique?
+[12:03] 赶紧买个披萨试一试吧  ||  Buy a pizza and try it out!
+[12:05] 记得给我们三连支持一下  ||  Remembertolike,share,and subscribe
+[12:06] 我们下期再见  ||  Seeyou in next video!
+[12:08] 乱世巨星-陈小春 自娱自乐·doro 年轮说「即兴钢琴-隔壁大王 Counter Punch-早对 大法廷の死神-北川保昌 -fullThrottle-川井患次  ||  Charm - Ryan James Carr The Farmhouse - Silver Maple Wish Beat Cry - Sage Nemesis Morning Gaze - Andreas Dahlback The Galaxy - Adelyn Paik The Meerkat - HATAMITSUNAMI Bear - Trevor Kowalski Papa Funk-spring gang What We Discovered - Philip Ayers

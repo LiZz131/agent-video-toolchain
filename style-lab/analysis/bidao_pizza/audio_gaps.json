@@ -1,0 +1,7 @@
+{
+ "speech_median_db": -21.4,
+ "gap_median_db": -29.4,
+ "speech_to_gap_drop_db": 8.0,
+ "gap_time_share": 0.065,
+ "note": "drop ~5 dB = continuous BGM; ~14-20 dB = near-silent gaps. gap_time_share = inter-word silence share"
+}
