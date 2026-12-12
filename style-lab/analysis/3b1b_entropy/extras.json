@@ -1,0 +1,69 @@
+{
+ "speech_seconds": 1845.8,
+ "zh_chars_subtitles": 7691,
+ "zh_chars_per_min_subtitles": 250.0,
+ "en_words": 5953,
+ "en_words_per_min": 193.5,
+ "note": "zh rate = official zh subtitle chars / English voiced seconds",
+ "zh_chars_per_sec": 4.17,
+ "pauses_min_s": 1.0,
+ "pauses": [
+  {
+   "start": 195.5,
+   "end": 198.91,
+   "dur": 3.41,
+   "at": "03:15",
+   "before": " get to modeling language, which is wonderfully complicated,",
+   "after": "with some notion of intelligence. We will get to modeling la"
+  },
+  {
+   "start": 226.05,
+   "end": 227.09,
+   "dur": 1.04,
+   "at": "03:46",
+   "before": "ve up, down, left or right, each one with a fixed step size.",
+   "after": "The nuance will be that these instructions are not uniformly"
+  },
+  {
+   "start": 482.01,
+   "end": 483.53,
+   "dur": 1.52,
+   "at": "08:02",
+   "before": "ou step back and think about it, the key constraint for this",
+   "after": "it as a complete instruction. If you step back and think abo"
+  },
+  {
+   "start": 645.05,
+   "end": 646.05,
+   "dur": 1.0,
+   "at": "10:45",
+   "before": "ts even lower than this? This takes us to the third student,",
+   "after": "bits per instruction gets even lower than this? This takes u"
+  },
+  {
+   "start": 1246.45,
+   "end": 1247.47,
+   "dur": 1.02,
+   "at": "20:46",
+   "before": "events really nicely adds together.",
+   "after": "Still, if you step back and imagine yourself very seriously "
+  },
+  {
+   "start": 1749.41,
+   "end": 1750.83,
+   "dur": 1.42,
+   "at": "29:09",
+   "before": "it's always possible to get arbitrarily close to this limit.",
+   "after": "Now like I said, this expression only applies in cases where"
+  },
+  {
+   "start": 1871.93,
+   "end": 1874.09,
+   "dur": 2.16,
+   "at": "31:11",
+   "before": "ow that my new experiment for this year is to have a virtual",
+   "after": "me in part two. Regular viewers will know that my new experi"
+  }
+ ],
+ "pauses_per_min": 0.23
+}

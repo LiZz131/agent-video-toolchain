@@ -1,0 +1,405 @@
+[00:00] When you encode text into binary, it's often nice to use as little data as possible,
+[00:04] so you might naturally wonder, is there some kind of fundamental limit
+[00:08] on how efficiently text can be compressed?
+[00:11] The default encoding with ASCII is pretty inefficient.
+[00:14] Each character is represented with eight full bits.
+[00:17] If you apply a little cleverness associating more common characters with smaller bit strings,
+[00:21] you can get this down to an average of around four bits per character.
+[00:25] And then much smarter methods than that,
+[00:27] that leverage patterns among long sequences of text,
+[00:30] can get even better still. But again, what's the limit? I'm guessing many of you might have heard
+[00:35] an estimate here. I will share one at the end. But much more interesting than any single numerical
+[00:40] answer is how you would even approach answering it. This question dates back at least to the 1940s
+[00:46] with Claude Shannon's seminal work that kicked off information theory. Now what's very interesting
+[00:51] is how the math that he developed to answer questions like this has turned out to be
+[00:56] surprisingly useful for modern machine learning. To take the salient example of today, when large
+[01:02] language models are trained, the pre-training portion of that is usually described as being
+[01:07] about next-token prediction, specifically using something called cross-entropy loss.
+[01:12] Now that term, cross-entropy, has its roots in information theory. But what's also interesting
+[01:16] is that one of the conclusions of information theory says that prediction and compression
+[01:21] compression are mathematically equivalent. They turn out to be two sides of the same coin,
+[01:25] which means you can entirely reframe how you think about the pre-training objective
+[01:30] as not really being about next token prediction per se, but instead as being about creating the
+[01:35] most efficient possible text compressor. Later I'll explain exactly how that works, but when you do,
+[01:41] I think it offers more clarity on what this notion of cross-entropy really is and why you're using it.
+[01:46] Also, I don't know about you, but to me at least, there's just something very intriguing about
+[01:50] using compression as a fundamental objective while pursuing intelligence.
+[01:55] In fact, some people have gone so far as to say compression is intelligence. Now,
+[02:00] as stated, that's a hard claim to judge rigorously since intelligence is such a
+[02:04] squishy and ill-defined term. The safer claim would be that the mathematical
+[02:08] theory of compression is bizarrely relevant to artificial intelligence.
+[02:13] Still, the pithy phrase is thought-provoking, so this is the first in
+[02:17] a trilogy of videos aimed at laying down the mathematical fundamentals to assess what this
+[02:22] claim is really getting at. For the next 30 minutes or so, you and I will be focused on
+[02:27] understanding the limits of compression, and seeing if we can get you to feel like you could
+[02:31] have rediscovered the core idea behind Shannon's noiseless coding theorem. Doing so involves
+[02:37] rediscovering a few key definitions, namely those of information and entropy, and it might sound a
+[02:43] little weird for me to describe definitions as something to be discovered, but great definitions
+[02:47] are often the residue of some kind of insight. See, these two specific terms are really not
+[02:53] hard to define in the sense of laying down a formula for you, but doing so too early would
+[02:57] spoil a good story. It is much more fun to see how you are inexorably drawn to them by asking
+[03:03] about the limits of compressing language. And what I want you to notice by the end here is how we
+[03:08] we can't really answer this question, or at least Shannon couldn't, without necessarily engaging
+[03:13] with some notion of intelligence. We will get to modeling language, which is wonderfully complicated,
+[03:22] but it helps to warm up with a simpler example containing the same essential ideas needed for
+[03:27] our path of rediscovery. Imagine you have a robot that we have sent to a faraway moon,
+[03:32] whose job is to wander the surface and collect data. From here on earth, we send it instructions
+[03:37] instructions for how to move, that are going to be limited to four very simple possibilities.
+[03:41] Move up, down, left or right, each one with a fixed step size.
+[03:47] The nuance will be that these instructions are not uniformly distributed.
+[03:51] Half of everything we send is up, one fourth of the instructions are down, one eighth are
+[03:57] left and the other eighth are right.
+[04:00] It's a little contrived, it's meant to be a simple example, and in that spirit of simplicity,
+[04:04] we're also going to assume that every instruction is independent. They are sampled from this distribution regardless of the preceding context.
+[04:12] When we send data to this bot far away,
+[04:14] we're doing it as a stream of bits, ones and zeros, and it's very slow and costly to do that.
+[04:19] So the natural question, the warm-up puzzle for you today, is to ask what is the most efficient possible way to encode these
+[04:26] instructions as a stream of bits?
+[04:28] And here, we might imagine three students who each attempt an answer.
+[04:33] One who's straightforward, one who is clever, and one who is very theoretical.
+[04:37] The straightforward student immediately raises their hand and says, well for each of these
+[04:42] four instructions, we could just use two bits.
+[04:44] Maybe 00 encodes up, 01 encodes down, 10 encodes left, and 11 encodes right.
+[04:52] On the receiving end, this makes it very easy for the robot to decode.
+[04:55] It simply breaks up the bitstream into chunks of two and translates each chunk into the appropriate instruction.
+[05:02] Now the clever student points out, well that does nothing to take advantage of the fact that up comes up way more frequently than left or right.
+[05:10] They propose a method where we use a different number of bits for each instruction.
+[05:14] I'll explain it in just a second, but I do want to call out the fact that as soon as you let different instructions get different numbers of bits,
+[05:21] it's certainly not obvious that the robot is going to know how to decode it.
+[05:25] After all, it needs to somehow know where to draw the dividing lines.
+[05:30] Now, being very clever, the second student has thought that through,
+[05:33] but it's easiest to explain if I just kind of lay it all out.
+[05:36] What they suggest is letting the single bit 0 represent up,
+[05:40] letting the two bits 1, 0 represent down,
+[05:43] using 1, 1, 0 for left and 1, 1, 1 for right.
+[05:47] You can calculate the average number of bits per instruction
+[05:50] that this would require with a simple weighted sum.
+[05:53] Half the time, only one bit is used.
+[05:55] a quarter of the time two bits are needed, and the remaining times you need
+[05:59] three bits. When you add this all up as a weighted sum you get 1.75 bits per
+[06:04] instruction, which is indeed better than the more naive approach of a flat two
+[06:08] bits per instruction. This second student is spending more bits on those last two
+[06:12] instructions, but because they come up so much less frequently this is more than
+[06:16] made up for by using only one bit for that most common instruction. And you can
+[06:21] see this efficiency bear out empirically too. This right here is a set of instructions sampled
+[06:26] from that distribution. You'll notice lots of ups, about half as many downs, and even fewer
+[06:32] lefts and rights. When you turn each symbol into the appropriate bit string following this encoding,
+[06:37] the resulting sequence of bits is indeed shorter than what the naive method gave.
+[06:42] But I hear some of you asking, how does the robot know how to decode this? Can we be sure that
+[06:48] there's an unambiguous way to draw the dividing lines. In the lingo of encodings, each of these
+[06:53] four bitstrings used to encode the instructions is called a code word. And as we step through
+[06:57] things here, see if you can figure out what rule the clever student was following to make sure that
+[07:02] their code words don't conflict with each other. And really, you just need to look at an example
+[07:07] bitstream from the robot's perspective and think it through. Let's say that that very first bit
+[07:12] that it receives is a 1. So far, this could be encoding any of the last three instructions,
+[07:17] instructions, down, left, or right. If what follows is a zero, then it can only be down,
+[07:23] there is no other possibility, so the robot can register that as a complete instruction.
+[07:27] From there, starting fresh, if what follows is a zero, that must be encoding up, since there is no
+[07:33] other possibility, nothing else starts with a zero. After that, if they see a one, this is so
+[07:38] far ambiguous, it's the prefix for any of the last three code words. If the next bit is another one,
+[07:43] it remains ambiguous, it's the prefix of the last two, but that following zero then makes clear
+[07:49] these three bits must have been encoding left. In short, all the robot has to do is read in the next
+[07:55] sequence of bits until the moment that it forms a complete codeword, at which point it can register
+[08:00] it as a complete instruction. If you step back and think about it, the key constraint for this
+[08:06] all to work is that no codeword can be a prefix of another one. For example, let's say you tried
+[08:12] to introduce some fifth instruction that had the code word 100, that would cause conflict because
+[08:18] after reading 10, it's not clear whether that's supposed to be down or if it's supposed to be
+[08:24] the start of this new fifth instruction. When you avoid this kind of conflict, an encoding method
+[08:29] like this has a special name. It's known in the business as a prefix-free code, or what is
+[08:34] confusingly synonymous, it's actually more commonly known as a prefix code. And there's a really nice
+[08:40] way to visualize choosing prefix-free codes with a certain diagram that represents every
+[08:45] possible binary string.
+[08:47] This diagram also has some helpful parallels with how I want to show entropy in just a
+[08:51] few minutes.
+[08:52] It's probably decently intuitive what's going on if you just pause and stare at it
+[08:56] for a bit, but I'll call out the important features.
+[08:59] Each layer shows every bit string of a given length, and you'll notice everything that
+[09:04] starts with a zero lives on the left half of this diagram, and everything that starts
+[09:09] with a 1 lives on the right half of the diagram, and that same idea continues recursively as you
+[09:15] go up. So everything starting with 00 is above this quarter of the diagram, everything starting
+[09:20] with 01 is above this quarter of the diagram, and so on. In particular, the key property is that
+[09:27] every binary string in this diagram is a prefix for everything that sits above it. So when our
+[09:34] our clever student chose to allocate a single bit zero to represent the instruction up, they were
+[09:39] effectively consuming half of the space of all possible code words by doing so, since everything
+[09:45] starting with a zero is now prohibited based on this prefix-free property. Similarly, allocating
+[09:51] one zero to down eats up another fourth of this space, and the remaining two instructions each
+[09:57] eat up an eighth of the space. You can just see how nothing is left over. And at this point, I'm
+[10:03] guessing that there's some bell kind of resonating in your mind, given that these proportions are all
+[10:08] exactly the same as the probability for each instruction coming up. And in fact, that tickling
+[10:15] sensation of a relationship between data size and probabilities is exactly the founding insight for
+[10:21] information theory. When you stare at this pleasing alignment, it might suggest that the
+[10:26] clever student solution is not just better, maybe it's somehow perfect. But at the moment that feels
+[10:33] like a bold claim to make. How could you know that there's not some ultra-clever method that
+[10:37] does something fancy with really long sequences of instructions that somehow makes it so the average
+[10:42] bits per instruction gets even lower than this? This takes us to the third student,
+[10:47] Head in the Clouds, who has not really been thinking about actual codes that they can
+[10:51] implement. They have been pondering what properties a perfect, optimally efficient code would have.
+[10:58] They have this really clever idea, which is to argue that random noise should be incompressible,
+[11:03] and therefore a perfect compression algorithm should produce a bitstream that's indistinguishable
+[11:09] from random noise. What's neat is even though that sounds kind of simple, this can actually
+[11:13] lead you to reinventing the idea of Shannon entropy. Now when I say random noise, what I mean
+[11:19] is that each bit is a one or a zero with 50% probability, and all of the bits act independent
+[11:24] from one another. It's not hard to show that our second student's encoding for the robot
+[11:28] genuinely follows this rule. If you think about it, there's a 50% chance that the message starts
+[11:34] with the instruction up, so that first bit has a 50% chance of being a 0, otherwise it's a 1.
+[11:40] And then if it is a 1, there's a 50% chance that the instruction is down, meaning the next bit is
+[11:46] 0, otherwise it's a 1. And so on. Each new bit really does act like an independent coin flip,
+[11:52] So, to the receiver, that compressed bitstream really is indistinguishable from random noise.
+[11:58] But why am I saying that random noise is incompressible?
+[12:02] Well, for that, let's really focus on things from the receiver's perspective.
+[12:05] And here, instead of thinking instruction by instruction, it helps to zoom out and frame
+[12:10] our discussion in terms of entire messages and what the encoding for full messages looks
+[12:14] like.
+[12:15] When that receiver sees a string of n bits representing some compressed message, this
+[12:20] This is one out of two to the n possible messages they could have received that would have the
+[12:25] same size.
+[12:25] And then critically, because we're assuming this looks like random noise, all two to the
+[12:30] n of those messages must be equally likely.
+[12:32] Now to be clear, we're not just talking about the robot example anymore.
+[12:36] Our theoretical head-in-the-cloud student really wants to make an argument for what
+[12:40] perfect compression looks like for any data type, like maybe we're compressing language
+[12:45] or compressing images, and they want an argument that works regardless of the details of what
+[12:50] what specific compression algorithm you're using. A loose intuition in your head is that maybe among
+[12:55] all of the messages that compress down to n bits, some of them would contain a larger amount of
+[13:00] predictable data, while others would have started as a smaller amount of unpredictable data. But the
+[13:06] key point is that if the compressed bitstream really does look like random noise, meaning all
+[13:10] of the bitstrings of size n are equally likely, it must be the case that all the underlying messages
+[13:16] being compressed were equally likely to arise, and even more specifically with
+[13:20] probability 1 over 2 to the n. So again why am I claiming that this is
+[13:25] incompressible? Well let's pull up that same diagram representing the space of
+[13:30] all possible binary strings. In this case we can think of all the encodings for
+[13:35] our 2 to the n equally likely messages as being the bit strings on one layer of
+[13:41] this diagram. If you tried to define an alternate scheme where you try to become
+[13:45] more efficient by making one of these messages use fewer bits, it would move
+[13:50] lower on the diagram, which means it then overlaps with some other message, so you
+[13:55] would have to put that other message somewhere else in this diagram. At
+[13:59] minimum that means it's sharing a space with yet a third message, and those last
+[14:03] two have to kind of get bumped up one layer, requiring that extra bit for each
+[14:07] of them to disambiguate. So saving one bit over here costs you two bits
+[14:12] elsewhere. You're basically pushing down a bump on the rug, only to see it pop up
+[14:16] even worse in another spot. In general, any message encoded with a string lower
+[14:21] on this diagram is going to be eating up more than its fair share of the space,
+[14:25] which forces multiple other messages to occupy a smaller region, bumping them
+[14:30] higher up, meaning they're encoded less efficiently. I'm gonna guess that it's
+[14:34] decently intuitive for everyone watching that the most efficient scheme here for
+[14:37] equally likely messages is to give them all the same number of bits, but I do
+[14:41] think the diagram gives a more concrete way to see why you end up with unfavorable trade-offs
+[14:45] otherwise. Once you have this idea that perfect compression looks like random noise, this is
+[14:51] exactly the kind of thing I was referencing in the intro about how insights can lead you to
+[14:55] definitions. Notice how what we're basically saying is that a message that uses n bits in a
+[15:01] perfect scheme must have a probability of 1 over 2 to the n, or 2 to the negative n. If you take
+[15:08] the log base 2 of both sides here and then negate this is equivalent to saying that the number of
+[15:13] bits allocated to a message assuming perfect compression is negative log base 2 of p where
+[15:18] p is the probability of occurring this negative log expression is the fundamental formula for all
+[15:26] of information theory everything up to this point is me trying to make this value feel like something
+[15:31] you are inevitably drawn to by asking about perfect compression rather than it feeling like
+[15:36] some arbitrary definition that we start with. Some students do find this negative log takes a little
+[15:42] getting used to. You know, it looks like it should be a negative value before you think about the
+[15:46] fraction in the middle, but really the intuitive way to read it is that it's asking how many times
+[15:50] do you chop your space of possibilities in half to get to a certain quantity? Here, let me pull up
+[15:56] some axes and show you the graph of negative log of p. I've also seen some authors default to writing
+[16:01] this as the log of one over p, which maybe you find more intuitive. You could also think of it
+[16:07] as the log base one half of p, which I've never really seen anyone lean into but personally I
+[16:12] would be quite partial to that as a convention. Now however you write it, what Shannon realized
+[16:17] is that this is a very useful way to think about the information that a message contains
+[16:21] even when literal perfect compression is not possible and p is no longer a clean power of two,
+[16:27] which would mean that the output here is some fractional amount.
+[16:30] In fact, he defined this expression to be the information of an event.
+[16:35] The image I sometimes have in my head is to picture the probability of an event with a little pie chart,
+[16:41] and the information is this bar above it that gets kind of pumped up to be taller,
+[16:45] as the probability is squeezed closer to zero.
+[16:48] That is, unlikely messages contain a lot of information.
+[16:52] And the bar is relaxed to get shorter as the probability approaches 100%.
+[16:57] percent. Highly expected messages contain very low information. I want to be clear that there
+[17:02] is content to this definition. It's more than just rescaling probabilities, as if converting
+[17:08] to an alternate unit system. You've already seen the core idea. In a perfect compression scheme,
+[17:13] the number of bits allocated to a full message precisely equals this information content. Now,
+[17:19] of course, perfect compression is not always possible. Your probabilities of messages are
+[17:23] likely not perfect powers of two so the more general way you would frame this is to say that
+[17:28] the information of a message gives you a lower bound on how much it can be compressed at least
+[17:33] when you average over all possible messages it's perfectly possible to overfit a compression
+[17:37] algorithm to one specific case and to really wrap your mind around information and fractional bits
+[17:43] we need to step up our game beyond that warm-up example see with the robot the probabilities
+[17:48] were overly clean they were all perfect powers of two so that the information per symbol could
+[17:53] could precisely match a whole number of bits.
+[17:55] But Shannon was very interested in this question of limits on compression for much more realistic
+[18:00] and complicated cases, like natural language.
+[18:03] For example, here I'll pull up the probabilities for each new letter in an example phrase,
+[18:08] at least as determined by a little GPT that I'm running locally.
+[18:12] And by the way, if the probabilities provided by a model feel like those might be distinct
+[18:17] from the probabilities of actual language, you would be right to raise an eyebrow, hold
+[18:21] on to that thought.
+[18:22] It becomes very relevant later.
+[18:24] One key difference with language is how heavily dependent on context everything is.
+[18:29] The probability distribution for each new letter you see is highly, highly contingent
+[18:34] on everything that came before it.
+[18:36] The other big difference is that all of these probabilities are obviously not going to be
+[18:40] clean perfect powers of two.
+[18:42] So if you compute the Shannon information of each one of these, meaning you take the
+[18:46] negative log base two, all the numbers that you see are fractional amounts.
+[18:50] amounts.
+[18:50] And again, giving a vague interpretation of what these mean is really not hard.
+[18:55] Information content is low for very predictable letters, and it's high for very unpredictable
+[19:00] letters.
+[19:01] But all of you watching this are smart enough to demand a more exact interpretation, one
+[19:06] that justifies why these values deserve to be given the units of bits.
+[19:10] I mean, it's not like there's going to be some perfect encoding where this letter
+[19:14] letter i has a codeword that is somehow 4.19 bits, or where this highly predictable o is
+[19:20] somehow encoded with just a narrow sliver of a bit.
+[19:23] The real meaning is related to encoding entire messages, and coming up with a bound on their
+[19:29] compression.
+[19:29] The probability for a full phrase, like the one I'm showing here, looks like multiplying
+[19:34] the probabilities for each successive new letter, where again I'll emphasize that
+[19:39] these successive letters probabilities are conditioned on what came before. This is
+[19:44] essentially the chain rule from probability. I want you to notice how nicely this plays with
+[19:49] a logarithm. If you ask for the information of that full message, taking this negative log
+[19:54] expression, because logarithms turn multiplication into addition, this breaks up really nicely as the
+[20:00] sum of the information for each individual letter. In the final part of this trilogy,
+[20:05] I'm going to walk you through a very specific compression algorithm that would actually
+[20:09] compress this text to within one or two bits of this value. It's no longer as simple as mapping
+[20:14] each character to a predefined code word, but you nevertheless get this very direct sense of
+[20:19] thinking about adding up the fractional information content of each letter to determine the length of
+[20:25] the final encoding that you use. So that's the key idea. Even if by the time you need to relate this
+[20:31] to actual data sizes, things will get rounded off to the nearest whole number, what Shannon
+[20:35] and realized is just how useful it is to work at this higher layer of abstraction, where
+[20:39] all your information is allowed to freely be continuous, and information of successive
+[20:44] events really nicely adds together.
+[20:47] Still, if you step back and imagine yourself very seriously assessing the fundamental compressibility
+[20:52] of language, all of this hinges on the question of how you know the probabilities for each
+[20:57] successive letter.
+[20:58] Here for all these animations I've been illustrating things using a language model, but for one
+[21:03] thing, that doesn't necessarily feel the same as the true probabilities underlying language,
+[21:08] and for another, it's not even clear what we would mean by the true probabilities of language.
+[21:13] So here I actually think it's most enlightening to take a step back in time and see how Shannon
+[21:18] himself thought about all of this long before language models or modern data analysis.
+[21:23] Some of his earliest experiments on the information of language involved looking
+[21:27] at specific short sequences of characters, what you often hear referred to as n-grams,
+[21:32] and then tracking the statistics of what tended to follow.
+[21:35] So, for example, if you scan through a few books
+[21:38] and you notice every single time the two letters TH come up
+[21:41] and you record what letters tend to follow,
+[21:43] you could build up a table of those letters
+[21:45] and let those statistics represent a sample for the probabilities you care about.
+[21:49] Now, the problem is that this just completely breaks down for longer strings of letters,
+[21:53] most notably any string of text that never shows up in all of the books that you're analyzing.
+[21:58] Nevertheless, it's perfectly reasonable to talk about what's expected to follow such
+[22:03] a longer string.
+[22:04] In fact, if anything, it's more important to talk about those cases, since longer context
+[22:08] windows are when things are at their most predictable, and that's where you stand
+[22:12] to get the most compression due to that predictability.
+[22:16] So instead of using raw statistics, a little bit later Shannon analyzed a different model
+[22:21] of the English language that he had available to him.
+[22:24] His wife Betty.
+[22:25] Betty. As the story goes, Shannon pulled out a book and began asking Betty to guess each next
+[22:30] letter. Shannon would then transcribe her guesses letter by letter. Every time she guessed
+[22:35] incorrectly, he wrote down the correct letter, and then whenever she guessed correctly, he would
+[22:40] just replace it with a dash. The idea was that this transcribed version he was creating has fewer
+[22:46] actual letters than the original, but his point was that it contained the same amount of information,
+[22:51] at least in the following sense. If he could somehow obtain an exact replica of his wife
+[22:56] and conduct the guessing game again, he would only need to supply her with this reduced text.
+[23:01] These letters, by themselves, would provide just the right prompting for his duplicate wife to
+[23:06] exactly reproduce the original. Of course, in practice, a person wouldn't necessarily guess
+[23:11] the same way twice, and while this qualitatively conveyed the idea of predictability allowing for
+[23:17] for compression, it wasn't yet a measurement of information. A bit later still, in his 1950 paper
+[23:23] Prediction and Entropy of Printed English, Shannon updated the experimental design to get a more
+[23:28] robust read on this slippery question of the average information content in English. This time
+[23:33] interviewing more people, instead of just logging whether each guess was right or wrong, Shannon
+[23:37] recorded how many guesses were necessary for a human guesser to come up with the correct next
+[23:43] next letter. And then separately, he had this whole method for associating the number of guesses
+[23:48] required with an implicit probability that a person would have been assigning to the true
+[23:53] next letter. The details of that are a little bit in the weeds, but the broader point I want to make
+[23:58] is how in analyzing language, he wasn't just doing pure data analysis looking through books.
+[24:03] He was trying to probe at an underlying model of language, namely the interviewee's brain.
+[24:09] brain. These brains that he could talk to were effectively treated as black boxes, ones
+[24:14] with a sophisticated and yet indescribable understanding of language and an ability to
+[24:19] predict characters based on the context. Now these days, in the 2020s, we have gone from
+[24:25] merely interrogating black boxes that process language to designing them. The reason that
+[24:30] you and I are here, revisiting the roots of information theory and this study of how compressible
+[24:35] language is, is because of how much of the math in modern machine learning leverages the formulas
+[24:40] that emerged in this field. Aside from the definition of information itself, there are
+[24:45] three more key expressions that I want you to feel like you could have rediscovered. Not just
+[24:51] because rediscovery makes them more memorable, but because seeing how they naturally arise from
+[24:56] studying compression gives a more solid ground from which you can assess that thought-provoking
+[25:01] interplay between compression and intelligence. You already have everything you need to reinvent
+[25:07] the first of these, which is entropy. Imagine you have any signal that can be thought of as
+[25:12] a sequence of symbols, whether that's the four robot instructions, the English language, or
+[25:17] really anything else you dream up. Entropy asks about the average amount of information for each
+[25:22] symbol, and then based on everything we've been discussing, where perfect compression looks like
+[25:27] random noise, and how in that case the number of bits used for a message is the same as the
+[25:32] information content of that message, which again breaks down really nicely as the sum of the
+[25:37] information of all the symbols, this question of measuring the average information per symbol
+[25:42] is basically asking about the limit of compression. It would give you a lower bound on how efficiently
+[25:48] a given signal could be compressed. And you and I already calculated this in one setting when we
+[25:54] took that weighted sum to find the average bits per instruction for the perfect encoding
+[25:58] of the robot case.
+[25:59] Basically, because that encoding was perfect, each symbol's codeword length is exactly
+[26:04] the same as its information content.
+[26:06] So effectively, we're recalculating the average information per symbol.
+[26:10] To generalize this, here's how that looks.
+[26:12] For any given probability distribution, characterizing whatever symbols your messages are made out
+[26:18] of, the average information per symbol should look like adding up p times the negative log of p
+[26:24] for each probability p in that distribution. And take a moment to notice how we're visualizing this
+[26:30] expression. Throughout the video we've been picturing probability distributions with stacked
+[26:35] horizontal bars where each bar's width is equal to its probability, so all together they add up to be
+[26:41] be 1. Now, above each one of those, I've put a rectangle whose height is locked to be the
+[26:48] corresponding information value, the negative log base 2 of that probability. So the weighted sum
+[26:54] up top, the average information per symbol, can be thought of as the total area of all these
+[26:59] rectangles together. This is not yet fully general, it only describes the compression limit in cases
+[27:05] where every new symbol follows some identical distribution. That's true in the robot case,
+[27:10] but it's not true in English, for example. Nevertheless, it's important enough to deserve
+[27:15] a name. And there's a fun story about how John von Neumann supposedly told Shannon that he should
+[27:20] call this expression entropy, since for one thing, it resembles an expression already used for the
+[27:26] idea of entropy in statistical mechanics, and for another, quote, nobody knows what entropy really
+[27:32] is, so in an argument, you'll always have the advantage. I looked into it, it's probably
+[27:37] probably apocryphal, but there seems to be a grain of truth to this. Now, whatever the true story is,
+[27:42] Shannon did call this quantity entropy, and he denoted it with the letter h. And it's fun to
+[27:47] take a moment to play around with this graphic to build a little intuition. The more evenly
+[27:52] distributed a probability distribution, the higher the total entropy. Whereas if we squish things to
+[27:58] become very uneven, maybe with one event dominating the probability space, this would have a very low
+[28:03] entropy, since that one overwhelmingly probable event carries correspondingly
+[28:08] little information. And then also if you divide up the probability space even
+[28:12] more, meaning it's distributed over more total possible symbols, each one has more
+[28:17] information, so the total entropy is higher. And once more it's fun to kind of
+[28:22] slosh everything around, where a very skewed distribution gives lower total
+[28:26] entropy, whereas a more even spread gives us higher entropy. The vague qualitative
+[28:32] The qualitative intuition here is that entropy measures the amount of uncertainty in a distribution,
+[28:37] but the more precise understanding, justifying why it deserves to be given in units of bits,
+[28:42] is that it describes the minimum number of bits per symbol necessary to encode a message
+[28:47] following this distribution.
+[28:49] That statement, and everything we just covered, is more or less the content of a core theorem
+[28:54] in Shannon's 1948 paper that kicked off information theory, the noiseless coding theorem.
+[29:00] It states that no encoding can ever be more efficient than this limit,
+[29:04] and even more strongly, he showed that it's always possible to get arbitrarily close to this limit.
+[29:10] Now like I said, this expression only applies in cases where every symbol follows the same distribution,
+[29:16] but Shannon was of course keenly interested in a more general setting,
+[29:20] where the probabilities for each new symbol don't necessarily follow the same distribution.
+[29:24] In particular, he spent a ton of time contemplating the compressibility of natural language.
+[29:30] This requires a more general notion of entropy, something known as the entropy
+[29:33] rate for a stochastic process. But it's the same basic question. What is the average information
+[29:39] per symbol? Except in this case, we're now averaging over all possible messages. This is
+[29:45] almost never a clean calculation that you can perform with some clean visual like the one we
+[29:49] were just playing with. After all, what formula describes the probability distribution for
+[29:54] language. So if you hear reference to the entropy of language, this is well beyond what any exact
+[30:01] calculation can give you. Hence why Shannon turned to estimates based on observation. And again,
+[30:06] his methodology was not just data analysis. It's not some function that you can perform on a corpus
+[30:12] of text. In order to get a satisfying estimate on compressibility, he found himself inevitably
+[30:18] needing to probe at intelligent models of language. When his interviewees had at least
+[30:23] 100 preceding letters of context, he estimated the entropy of English to be about one bit per
+[30:28] character. This is a pretty wild number when you think about it, because it suggests that English
+[30:33] could be compressed down to just a single yes or no answer for each character. Wild as that sounds,
+[30:40] in the third part here, I will show you that algorithm I've referenced, where if you're allowed
+[30:43] to use a high-quality language model for encoding and decoding, you can get surprisingly close to
+[30:49] this limit in practice. Before then, it helps to understand a variation on entropy, known as cross
+[30:55] entropy, asking both how and why it's used in training large language models. If you want to
+[31:00] learn that, as well as a few fun related ideas like how large models are distilled into smaller
+[31:05] ones, and why on earth gzip can recover the structure between distinct languages, come join
+[31:11] me in part two. Regular viewers will know that my new experiment for this year is to have a virtual
+[31:17] career fair, a page at 3b1b.co slash talent, where this audience can explore aligned career
+[31:23] opportunities. The meaningful update is just how much more content there is now, mainly in the form
+[31:28] of featured interviews between me and the relevant teams. Here's my thinking. I feel like when you're
+[31:34] assessing potential jobs, it's almost impossible to get a true sense of what it's like to work at
+[31:39] a place just by poking around online, and you learn orders of magnitude more if you have a chance to
+[31:44] sit down for lunch with a couple team members.
+[31:46] My hope is to give you the vicarious version of that.
+[31:49] So if you're curious what I mean when I say these are all thoughtful and curious teams,
+[31:53] go take a moment to explore, I really think you'll enjoy it.

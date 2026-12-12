@@ -1,0 +1,602 @@
+[00:00] 当你将文本编码为二进制时  ||  Whenyouencodetextintobinary,
+[00:02] 通常希望使用尽可能少的数据  ||  it's oftennicetouse aslittledata aspossible,
+[00:05] 那么你自然会想  ||  soyou mightnaturallywonder,
+[00:06] 是否存在某种根本极限  ||  istheresomekindoffundamentallimit
+[00:08] 决定了文本压缩效率的上限？  ||  onhowefficientlytextcanbecompressed?
+[00:11] 默认的ASCII编码非常低效  ||  ThedefaultencodingwithAsCllisprettyinefficient.
+[00:15] 每个字符需要占用完整的8个比特  ||  Eachcharacterisrepresentedwitheightfullbits.
+[00:17] 如果你动点心思  ||  If youapplya littlecleverness
+[00:19] 将常用字符与较短的比特串关联  ||  associatingmorecommoncharacterswithsmallerbitstrings,
+[00:22] 可以将其降至平均每个字符约4比特  ||  youcangetthisdowntoanaverageofaroundfourbitspercharacter,
+[00:25] 而比这更聪明的方法  ||  andthenmuchsmartermethodsthanthat,
+[00:27] 还能利用长文本序列中的规律实现更优的压缩
+[00:32] 但话说回来极限究竟在哪？  ||  Butagain,what's the limit?
+[00:34] 我猜你们中很多人可能听过某个预估值  ||  I'mguessingmanyofyoumighthaveheard anestimatehere,
+[00:37] 我会在最后分享一个  ||  Iwillshareone attheend,
+[00:38] 但比任何单一数字答案更有趣的是  ||  butmuchmoreinterestingthan anysinglenumericalansweris
+[00:42] 到底该如何着手寻找答案  ||  howyouwouldevenapproachansweringit.
+[00:44] 这个问题至少可以追溯到1940年代  ||  Thisquestion datesbackatleast tothe1940s,
+[00:47] 克劳德?香农开创信息论的奠基之作  ||  withClaudeShannon'sseminalworkthatkickedoffinformationtheory.
+[00:50] 非常有趣的是他为解答此类问题而发展出的数学理论
+[00:55] 在现代机器学习中屡建奇功  ||  NanoGPT Animation has turnedouttobesurprisingly usefulformodernmachinelearning.
+[01:00] 以当今最显著的例子来说  ||  NanoGPT Animation by Clayton Rabideau at SynTensor Totakethesalientexampleoftoday,
+[01:02] 在训练大语言模型LLM时  ||  NanoGPT Animation by Clayton Rabideau at SynTensor whenlargelanguagemodelsaretrained,
+[01:04] 预训练阶段通常被描述为对下一个词元的预测
+[01:09] 通过优化所谓的交叉损失  ||  specificallyusingsomethingcalledcross-entropyloss.
+[01:13] 而交叉熵这个术语正是源自信息论  ||  Now thatterm,cross-entropy,hasitsroots ininformationtheory.
+[01:16] 但同样有趣的是信息论的一个结论表明  ||  Butwhat'salsointerestingisthatoneoftheconclusionsof informationtheory
+[01:20] 预测和压缩在数学上是等价的  ||  saysthatpredictionandcompressionaremathematicallyequivalent.
+[01:24] 本质是一体两面  ||  Theyturn out tobetwosides of the samecoin.
+[01:26] 这意味着你完全可以换个角度看预训练目标  ||  Whichmeans,youcanentirelyreframehowyouthinkaboutthepre-trainingobjective
+[01:31] 并不只是在预测下一个词元本身  ||  asnotreallybeingaboutnexttokenpredictionperse,
+[01:34] 而是在创造尽可能高效的文本压缩器  ||  butinsteadasbeing aboutcreating themostefficientpossibletextcompressor.
+[01:38] 稍后我会详细解释其原理但当你理解之后  ||  LaterIllexplainexactlyhowthatworks,butwhenyoudo,
+[01:41] 我想你会更清楚交叉熵的本质究竟是什么  ||  Ithinkitoffersmoreclarityonwhatthisnotionofcross-entropyreallyis,
+[01:45] 以及为什么我们要用它  ||  andwhyyou're using it.
+[01:47] 此外就我个人而言  ||  Also,Idon'tknowaboutyou,but tome atleast,
+[01:49] 相当迷人的是能够  ||  there'sjustsomethingveryintriguing about
+[01:50] 将压缩用作追寻智能的一个基本目标  ||  usingcompressionasafundamentalobjectivewhilepursuingintelligence.
+[01:55] 事实上甚至有人断言压缩就是智能  ||  Infact,somepeoplehavegonesofarastosay,compressionisintelligence.
+[02:01] 当然这很难做出严谨的评判  ||  Now,as stated,that'sahard claim tojudgerigorously,
+[02:04] 毕竟智能这个词本身定义就很模糊  ||  since intelligenceissucha squishy and ill-defined term.
+[02:07] 更稳妥的说法是压缩的数学理论  ||  Thesaferclaimwouldbethatthemathematicaltheoryofcompression
+[02:11] 与人工智能有着奇妙的关联  ||  isbizarrelyrelevantto artificial intelligence.
+[02:14] 尽管如此这句简练的断言仍发人深省  ||  Still,thepithyphrase isthought-provoking,
+[02:17] 所以这是三部曲视频的第一期  ||  so thisis the first in a trilogy ofvideos
+[02:19] 旨在奠定数学基础以探究这一断言的真正含义  ||  aimedatlayingdownthemathematicalfundamentalstoassesswhatthisclaimisreallygetting at.
+[02:25] 在接下来的约半小时里  ||  For thenext30minutesor so,
+[02:27] 我们将专注于理解压缩的极限  ||  youandIwillbefocusedonunderstandingthelimitsofcompression,
+[02:30] 并看看能否让你觉得自己也能重建  ||  andseeingifwecangetyoutofeel likeyoucouldhaverediscoveredthecoreidea
+[02:34] 香农无噪编码定理背后的核心思想  ||  behindShannon'snoiselesscoding theorem.
+[02:37] 这需要我们重新发现几个关键定义  ||  Doingsoinvolvesrediscoveringafewkeydefinitions,
+[02:40] 也就是信息量和  ||  namelythoseof information andentropy.
+[02:42] 把定义说成是需要去发现的东西听起来可能有点怪
+[02:47] 但好定义往往是某种深刻洞察的结晶  ||  butgreatdefinitionsareoften theresidueofsomekindof insight.
+[02:51] 这两个术语要用公式定义其实并不难
+[02:56] 但过早给出公式就有些剧透的嫌疑  ||  but doing so tooearly would spoila good story.
+[02:59] 更有趣的是看看自己如何不可避免地被引向这些概念
+[03:03] 通过思考压缩语言的极限问题  ||  by asking about the limitsof compressinglanguage.
+[03:06] 我希望你最后能注意到的是  ||  AndwhatIwantyoutonoticebytheendhere
+[03:08] 这个问题实际上无法回答至少香农做不到  ||  ishowwecan'treallyanswerthisquestion,oratleastShannoncouldn't,
+[03:12] 除非引入某种智能的概念  ||  withoutnecessarilyengagingwithsomenotionofintelligence.
+[03:19] 我们最终需要建模语言那当然相当复杂  ||  Wewillgettomodellinglanguage,whichiswonderfullycomplicated,
+[03:23] 但不妨先用一个简单的例子热身  ||  butithelpstowarmupwithasimplerexample
+[03:25] 其中的核心思想在重新发现的过程中不可或缺
+[03:30] 假设我们往遥远的月球发送了一个机器人  ||  Imagineyouhavearobotthatwehavesenttoafarawaymoon,
+[03:33] 其任务是在月球表面漫游并收集数据  ||  whosejobistowanderthesurface andcollectdata.
+[03:36] 我们在地球上向它发送移动指令  ||  FromhereonEarth,wesenditinstructionsforhowtomove
+[03:39] 指令仅限四种非常简单的操作  ||  thataregoing tobelimitedtofourverysimplepossibilities.
+[03:42] 上下左右  ||  Move up,down,left,orright,
+[03:45] 每一步的步长固定  ||  each onewithafixed stepsize.
+[03:47] 这里的微妙之处在于这些指令的分布并不均匀  ||  Thenuancewill bethattheseinstructions arenotuniformlydistributed.
+[03:52] 我们发送的指令中一半是上  ||  Half of everythingwe send isup,
+[03:54] 1/4是下  ||  one fourth of theinstructions aredown,
+[03:57] 1/8是左  ||  oneeighth are left,
+[03:58] 剩下1/8是右  ||  and the other eighth areright.
+[04:00] 取值比较随意毕竟只是个简单例子  ||  It's alittlecontrived,it'smeanttobea simpleexample,
+[04:03] 本着简单精神  ||  and in that spirit of simplicity,
+[04:05] 我们还假设每个指令都彼此独立  ||  we'realsogoingtoassumethateveryinstructionisindependent.
+[04:08] 它们是从这个分布当中采样的与之前的上下文无关  ||  Theyaresampledfromthisdistributionregardlessoftheprecedingcontext.
+[04:13] 当我们向这个遥远的机器人发送数据时  ||  Whenwesenddatatothisbotfaraway,
+[04:15] 发送的是由0和1组成的比特流  ||  we'redoingitasa streamofbits,ones andzeros,
+[04:17] 这非常慢成本也很高  ||  andit'sveryslowandcostlytodothat,
+[04:19] 所以今天的热身题自然就是  ||  sothenaturalquestion,thewarm-uppuzzleforyou today，
+[04:22] 最高效的“指令串到比特流”编码方法是什么  ||  istoaskwhatisthemostefficientpossiblewaytoencodetheseinstructionsasastreamofbits.
+[04:29] 在此我们想象有三个学生各自尝试作答  ||  Andhere,wemightimaginethreestudentswhoeachattemptananswer,
+[04:33] 一个很直接一个很聪明一个很理论  ||  onewhoisclever,andonewhoisverytheoretical.
+[04:38] 很直接的学生立刻举手说  ||  Thestraightforwardstudentimmediatelyraisestheirhandandsays,
+[04:41] 4条指令用2比特就行了  ||  well,foreachofthesefourinstructions,wecould justusetwobits.
+[04:45] 比如00上01下10左11右  ||  Maybe00encodesup,01encodesdown,10encodesleft,and11encodesright.
+[04:53] 在接收端机器人解码会很容易  ||  Onthereceivingend,thismakesitveryeasyfortherobottodecode.
+[04:56] 它只需将比特流拆分成两两一组  ||  It simplybreaksupthebitstreamintochunks of two,
+[04:59] 并将每一组转换为相应的指令  ||  andtranslateseachchunkintotheappropriateinstruction.
+[05:03] 这时聪明的学生指出  ||  Now,the cleverstudentpoints out,
+[05:04] 这样完全没有利用到  ||  well,thatdoesnothingtotakeadvantageofthefactthat
+[05:07] 上的出现频率远高于左或右这一事实  ||  upcomes upway morefrequently than left orright.
+[05:11] 他们提出一种方法为每个指令分配不同数量的比特  ||  Theyproposeamethodwhereweuseadifferentnumberofbitsforeachinstruction.
+[05:15] 我稍后会解释但我必须指出  ||  I'llexplainitinjustasecond,butIdowanttocalloutthefactthat
+[05:18] 一旦你让不同的指令占用不同数量的比特
+[05:22] 机器人该怎么解码就不明显了  ||  it's certainly not obvious that therobotisgoing toknowhowtodecodeit.
+[05:26] 毕竟它得知道在哪里划分隔线  ||  Afterall,itneedstosomehowknowwheretodrawthedividinglines.
+[05:31] 当然第二个学生很聪明早就想到了这点  ||  Now,beingveryclever,thesecondstudenthasthoughtthatthrough,
+[05:34] 但我还是铺开来讲一下更直观  ||  butit'seasiesttoexplainifIjustkindoflayitallout.
+[05:37] 他建议让单比特0表示上  ||  What theysuggestisletting thesinglebit Orepresentup,
+[05:41] 两比特10表示下  ||  letting the twobits10representdown,
+[05:44] 110表示左111表示右  ||  using110for left and111forright.
+[05:48] 你可以用简单的加权和  ||  You cancalculatetheaveragenumberofbitsperinstruction
+[05:51] 计算该方法的平均单指令比特数  ||  thatthiswouldrequirewithasimpleweightedsum.
+[05:53] 一半时候只用到1个比特  ||  Half thetime,onlyone bitisused,
+[05:56] 1/4的时候需要2个比特  ||  a quarterof thetime,twobits areneeded，
+[05:58] 剩下时候需要3个比特  ||  andtheremainingtimes,youneed threebits.
+[06:01] 加权求和得到每条指令1.75个比特  ||  Whenyou add this allup,asaweightedsum,youget1.75bitsperinstruction,
+[06:06] 这确实比朴素的每条指令2比特更好  ||  whichisindeedbetterthanthemorenaiveapproachofaflattwobitsperinstruction.
+[06:10] 第二个学生在最后两条指令上用了更多比特  ||  Thesecondstudentisspe
+[06:14] 但由于它们出现的频率低得多  ||  butbecausetheycomeupsomuchlessfrequently,
+[06:16] 最常见指令仅用1比特的收益足以弥补这点  ||  thisismorethanmadeupforby
+[06:21] 这个效率也能从实测中看出来  ||  Andyoucanseethisefficiencybearoutempiricallytoo.
+[06:24] 这是一组从该分布中采样的指令集  ||  Thisrighthereisasetofinstructionssampledfromthatdistribution.
+[06:28] 你会注意到很多上  ||  Youllnotice lots of ups,
+[06:30] 大约少一半的下  ||  abouthalf as many downs,
+[06:31] 以及更少的左和右  ||  andevenfewerleftsandrights.
+[06:34] 按这种编码将每个符号转成对应比特串时
+[06:38] 生成的比特序列确实比朴素方法更短  ||  theresultingsequenceofbitsisindeedshorterthanwhatthenaivemethodgave.
+[06:43] 我知道弹幕里肯定有人问  ||  ButIhear some of you asking,
+[06:45] 机器人怎么知道如何解码？  ||  howdoestherobotknowhowtodecodethis?
+[06:47] 能确定分隔线的划分方法没有歧义吗？  ||  Canwebesurethatthere'sanunambiguouswaytodrawthedividinglines?
+[06:51] 在编码术语中这四个比特串中的每一个  ||  Inthelingoofencodings,eachof thesefourbit strings
+[06:54] 用于编码指令的都被称为码字  ||  usedtoencodetheinstructionsiscalled acodeword.
+[06:57] 当我们一步步分析时  ||  And aswestepthrough thingshere,
+[06:59] 看看你能不能找出这个聪明学生遵循的规则
+[07:02] 以确保这些码字不会互相冲突  ||  tomakesurethattheircodewordsdon'tconflictwitheachother.
+[07:06] 其实你只需要从机器人的视角  ||  Andreally,youjustneed tolookatanexamplebitstream
+[07:08] 看一串示例比特流并仔细想一想  ||  fromtherobot'sperspectiveand thinkitthrough.
+[07:11] 假设它收到的第一个比特是1  ||  Let'ssaythat thatveryfirstbit that it receivesis a1.
+[07:14] 此时这可能是后三个指令中的任何一个
+[07:18] 下左右  ||  down,left, or right.
+[07:19] 如果紧接着是0那么它只能是下  ||  IfwhatfollowsisaO,thenitcanonlybedown.
+[07:23] 没有其他可能  ||  There is no other possibility.
+[07:25] 所以机器人可以将其记录为一条完整指令  ||  Sotherobotcanregisterthatasacompleteinstruction.
+[07:28] 从这里重新开始  ||  From there,starting fresh,
+[07:30] 如果接下来是0那一定编码的是上  ||  if whatfollows isa O,thatmustbe encoding up,
+[07:33] 因为没有其他可能  ||  sincethereisnootherpossibility.
+[07:35] 其他指令都不以0开头  ||  Nothing else starts with a 0.
+[07:37] 之后如果它看到1目前还有歧义  ||  Afterthat,if theyseea1,thisissofarambiguous,
+[07:39] 它是后三个码字中任意一个的前缀  ||  it'stheprefixforanyofthelastthreecodewords.
+[07:42] 如果下一个比特又是1则仍有歧义  ||  If thenextbitis another1,itremains ambiguous,
+[07:46] 它是后两个码字的前缀  ||  it's the prefix of the last two.
+[07:47] 但随后的0清楚表明这三个比特编码的一定是左
+[07:53] 简而言之机器人所要做的就是读取下一个比特
+[07:57] 直到形成一个完整码字的那一刻  ||  untilthemomentthatitformsacompletecodeword,
+[08:00] 就将其记录为一条完整指令  ||  atwhichpointitcanregisteritas a completeinstruction.
+[08:04] 退一步想这一切能成立的关键约束在于  ||  Ifyoustepbackand thinkaboutit,thekeyconstraintforthisalltowork
+[08:08] 任何码字都不能是另一个码字的前缀  ||  is that nocodeword canbeaprefixof anotherone.
+[08:12] 例如假设你试图引入第五条指令  ||  Forexample,let'ssayyoutriedtointroducesomefifthinstruction
+[08:15] 其码字为100  ||  that had thecodeword100.
+[08:18] 这会引起冲突因为读完10后  ||  Thatwould causeconflicts,because afterreading10,
+[08:21] 无法确定这应该是下  ||  it'snotclearwhetherthat'ssupposed tobe down,
+[08:23] 还是这第五条新指令的开头  ||  orif it'ssupposedtobethestartofthisnewfifthinstruction.
+[08:27] 避免这种冲突的编码方法  ||  Whenyou avoid thiskindof conflict,
+[08:29] 有一个专门的名称  ||  an encodingmethod like thishasa special name.
+[08:32] 业内称之为「无前缀码」  ||  It'sknown in thebusiness asaprefix-free code,
+[08:34] 还有个令人迷惑的别名  ||  orwhatisconfusinglysynonymous,
+[08:37] 「前缀码」其实更常被使用  ||  it'sactuallymorecommonlyknownasaprefixcode.
+[08:39] 选择无前缀码有一种非常直观的可视化方法  ||  And there'sareallynicewaytovisualizechoosingprefix-freecodes
+[08:43] 像这样用图表示所有可能的二进制串  ||  witha certain diagramthatrepresents everypossiblebinary string.
+[08:47] 该图还和我几分钟后  ||  Thisdiagramalsohassomehelpfulparallelswith
+[08:50] 想展示熵的方式有些相似之处  ||  howIwanttoshowentropyinjustafewminutes.
+[08:53] 这张图大概还是很直观的  ||  It'sprobablydecently intuitivewhat'sgoingon
+[08:55] 如果你停下来仔细观察  ||  ifyoujustpause and stareatit fora bit,
+[08:57] 但我还是点出几个重要特征  ||  but Ill call out theimportantfeatures.
+[08:59] 每一层展示了给定长度的所有比特串  ||  Eachlayershowseverybitstringofagivenlength,
+[09:03] 你会注意到  ||  andyou'll notice
+[09:04] 所有以0开头的都在图的左半边  ||  everythingthatstartswithaO livesonthelefthalfof thisdiagram,
+[09:12] 这个规律向上递归延续  ||  And thatsameideacontinuesrecursivelyasyougoup.
+[09:16] 所有以00开头的都在该1/4区域以上  ||  Soeverythingstartingwithoois abovethisquarterof thediagram,
+[09:24] 依此类推  ||  and so on.
+[09:25] 关键性质在于图中每个二进制串  ||  Inparticular,thekeypropertyisthateverybinarystringinthisdiagram
+[09:30] 都是其上方所有二进制串的前缀  ||  isaprefixforeverything thatsits aboveit.
+[09:34] 因此当聪明学生选择用单比特0表示向上时
+[09:40] 他实际上消耗了所有可能码字空间的一半  ||  4 88 2 theywereeffectivelyconsuminghalfofthespaceofallpossiblecodewordsbydoingso,
+[09:45] 因为无前缀性质禁止了所有以0开头的码字  ||  sinceeverythingstartingwithaOisnowprohibitedbasedonthisprefix-freeproperty.
+[09:51] 同理将10分配给下消耗了另1/4的空间
+[09:56] 剩下两条指令各占据了1/8的空间  ||  andtheremainingtwoinstructionseacheatupaneighthofthespace.
+[09:59] 你可以看到空间一点都没剩  ||  Youcanjustseehownothingisleftover.
+[10:02] 此时我猜你脑中应该有灵光初现了  ||  Andatthispoint,I'mguessing thatthere'ssomebellkindofresonating inyourmind,
+[10:07] 毕竟这些比例与每个指令出现的概率完全相同  ||  iventhatthesep
+[10:14] 事实上数据大小和概率之间这种隐约的关系  ||  Andinfact,thatticklingsensationofarelationshipbetweendatasizeandprobabilities
+[10:20] 正是信息论的根本洞察  ||  isexactlythefoundinginsightforinformationtheory.
+[10:23] 看着这赏心悦目的对齐关系  ||  Whenyoustare atthispleasing alignment,
+[10:25] 你可能会觉得聪明学生的方案不仅是更好  ||  itmightsuggestthatthecleverstudent'ssolutionisnotjustbetter,
+[10:29] 甚至可能是完美的  ||  maybeit'ssomehowperfect.
+[10:32] 但眼下这听起来像是个大胆的断言  ||  4 88 2 Butat themoment,thatfeelslikeabold claimtomake.
+[10:35] 你怎么知道不存在某种超级聪明的方法  ||  Howcouldyouknowthatthere'snotsomeultra-clevermethod
+[10:38] 能对极长的指令序列玩些花活  ||  thatdoessomethingfancywithreallylongsequencesofinstructions
+[10:41] 让每条指令的平均比特数降得更低？  ||  thatsomehowmakesitsotheaveragebitsperinstructiongetsevenlowerthanthis?
+[10:46] 这引出了第三个学生  ||  Thistakes usto the third student,
+[10:48] 思绪飘在天际没怎么考虑具体编码的实现  ||  headintheclouds,whohasnotreallybeenthinking aboutactual codesthattheycanimplement.
+[10:53] 而是在想最高效的完美编码会具有什么性质  ||  Theyhavebeenponderingwhatpropertiesaperfect,optimallyefficientcodewouldhave.
+[10:59] 他有个很聪明的想法主张说  ||  Theyhavethisreallycleveridea,whichistoarguethat
+[11:01] 随机噪声应该不可压缩  ||  randomnoiseshouldbeincompressible,
+[11:04] 因此一个完美的压缩算法  ||  and therefore,aperfectcompressionalgorithm
+[11:07] 输出的比特流应与随机噪声无法区分  ||  shouldproduceabitstreamthat'sindistinguishablefromrandomnoise.
+[11:11] 妙的是尽管这听起来很简单  ||  What'sneatis,eventhough thatsoundskindof simple,
+[11:13] 这实际上能引导你重新发明香农熵的概念  ||  thiscanactuallyleadyoutoreinventingtheideaofShannonentropy.
+[11:17] 当我说随机噪声时  ||  NowwhenIsayrandom noise,
+[11:19] 指的是每个比特有50%的概率是1或0  ||  whatImeanisthateachbitisa1ora0,with50%probability,
+[11:23] 并且所有比特之间相互独立  ||  and allofthebitsactindependentfromoneanother.
+[11:26] 不难证明第二个学生的编码确实符合这一规则  ||  It'snothardtoshowtha genuinelyfollowsthisrule.
+[11:31] 仔细想想消息以「上」开头的概率是50%  ||  Ifyouthinkaboutit.there'sa50%
+[11:36] 所以第一位有50%概率是0否则就是1  ||  so thatfirstbithasa50%chanceofbeing a 0,otherwiseit's a1.
+[11:41] 如果它是1则指令为「下」的概率是50%  ||  Andthenifitisa1,there'sa
+[11:45] 意味着下一位是0否则就是1  ||  meaning thenext bit is 0,otherwise it's a1.
+[11:49] 依此类推  ||  And so on.
+[11:50] 每个新比特确实就像独立抛一次硬币  ||  Eachnewbitreallydoesactlikeanindependentcoinflip,
+[11:53] 所以对接收方而言该压缩比特流确实像随机噪声
+[11:59] 但我为什么说随机噪声不可压缩呢？  ||  Butwhy amIsayingthatrandomnoiseisincompressible?
+[12:03] 为此我们完全站在接收方的视角来看  ||  Well,forthat,let'sreallyfocusonthingsfromthereceiver'sperspective.
+[12:06] 这里我们不再逐条指令去思考  ||  And here,instead of thinkinginstructionbyinstruction,
+[12:09] 不妨拉远镜头把整个消息当成讨论对象  ||  ithelpstozoomoutandframeourdiscussionintermsofentiremessages
+[12:13] 看看完整消息的编码长什么样  ||  andwhattheencodingforfullmessageslookslike.
+[12:16] 当接收方看到一个n位比特串表示某压缩信息时
+[12:20] 这只是可能收到的2条等长消息数之一
+[12:26] 关键是既然我们假设它表现像随机噪声  ||  nbits Andthencritically，becausewe'reassumingthislookslikerandomnoise,
+[12:30] 这2条消息一定是等概率的  ||  nbits all2tothenofthosemessagesmustbeequallylikely.
+[12:33] 必须说明我们不再仅仅局限于机器人的例子  ||  nbits Nowtobeclear,we'renotjusttalking about therobotexample anymore.
+[12:37] 我们那位天马行空的理论派学生的主张  ||  nbits Ourtheoretical head-in-the-cloudstudentreallywantstomakeanargument
+[12:40] 适用于完美压缩在任何数据类型下的样子  ||  nbits forwhatperfectcompressionlookslikeforanydatatype,
+[12:43] 比如压缩语言或压缩图像  ||  nbits likemaybewe'recompressinglanguageorcompressingimages,
+[12:47] 该论证要不依赖于  ||  nbits and theywantanargumentthatworksregardlessofthedetails
+[12:50] 具体压缩算法的实现  ||  nbits ofwhatspecificcompression algorithmyou'reusing.
+[12:53] 你或许有个模糊直觉在所有压到n位的消息中  ||  nbits Alooseintuitioninyourhead isthatmaybeamongallofthemessagesthatcompressdowntonbits,
+[12:58] 其中一些消息含有大量可预测的数据  ||  nbits someof themwouldcontainalargeramountofpredictabledata,
+[13:02] 而另一些源于少量不可预测的数据  ||  nbits whileotherswouldhavestartedasasmalleramountofunpredictabledata.
+[13:06] 但关键点在于  ||  n bits But the key point is that
+[13:07] 如果压缩后的比特流真的像随机噪声  ||  nbits ifthecompressedbitstreamreallydoeslooklikerandomnoise,
+[13:10] 即所有长度为n的比特串都等概率  ||  nbits meaning allof thebitstringsofsizenareequallylikely,
+[13:14] 那么所有被压缩的底层原始消息也必然等概率出现  ||  nbits itmustbethecasethatalltheunderlying esbeingcompressedwereequallylikelytoarise,
+[13:20] 具体来说概率就是1/2  ||  nbits andevenmorespecificallywithprobability1over2tothen.
+[13:24] 那么我为什么说它不可压缩呢？  ||  nbits Soagain,why amI claimingthatthisisincompressible?
+[13:28] 再拿出刚才那个图  ||  Well,let'spull upthatsame diagram,
+[13:29] 它代表了所有可能的二进制串空间  ||  representing the space of allpossiblebinary strings.
+[13:33] 此处我们可以把这2条等概率消息的编码  ||  Inthiscase,wecanthinkofalltheencodingsforour2tothenequallylikelymessages
+[13:39] 视为该图中某一层的比特串  ||  asbeingthebitstringsononelayerofthisdiagram.
+[13:43] 如果你尝试定义一种替代方案  ||  Ifyoutriedtodefineanalternatescheme,
+[13:45] 试图让某条消息用更少比特来提高效率  ||  whereyoutriedtobecomemoreefficientbymakingoneofthesemessagesusefewerbits,
+[13:50] 它会在图中向下移动  ||  itwouldmoveloweronthediagram,
+[13:52] 从而与其他消息重叠  ||  whichmeansit thenoverlapswithsomeothermessage,
+[13:55] 该重叠消息就得移到别处  ||  soyouwould havetoputthatothermessagesomewhereelseinthisdiagram.
+[13:59] 最起码这意味着它将与第三条消息共享空间  ||  Atminimum,thatmeansit'ssharingaspacewithyetathirdmessage,
+[14:03] 从而迫使后两条消息被推高一层  ||  and thoselast twohavetokindofgetbumped uponelayer,
+[14:06] 各自多用一比特来消除歧义  ||  requiringthatextrabitforeachofthemtodisambiguate.
+[14:09] 这里省了1比特别处就得多花2比特  ||  Sosavingonebitoverherecostsyoutwobitselsewhere.
+[14:13] 有点像把毯子上的凸起按下去  ||  You'rebasicallypushing downabumpontherug,
+[14:15] 却看到它在别处鼓得更高  ||  onlytoseeitpopupevenworseinanotherspot.
+[14:19] 通常而言任何用较低层比特串编码的消息  ||  Ingeneral,anymessageencodedwithastringloweronthisdiagram
+[14:23] 都会吃掉超过自己份额的空间  ||  isgoingtobeeatingupmorethanitsfairshareof thespace,
+[14:26] 迫使多个其他消息挤进更小区域  ||  whichforcesmultipleothermessagestooccupyasmallerregion,
+[14:30] 顶到更高层  ||  bumping themhigher up,
+[14:31] 从而编码效率更低  ||  meaningthey'reencodedlessefficiently.
+[14:33] 我猜这对各位观众来说应该非常直观  ||  I'mgoingtoguessthatit'sdecentlyintuitiveforeveryonewatching
+[14:36] 对于等概率消息最高效的方案  ||  thatthemostefficientschemehereforequallylikelymessages
+[14:39] 就是赋予它们相同数量的比特  ||  istogivethemallthesamenumberofbits,
+[14:41] 但我认为该图确实给出更具体的视角  ||  butIdothinkthediagramgivesamoreconcretewaytosee
+[14:44] 说明为何不这样就会得不偿失  ||  whyyouendupwithunfavorabletrade-offsotherwise.
+[14:47] 一旦有了“完美压缩像随机噪声”这个想法
+[14:51] 这正是我在开头提到的  ||  thisis exactly thekind of thingI wasreferencing intheintro,
+[14:54] 洞察如何引导你得到定义  ||  abouthowinsightscanleadyoutodefinitions.
+[14:57] 注意我们基本上是在说完美压缩后用n位的消息
+[15:03] 其概率必定是1/2即2-n  ||  musthaveaprobabilityof1over2tothen,or2tothenegativen.
+[15:08] 两边取以2为底的对数再取反  ||  Ifyoutakethelogbase2ofbothsideshereandthennegate,
+[15:11] 这等同于说分配给一条消息的比特数n
+[15:15] 假设是完美压缩  ||  assuming perfectcompression,
+[15:17] 等于-log2(p)  ||  is negativelogbase 2ofp,
+[15:19] 其中p是它出现的概率  ||  wherepistheprobabilityofoccurring.
+[15:22] 这个负对数表达式是整个信息论的基本公式
+[15:28] 到目前为止我都在努力让这个值显得像是  ||  Everythinguptothispointismetryingtomakethisvaluefeellikesomething
+[15:32] 你在追问完美压缩时必然自己得出的东西  ||  youareinevitablydrawntoby asking aboutperfectcompression,
+[15:36] 而不是我们一开始抛出的某种随意定义  ||  ratherthanitfeelinglikesomearbitrarydefinitionthatwestartwith.
+[15:40] 有些学生确实需要点时间适应这个负对数  ||  Somestudentsdofind thisnegativelog takes alittlegettingusedto.
+[15:43] 没意识到p是分数的话它看起来像负值
+[15:47] 但真正直观的理解方法是它在问  ||  butreallytheintuitivewaytoread itisthatit'sasking
+[15:50] 需要将可能性空间对半切多少次才能到达某个量
+[15:55] 来我拉个坐标轴展示-log2(p）的图像
+[16:00] 我也见过有些作者默认将其写成log2(1/p)
+[16:05] 你也许觉得这个更直观  ||  whichmaybeyoufindmore intuitive.
+[16:07] 你也可以将其看作logvz2（p）  ||  Youcould alsothinkof it asthelogbase1halfofp,
+[16:09] 我倒没见谁真的这么用过  ||  whichI'veneverreallyseenanyoneleaninto,
+[16:11] 但我个人倒是挺喜欢把它当做惯例的  ||  butpersonallyIwouldbequitepartialtothatasaconvention.
+[16:15] 无论怎么写香农意识到的是  ||  Now,howeveryouwriteit,whatShannonrealizedisthat
+[16:18] 这种方式非常有用用来思考消息所含信息量  ||  thisisaveryusefulwaytothinkabouttheinformationthatamessagecontains
+[16:22] 即使字面意义上的完美压缩是不可能的  ||  evenwhenliteralperfectcompressionisnotpossible
+[16:25] p不再是完美的2的幂  ||  andpisnolongeracleanpowerof2,
+[16:28] 这意味着此处的输出将是某个小数  ||  whichwouldmeanthattheoutputhereissomefractionalamount.
+[16:31] 实际上他将该表达式定义为一个事件的信息量  ||  Infact,hedefinedthisexpressi betheinformationofanevent.
+[16:36] 我常常想象的是将事件概率视为扇形图  ||  TheimageIsometimeshaveinmyheadistopicturetheprobabilityofaneventwithalittlepiechart，
+[16:42] 而信息量就是上方的柱子  ||  and theinformationisthisbaraboveit
+[16:44] 随着概率趋近于0柱会被不断顶高  ||  thatgetskindofpumpeduptobetallerastheprobabilityissqueezedclosertozero.
+[16:49] 即低概率消息包含大量信息量  ||  Thatis,unlikelymessages contain alotofinformation,
+[16:53] 反之概率趋近100%柱会变矮  ||  and thebarisrelaxedtogetshorterastheprobabilityapproaches100%.
+[16:58] 高概率消息包含极低信息量  ||  Highlyexpectedmessagescontainverylowinformation.
+[17:02] 我要明确一下这个定义是有实际内涵的  ||  Iwanttobeclearthatthereiscontenttothisdefinition.
+[17:05] 它不仅仅是重新缩放概率  ||  It'smorethanjustrescalingprobabilities,
+[17:08] 仿佛只是换了个单位  ||  asifconverting toanalternateunitsystem.
+[17:10] 你已经看到了核心思想  ||  You've alreadyseenthecoreidea.
+[17:12] 在一个完美的压缩方案中  ||  OitS In aperfect compression scheme,
+[17:14] 分配给完整消息的比特数  ||  thenumberofbits allocated toafull message
+[17:16] 精确等于这个信息量  ||  preciselyequalsthisinformationcontent.
+[17:20] 当然完美压缩并非总能实现  ||  Now,of course,perfectcompressionisnotalwayspossible.
+[17:22] 你消息的概率多半不是2的整数次幂  ||  Yourprobability'smessages are likelynotperfectpowersof2.
+[17:26] 因此更一般的表述是一条消息的信息量  ||  Sothemoregeneralwayyouwouldframethisistosaythattheinformationofamessage
+[17:30] 为其可压缩的程度给出了下界  ||  givesyoualowerboundonhowmuchitcanbecompressed,
+[17:33] 至少对所有可能消息取平均时是这样  ||  at leastwhenyouaverageoverallpossiblemessages.
+[17:36] 压缩算法完全可能对某个特例过拟合  ||  It'sperfectlypossibletooverfitacompressionalgorithmtoonespecificcase.
+[17:41] 要真正理解信息量和分数比特的关系  ||  Andtoreallywrapyourmindaroundinformationandfractionalbits,
+[17:44] 我们必须跳出这个热身例子上点强度  ||  weneedtostepupourgamebeyondthatwarm-upexample.
+[17:47] 看对于机器人概率太过完美了  ||  See,withtherobot,theprobabilitieswereoverlyclean.
+[17:50] 它们全都是2的整数次幂  ||  Theywere all perfectpowersof2,
+[17:52] 使得每个符号的信息量能精确对应整数个比特
+[17:56] 但香农更关心压缩极限问题在  ||  ButShannonwasveryinterested inthisquestionof limitsoncompression
+[18:00] 现实复杂情况下的情景  ||  formuchmorerealisticand complicatedcases,
+[18:02] 比如自然语言  ||  like natural language.
+[18:04] 例如这里我展示一个短语中每个新字母的概率  ||  orohabiitie
+[18:09] 来自我本地运行的小型GPT模型  ||  atleastasdeterminedbya littleGPTthatI'mrunninglocally.
+[18:13] 顺便说一句如果模型给出的概率  ||  And,bytheway,iftheprobabilitiesprovidedbyamodel
+[18:16] 让你觉得与实际语言的概率存在差异  ||  feellikethosemightbedistinctfromtheprobabilitiesofactual language,
+[18:20] 这种疑虑完全合理  ||  youwouldberighttoraiseaneyebrow.
+[18:22] 记住该想法  ||  Hold on to that thought.
+[18:23] 它稍后会非常关键  ||  Itbecomesveryrelevantlater.
+[18:25] 语言的一大核心差异在于一切都高度依赖上下文  ||  Onekeydifferencewithlanguage dependentoncontexteverythingis. isbowheaylyc
+[18:30] 你看到的每个新字母的概率分布  ||  Theprobabilitydistributionforeachnewletteryousee
+[18:33] 高度依赖于前面所有的内容  ||  ishighly,highlycontingentoneverythingthatcamebefore it.
+[18:37] 另一个重大差异是这些概率  ||  Theotherbigdifferenceisthatalloftheseprobabilities
+[18:39] 显然不可能都是干净的2的整数次幂  ||  areobviouslynotgoingtobeclean,perfectpowersof2.
+[18:43] 因此如果你计算其中每一个的香农信息量  ||  SoifyoucomputetheShannoninformationofeachoneofthese,
+[18:46] 也就是取以2为底的负对数  ||  meaningyoutakethenegativelogbase2,
+[18:48] 你看到的所有数字都是小数  ||  allthenumbersthatyouseearefractionalamounts.
+[18:51] 同样粗略解释这些数并不难  ||  Andagain,givingavagueinterpretationofwhatthesemeanisreallynothard.
+[18:56] 高度可预测字母信息量低  ||  Informationcontentislowforverypredictableletters,
+[19:02] 但各位观众都足够聪明必定渴望更精确的解释
+[19:06] 解释为什么这些值以比特为单位  ||  onethatjustifieswhythesevaluesdeservetobegiventheunitsofbits.
+[19:10] 毕竟不可能存在某种完美编码  ||  Imean,it'snot likethere'sgoingtobesomeperfectencoding
+[19:14] 让这个字母1的码字恰好是4.19个比特  ||  wherethisletterihasacodewordthatissomehow4.19bits,
+[19:19] 或让这个极易预测的。只用一丁点比特来编码  ||  justanarrowsliverofabit.
+[19:24] 它的真正含义与编码整条消息有关  ||  Thereal meaning isrelatedtoencodingentiremessages
+[19:27] 并为它们的压缩提供一个界限  ||  andcoming upwithabound on theircompression.
+[19:30] 完整短语的概率比如我这里展示的  ||  Theprobabilityforafullphrase,like theoneI'mshowinghere,
+[19:34] 等于连续的新字母概率相乘  ||  lookslikemultiplyingtheprobabilitiesforeachsuccessivenewletter,
+[19:38] 这里我要再次强调这些连续字母的概率  ||  whereagain,Illemphasizethatthesesuccessiveletters'probabilities
+[19:42] 都是以之前内容为条件的条件概率  ||  areconditionedonwhatcamebefore.
+[19:44] 这本质上就是概率的链式法则  ||  Thisisessentiallythechainrulefromprobability.
+[19:47] 我希望你注意它与对数的契合度有多完美  ||  Iwantyoutonoticehownicelythisplayswithalogarithm.
+[19:50] 如果你求整条消息的信息量  ||  If youaskfortheinformationof thatfull message,
+[19:53] 将其代入负对数表达式  ||  takingthisnegativelogexpression,
+[19:56] 因为对数把乘法变加法  ||  becauselogarithmsturnmultiplicationintoaddition,
+[19:59] 这会巧妙拆分为单个字母信息量之和  ||  thisbreaksupreallynicelyasthesumoftheinformationforeachindividual letter.
+[20:04] 在三部曲的最后一部分  ||  In the final part of this trilogy,
+[20:06] 我将带你了解一种特定的压缩算法  ||  I'mgoingtowalkyouthroughaveryspecificcompressionalgorithm
+[20:09] 它真能将该文本压缩到仅与此值相差一两个比特  ||  inoneortwobitsofthisvalue.
+[20:13] 它不再是把每个字符映射到预设码字那么简单
+[20:17] 但你仍能有一种很直接的思路  ||  butyou neverthelessget thisverydirectsense of thinking about
+[20:20] 将每个字母的分数信息量相加  ||  addingupthefractionalinformationcontentofeachletter
+[20:25] 从而决定最终所用编码的长度  ||  todeterminethelengthofthefinalencodingthatyouuse.
+[20:28] 这就是核心思想  ||  So that's thekeyidea.
+[20:29] 即使你需要将其联系到真实数据大小时  ||  Evenif,bythetimeyouneedtorelatethistoactualdatasizes,
+[20:33] 数值会被舍入到最近的整数  ||  thingswillgetroundedofftothenearestwholenumber,
+[20:35] 香农意识到的是在这个更高抽象层上运作是多么有效  ||  1bit whatShannonrealized isjusthowusefulitistoworkatthishigherlayerofabstraction,
+[20:40] 此处信息量数值能自由连续变化  ||  where allyourinformationis allowedtofreelybecontinuous
+[20:43] 相继事件的信息量也能漂亮相加  ||  0 and informationofsuccessiveeventsreallynicelyaddstogether.
+[20:48] 尽管如此退一步想象你正在  ||  Still,ifyoustepbackandimagineyourself
+[20:50] 认真评估语言的根本可压缩性  ||  veryseriouslyassessingthefundamentalcompressibilityoflanguage,
+[20:54] 这一切都取决于你如何知道每个后续字母的概率
+[20:59] 在这些动画中我一直用语言模型来演示  ||  Here,forallthese animations,I'vebeenillustrating things using alanguage model,
+[21:03] 但首先这未必等同于语言背后的真实概率
+[21:09] 其次我们甚至不清楚“语言的真实概率”到底是什么  ||  probabilitiesoflanguage.
+[21:14] 所以在这里我认为最有启发的是先回到过去
+[21:18] 看看香农本人是如何思考这一切的  ||  andseehowShannonhimself thoughtaboutallofthis
+[21:21] 远在语言模型和现代数据分析出现之前  ||  longbeforelanguagemodelsormoderndataanalysis.
+[21:24] 他早期关于语言信息量的一些实验  ||  Someofhisearliestexperimentsontheinformationof language
+[21:27] 涉及观察特定的短字符序列  ||  involvedlookingatspecificshortsequencesofcharacters,
+[21:31] 也就是常说的长度n的字符长度序列  ||  what youoften hearreferred to asn-grams,
+[21:33] 然后统计后面通常会跟什么  ||  andthentrackingthestatisticsofwhattendedtofollow.
+[21:36] 比如说如果你扫过几本书  ||  So,forexample,if youscan throughafewbooks,
+[21:38] 注意每次出现th后  ||  andyounoticeeverysingletimethetwolettersthcomeup
+[21:42] 记录后面通常跟什么字母  ||  andyourecordwhatletterstend tofollow,
+[21:44] 你就能建立一张字母表  ||  youcouldbuildupatableofthoseletters
+[21:46] 让统计数据作为你关心的概率样本  ||  andletthosestatisticsrepresentasamplefortheprobabilitiesyou careabout.
+[21:50] 现有的问题是这对于较长的字母序列完全行不通
+[21:54] 尤其是分析书中从没出现过的字符串  ||  most notably,anystring of text thatnevershowsupinall of thebooksthatyou're analyzing.
+[21:59] 尽管如此讨论这种长字符串后面预计接什么完全合理
+[22:05] 甚至可以说更为重要  ||  Infact,if anything,it'smoreimportanttotalkaboutthosecases,
+[22:08] 毕竟上下文窗口越长后续内容越可预测
+[22:12] 也就能利用这种可预测性获得更好压缩
+[22:17] 因此香农没有只用原始统计  ||  So instead ofusingrawstatistics,
+[22:19] 稍晚一些他分析了身边另一个英语模型  ||  littlebitlater，ShannonanalyzedadifferentmodeloftheEnglishlanguagethathehadavailabletohin
+[22:24] 他的妻子贝蒂  ||  his wife Betty.
+[22:26] 故事是香农拿出一本书  ||  As the story goes,Shannon pulled outa book
+[22:28] 开始让贝蒂逐个猜下个字母  ||  andbeganaskingBettytoguesseachnextletter.
+[22:31] 然后香农会逐字母记录下她的猜测  ||  Shannonwouldthentranscribeherguessesletterbyletter.
+[22:34] 每次她猜错他就写下正确字母  ||  Everytimesheguessed incorrectly,hewrote downthecorrectletter,
+[22:38] 而每次她猜对他就用短横线代替  ||  andthenwheneversheguessedcorrectly,hewould justreplaceitwithadash.
+[22:43] 他的想法是他创造的这个转录版本  ||  Theideawasthatthistranscribedversionhewascreating
+[22:46] 实际字母比原文更少  ||  hasfeweractual lettersthantheoriginal,
+[22:49] 但他的核心观点是它包含同等的信息量  ||  buthispointwasthatitcontainedthesameamountofinformation,
+[22:52] 至少以下意义上如此：  ||  at least in the following sense:
+[22:54] 如果他能以某种方式获得妻子的完美克隆  ||  Ifhecouldsomehowobtainanexactreplicaofhiswife
+[22:57] 再玩一次猜字母游戏  ||  and conducttheguessing game again,
+[22:59] 他只需向她提供这缩减版的文本  ||  hewouldonlyneedtosupplyherwiththisreduced text.
+[23:02] 这些字母本身就能提供恰到好处的提示  ||  Theselettersbythemselveswouldprovidejusttherightprompting
+[23:06] 让他的克隆妻子精确重现原文  ||  forhisduplicatewifetoexactlyreproducetheoriginal.
+[23:09] 当然现实中一个人未必两次都猜同一个字母  ||  Ofcourse,inpractice,apersonwouldn'tnecessarilyguessthesamewaytwice,
+[23:13] 尽管这定性表达了压缩源自可预测性的想法  ||  andwhilethisqualitativelyconveyedtheideaofpredictabilityallowingforcompression,
+[23:18] 但这还算不上对信息量的度量  ||  itwasn'tyetameasurementofinformation.
+[23:21] 又过了不久在他1950年的论文  ||  A bit laterstillinhis1950paper,
+[23:24] 《书面英语的预测与熵》中  ||  PredictionandEntropyofPrintedEnglish,
+[23:26] 香农更新了实验设计以更稳健地处理  ||  Shannon updated the experimental designtogeta morerobustread
+[23:29] 英语平均信息量这个棘手问题  ||  onthisslipperyquestionoftheaverageinformationcontentinEnglish.
+[23:33] 这次他采访了更多人  ||  Thistimeinterviewingmorepeople,
+[23:35] 不再仅仅记录每次猜测正确与否  ||  insteadofjustloggingwhethereachguesswasrightorwrong,
+[23:38] 香农记录了一个人类猜测者需要猜多少次  ||  Shannonrecordedhowmanyguesseswerenecessaryforahumanguesser
+[23:42] 才能猜出正确的下一个字母  ||  tocome upwiththecorrectnext letter.
+[23:45] 除此之外他还设计了一整套方法将所需的猜测次数  ||  Andthenseparately,hehadthiswholemethodfor orassociatingthenumberofguessesrequired
+[23:49] 与人对真实下一个字母赋予的隐含概率关联起来
+[23:55] 其中细节稍显繁复  ||  The details of that are a little bit inthe weeds,
+[23:57] 但我想强调的大观点是他在分析语言时  ||  but thebroaderpointIwanttomakeishow,in analyzinglanguage,
+[24:01] 并没有只翻书做纯数据分析  ||  hewasn't justdoingpure data analysislooking throughbooks.
+[24:04] 他是在探究一个潜在的语言模型  ||  Hewastryingtoprobeatanunderlyingmodelof language,
+[24:08] 即受访者的大脑  ||  namelytheinterviewee'sbrain.
+[24:10] 他对话的这些大脑实际上被视作黑盒  ||  Thesebrainsthathecould talktowere effectively treatedasblackboxes,
+[24:14] 其对语言有着精妙却难以言表的理解  ||  oneswithasophisticatedandyetindescribableunderstandingoflanguage
+[24:19] 以及根据上下文预测字符的能力  ||  andanabilitytopredictcharactersbasedonthecontext.
+[24:23] 而如今2020年代  ||  Now these days,in the 2020s,
+[24:25] 我们已经从仅仅调用处理语言的黑盒  ||  wehavegonefrommerelyinterrogatingblackboxesthatprocesslanguage
+[24:28] 走向了设计黑盒  ||  to designing them.
+[24:30] 你我之所以在此  ||  ThereasonthatyouandIarehere,
+[24:32] 重温信息论的根源  ||  revisitingtherootsofinformationtheory
+[24:34] 并研究语言的可压缩性  ||  and thisstudyofhowcompressiblelanguageis,
+[24:37] 正是因为现代机器学习中有大量数学模型  ||  isbecauseofhowmuchof themathinmodernmachinelearning
+[24:40] 利用了在此领域诞生的公式  ||  leveragestheformulasthatemerged inthisfield.
+[24:43] 除了信息量本身的定义  ||  Asidefromthedefinitionofinformationitself,
+[24:46] 还有三个核心表达式我希望你能亲手重新发现  ||  therearethreemorekeyexpressionsthatIwantyoutofeellikeyoucouldhaverediscovered,
+[24:51] 不只是因为重新发现能让记忆更深刻  ||  notjustbecauserediscoverymakesthemmorememorable,
+[24:54] 还因为见证它们如何从压缩研究中自然产生
+[24:58] 会给你更坚实的基础从而评估那个  ||  givesamoresolidgroundfromwhichyoucanassessthat
+[25:01] 发人深省的「压缩与智能」的关联  ||  thought-provokinginterplaybetweencompressionandintelligence.
+[25:05] 你完全可以重新发明第一个概念了也就是「熵」
+[25:10] 想象你有任意一种信号可被视为符号序列
+[25:14] 无论是那四条机器人指令英语语言  ||  whetherthat'sthefourrobotinstructions,theEnglishlanguage,
+[25:17] 还是任何你能想到的  ||  orreally anythingelseyou dreamup.
+[25:19] 熵问的是每个符号的平均信息量  ||  Entropyasksaboutthe averageamountofinformationforeachsymbol,
+[25:24] 接着基于我们刚才讨论的一切  ||  and thenbasedoneverythingwe'vebeendiscussing,
+[25:26] 即「完美压缩的结果像随机噪声」  ||  whereperfectcompressionlookslikerandomnoise,
+[25:29] 以及在这种情况下一条消息所用的比特数  ||  andhow,inthatcase,thenumberofbitsusedforamessage
+[25:32] 等于该消息包含的信息量  ||  isthesameastheinformationcontentofthatmessage,
+[25:35] 这又能巧妙拆为所有符号的信息量之和  ||  whichagainbreaksdownreallynicelyasthesumoftheinformationofallthesymbols.
+[25:39] 衡量每个符号平均信息量这个问题  ||  Thisquestionofmeasuring the averageinformationpersymbol
+[25:43] 实质上是在问压缩的极限  ||  isbasically asking aboutthelimitofcompression.
+[25:46] 它为某信号的压缩长度给出了一个下界  ||  Itwouldgiveyoualowerboundonhowefficientlyagivensignalcouldbecompressed.
+[25:51] 我们早在一种情境下计算过这玩意了  ||  Andyou andIalreadycalculatedthisinonesetting,
+[25:54] 当时我们用加权和求出了每个指令的平均比特数
+[25:57] 给机器人制定了完美编码  ||  fortheperfectencodingoftherobotcase.
+[26:00] 因为这个编码非常完美  ||  Basically,becausethatencodingwasperfect,
+[26:02] 每个符号的码字长度都恰好等于其信息量
+[26:07] 所以实际上我们算的就是每个符号的平均信息量  ||  nformationpersymbol.
+[26:11] 推广开来就是下面这样  ||  To generalize this,here's how that looks.
+[26:13] 对于任意给定的  ||  For any given probability distribution,
+[26:16] 描述所有可能符号的概率分布  ||  characterizingwhateversymbolsyourmessagesaremadeoutof,
+[26:19] 每个符号的平均信息量应该是  ||  theaverageinformationpersymbolshouldlooklike
+[26:22] 累加分布中每个概率p乘以-log2p的结果  ||  pinthatdistribution.
+[26:29] 注意下我们如何可视化该表达式的  ||  And take a momenttonoticehowwe'revisualizing this expression.
+[26:32] 整个视频中我们一直用堆叠水平横条来表示概率分布
+[26:37] 每个横条的宽度等于其概率  ||  whereeachbar'swidthisequaltoitsprobability,
+[26:40] 所以总长为1  ||  soaltogether they add uptobe1.
+[26:43] 而在每个横条上方  ||  Now,above eachone of those,
+[26:45] 我放了一个矩形高度为其对应的信息量
+[26:50] 即-log2(p)  ||  thenegativelogbase2ofthatprobability.
+[26:54] 那么上方的加权和即每个符号的平均信息量  ||  Sotheweightedsumuptop,theaverageinformationpersymbol,
+[26:58] 可以视为所有矩形的总面积  ||  canbethoughtofasthetotalareaofalltheserectanglestogether.
+[27:02] 这还不完全普适  ||  This is not yetfully general.
+[27:03] 它仅描述了符合特定情景的压缩极限  ||  Itonlydescribesthecompressionlimitincaseswhere
+[27:06] 即每个新符号都遵循同一个分布  ||  everynewsymbolfollowssomeidenticaldistribution.
+[27:10] 机器人例子中确实如此英语中则不然  ||  That'strueintherobotcase,butit'snot true inEnglish,forexample.
+[27:14] 尽管如此它仍极为重要值得有一个名字  ||  Nevertheless,it'simportant enough to deserve a name.
+[27:17] 有个好玩的故事说冯诺伊曼据说建议香农  ||  And there'safunstoryabouthowJohnvonNeumannsupposedlytoldShannonthat
+[27:21] 应该将该表达式命名为  ||  he should call this expressionentropy,
+[27:23] 一是因为它类似于统计力学中已有的熵表达式
+[27:29] 二是因为「没人真正知道熵是啥玩意」  ||  andforanother,quote，nobodyknowswhatentropyreallyis,
+[27:33] 「所以争论时你永远会占上风」  ||  so inanargument,you'llalwayshave theadvantage.
+[27:36] 我查了下这多半是杜撰的  ||  Ilooked intoit,it'sprobably apocryphal,
+[27:38] 但似乎有一点真实成分  ||  but thereseemstobeagrainof truth tothis.
+[27:40] 当然无论真相究竟如何  ||  Now,whatever the true story is,
+[27:42] 香农确实将这个量称为熵  ||  Shannon did callthisquantity entropy,
+[27:45] 并用字母H来表示  ||  andhedenoteditwiththeletterH.
+[27:47] 花点时间摆弄这个图形建立一些直觉也挺有意思的  ||  aphictobuildalittleintuition.
+[27:51] 概率分布越均匀总熵就越高  ||  Themoreevenlydistributedaprobabilitydistribution,thehigherthetotalentropy,
+[27:57] 反之如果挤得很不均匀  ||  whereasifwesquishthingstobecomeveryuneven,
+[28:00] 比如某单一事件占据大部分概率空间  ||  maybewithoneeventdominatingtheprobabilityspace,
+[28:03] 熵就会很低  ||  thiswould haveaverylowentropy,
+[28:05] 因为那个极高概率发生的事件包含的信息量也相应极少
+[28:10] 另外如果你将概率空间划分得更细  ||  And thenalso,ifyoudivideuptheprobabilityspaceevenmore,
+[28:14] 意味着它分布在更多可能的符号上  ||  meaningit'sdistributedovermoretotalpossiblesymbols,
+[28:17] 每个符号就有更多信息量总熵也就更高  ||  eachonehasmore information,sothe totalentropyishigher.
+[28:21] 再来随便划拉下真的挺好玩的  ||  Andoncemore,it'sfuntokindofslosheverythingaround,
+[28:24] 极度偏斜的分布给出较低总熵  ||  whereaveryskeweddistributiongiveslowertotalentropy,
+[28:28] 而更均匀的分布给出更高的熵  ||  whereasamoreevenspreadgivesushigherentropy.
+[28:32] 这里模糊的定性直觉就是  ||  Thevaguequalitativeintuitionhere
+[28:34] 熵衡量了一个分布中不确定性的程度  ||  isthatentropymeasurestheamountofuncertaintyinadistribution,
+[28:38] 但更精确的理解  ||  but themoreprecise understanding,
+[28:39] 解释了为什么它以比特为单位  ||  justifyingwhyitdeservestobegiveninunitsofbits,
+[28:43] 是它描述了每个符号所需的最少比特数  ||  isthatitdescribestheminimumnumberofbitspersymbol necessary
+[28:47] 用于编码遵循此分布的消息  ||  toencodeamessagefollowing thisdistribution.
+[28:50] 这个表述以及我们刚刚讲过的一切  ||  Thatstatement,andeverythingwejustcovered，
+[28:52] 基本就是香农1948年开创信息论论文中的一个核心定理  ||  moreorlessthecontent
+[28:59] 即无噪编码定理  ||  the noiseless coding theorem.
+[29:01] 它指出任何编码都不可能比该极限更高效  ||  Itstatesthatnoencodingcaneverbemoreefficientthanthislimit,
+[29:05] 更强的是他证明了总能无限逼近这个极限  ||  andevenmorestrongly,heshowedthatit'salwayspossibletogetarbitrarilyclosetothislimit.
+[29:11] 就像我说的这个表达式只适用于  ||  NowlikeIsaid,thisexpressiononly appliesincases
+[29:14] 每个新符号都遵循同一个分布  ||  whereeverysymbolfollowsthesamedistribution,
+[29:17] 但香农当然更关注更一般的设定  ||  MPRESSION but Shannonwasofcoursekeenlyinterested inamoregeneral setting,
+[29:21] 即每个新符号的概率未必遵循同一分布  ||  wheretheprobabilitiesforeachnewsymboldon'tnecessarilyfollowthesamedistribution.
+[29:25] 具体来说他花费了大量时间思考自然语言的可压缩性  ||  ressibilityofnaturallanguage.
+[29:30] 这需要更一般化的熵概念  ||  Thisrequiresamoregeneral notionofentropy,
+[29:33] 被称为随机过程的熵率  ||  somethingknown astheentropyratefora stochasticprocess.
+[29:36] 但核心问题还是一样  ||  Butit'sthe samebasicquestion.
+[29:38] 每个符号的平均信息量是多少  ||  Whatistheaverageinformationpersymbol,
+[29:41] 只不过这次我们要对所有可能消息取平均  ||  exceptinthiscasewe'renowaveragingoverallpossiblemessages.
+[29:45] 这几乎不可能是一项干净利落的计算  ||  Thisis almostneveracleancalculationthatyou canperform
+[29:48] 也不像刚才能用直观图形来可视化  ||  withsomecleanvisualliketheonewewerejustplayingwith.
+[29:51] 毕竟怎样的公式能描述语言的概率分布？  ||  Afterall,whatformuladescribestheprobabilitydistributionforlanguage?
+[29:56] 所以如果你听到有人提及语言的  ||  Soifyouhearreferencetotheentropyoflanguage,
+[29:59] 那已经远超任何精确计算能给出的范围  ||  thisiswellbeyondwhatanyexactcalculationcangiveyou,
+[30:03] 这也是香农转向基于观察来估计的原因  ||  hencewhyShannonturnedtoestimatesbasedonobservation.
+[30:06] 再次强调他的研究方法绝不只是数据分析  ||  And again,hismethodologywasnotjustdata analysis.
+[30:10] 不是套用什么函数去跑一堆文本语料库  ||  It'snotsomefunction thatyou canperform onacorpusof text.
+[30:13] 为了得到令人满意的可压缩性估计  ||  Inordertogetasatisfyingestimateoncompressibility,
+[30:17] 他发现自己不可避免地需要探测智能的语言模型
+[30:22] 当受访者至少有前面100个字母作为上下文时  ||  Whenhisintervieweeshadatleast100precedinglettersofcontext,
+[30:26] 他估计英语的熵约为每字符1比特  ||  heestimatedtheentropyofEnglishtobeaboutonebitpercharacter.
+[30:30] 细想之下这个数值相当疯狂  ||  Thisisaprettywildnumberwhenyouthinkaboutit,
+[30:32] 因为它暗示英语可以被压缩至  ||  becauseitsuggeststhatEnglishcould becompressed
+[30:35] 每个字符只需一个简单的是/否来回答  ||  downtojustasingleyesornoanswerforeachcharacter.
+[30:39] 听起来很疯狂吧在第三部分  ||  Wild asthatsounds,inthethirdparthere,
+[30:41] 我会展示之前提到的那个算法  ||  IwillshowyouthatalgorithmI'vereferenced,
+[30:43] 如果编码和解码都允许使用高质量语言模型
+[30:48] 在实践中就能惊人地逼近这个极限  ||  you cangetsurprisinglyclosetothislimitinpractice.
+[30:51] 在那之前有必要先了解熵的一个变体  ||  Beforethen,ithelpstounderstandavariationonentropy,
+[30:55] 即交叉熵  ||  known as cross-entropy,
+[30:56] 看看它如何以及为何用于训练大语言模型  ||  askingbothhowandwhyit'susedintraininglargelanguagemodels.
+[31:00] 如果你想了解这些以及其他一些有趣的相关概念
+[31:03] 比如大模型如何蒸馏成小模型  ||  likehowlargemodelsaredistilledintosmallerones,
+[31:06] 以及GZIP到底为什么能恢复不同语种之间的结构  ||  andwhyonearthGZiPcanrecoverthestructurebetweendistinctlanguages,
+[31:11] 欢迎来看第二期视频  ||  come join me in part 2.
+[31:14] 老观众应该知道我今年的新企划  ||  Regularviewerswillknowthatmynewexperimentforthisyear
+[31:17] 是搞一个线上招聘会  ||  is tohave avirtualcareerfair,
+[31:19] 页面在3b1b.co/talent  ||  a page at 3b1b.co/talent,
+[31:22] 这里大家可以探索契合自己的职业机会  ||  wherethisaudiencecanexplorealignedcareeropportunities.
+[31:25] 真正值得更新的是现在内容多了很多  ||  Themeaningful updateisjusthowmuchmorecontentthereisnow,
+[31:28] 主要形式是我和相关团队的专题访谈  ||  AppliedAl,engineered forimpact mainlyintheformoffeaturedinterviewsbetweenmeandtherelevantteams.
+[31:33] 我是这么想的  ||  Here's my thinking.
+[31:34] 我觉得当你评估潜在的工作机会时  ||  arsiuce Ifeel likewhenyou're assessingpotentialjobs,
+[31:36] 光在网上翻翻基本不可能真正了解在那里工作到底啥感觉
+[31:41] 如果有机会和几位团队成员坐下来吃顿午饭了解到的信息会多几个数量级
+[31:47] 我希望给你一种身临其境的替代体验  ||  Frontier Research for Quantitative Trading Myhopeistogiveyouthevicariousversionofthat.
+[31:50] 所以如果你好奇为什么我说这些团队都思维活跃且充满好奇心  ||  So,ifyou'recuriouswhatImear
+[31:54] 不妨花点时间去看看  ||  go take amomenttoexplore.
+[31:55] 我相信你会喜欢的  ||  Ireallythinkyou'll enjoy it.
+[31:58]   ||  Juan Benet Ben Delo Keith Tyson Filip Rolenec Stenhen Rilev Otavin Gond
+[31:59]   ||  Goou Aadil Bhore Sinan Taifour Louis Herlands Linda Xie
+[31:59]   ||  Blake Byers Alexis Le-quoc Michael Dunworth InfiniteFlite TTr1:
+[32:00]   ||  Joshua Ouellette Zachary Walton Scott Gray D. Sivakumar Roh Granieri Viiay
+[32:00]   ||  Bruce Oberg Russel Simmons Ali Yahya Joe Kraus
+[32:01]   ||  Arthur Zey Lukas Biewald Yuri Monastyrshyn Lambda Ai Cloud Dundaan Callalata
+[32:01]   ||  Aravind C Harry Mavrolefteros Axel Ericsson Burt Humburg Yana Chernobilsky
+[32:02]   ||  Dave Kester John Le Barry Mclaurin Jeremy Smith
+[32:02]   ||  Randall Hunt Max Li Jimmy Yang David Johnston Datah Kasolar Ianab Damabrichnan
+[32:03] 昊陈  ||  Jml Ruslan Abdikeev VladislavBelov
+[32:03]   ||  Russell Croman Chris Alexiuk Cameron Navor C.m.f.Schneider
+[32:04]   ||  BretVictor David Pratt Dylan Mavrides David Burburan Conan Ting Dale Chen
+[32:04]   ||  Kangarhia Juan Beltran Michael Seydel Nicholas Yoder
+[32:05]   ||  Llewellyn Marriott Arnav Ramkrishnan Brad Stevenson Puyu He
+[32:05]   ||  Karanveer Mohan Michael Gardner Just Some Guy Dan Shaw P Raghavan Rob Liu
+[32:06]   ||  Chong Hang Fong Lawtotem Masaori Hirono Richard Jennelle
+[32:06]   ||  Computable Secrets Zofia Baranczuk Vahe Andonians Pavi
+[32:07]   ||  Nathan Wiehoff Zetta Guru Darshan Ian Weiner Simon-david Pressinger Felix(fct)
+[32:07]   ||  Andrea Di Biagio Sean Oldfield Dominik Wagner CarlosYago
+[32:08]   ||  Nigel Benjamin Vladislav Khala Benjamin Bailey Gerardo Ubaghs Riovan Rhar A1nAmit
+[32:08]   ||  Karma Shi Meni Rosenfeld John Bejarano Maxim
+[32:09]   ||  16options Cpayne Albert Wenger Brandon Ramirez
+[32:09]   ||  Jdubs VoloHerzon Bobby Chen Dan Sullivan David Armanions Gahriel Lanis Garefa
+[32:10]   ||  Jash John, Kirs, And Jamie Larson Parviz Tayebati Rachel Chu
+[32:10]   ||  Joseph John Cox Ryan Atallah Jonathan Wilson Randy C.Will
+[32:11]   ||  David Gow Hayes Jeff Linse Dave Nicponski John Haley Boris Veselinovich
+[32:11]   ||  Andrew Busey Cooper Jones Ripta Pasay Chris Connett
+[32:12]   ||  EricYounge Alan Stein John Camp Alexis Olson Rrion Ctorneolelu Erua Anithoauono
+[32:12]   ||  Emptymachine Lee Redden Hitoshi Yamauchi Tal Einav
+[32:13]   ||  Rehmi Post Matthew Bouchard Aeroeng15 Barry F
+[32:13]   ||  Jacob Harmon PatrickLucas Bradley Pirtle Steven Siddals Marlm Stove Mnonch
+[32:14]   ||  Alex Hackman Frank R. Brown, Jr. Tyler Parcell Pierre Lancien
+[32:14]   ||  Tyler Veness John Steve Huynh Maxim Nitsche TT.
+[32:15]   ||  Taras Bobrovytsky Ubiquity Ventures JohnLuttig Brian Cloutier Zachariah Rosenberg Yinyangbalance.asia
+[32:15]   ||  Molly Mackinlay Holger Flier Vignesh Valliappan Pavils Jurjans
+[32:16]   ||  Aljoscha Schulze Jan-hendrik Prinz Majid Alfifi Yoon Suk Oh
+[32:16]   ||  Adam Cedrone adden-woods Yushi Wang Mohsen Hejrati Rod S Benjamin R.²M.
+[32:17] 朴域何  ||  Suthen Thomas Matt Russell
