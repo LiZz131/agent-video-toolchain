@@ -1,0 +1,349 @@
+[00:04] 这是一个3  ||  This is a 3
+[00:06] 一个字迹歪斜28×28像素超低分辨率的3  ||  It'ssloppilywrittenandrenderedatanextremelylowresolutionof28by28pixels
+[00:11] 但你的大脑把它辨认成3一点问题也没有  ||  Butyourbrainhasno troublerecognizingit asa three
+[00:14] 我希望大家能稍微感叹一下人脑"竟然“能如此轻而易举地完成这项工作  ||  And Iwantyouto takea momentto appreciatehowcrazyitisthatbrainscandothissoeffortlessly
+[00:20] 你看这个这个和这个图我们都认作3  ||  Imean this,this,and this are also recognizable as 3s
+[00:23] 但他们每个图中各个像素的值是大相径庭的  ||  eventhoughthespecificvaluesofeachpixel isverydifferentfromoneimagetothenext
+[00:29] 你眼睛中看到这张3时激发的光感细胞  ||  Theparticularlight-sensitivecellsinyoureye thatarefiringwhenyouseethisthree
+[00:34] 和看到这张3时激发的细胞有着千差万别  ||  areverydifferentfromtheonesfiringwhenyouseethisthree
+[00:37] 但你大脑皮层中小小的一块处理视觉的智能区域  ||  Butsomethinginthatcrazysmartvisual cortexofyours
+[00:41] 却居然能够把这些图像处理成相同信息  ||  resolves these asrepresentingthe sameidea
+[00:44] 同时还能把其他的图像解释成各自不同的信息  ||  whileatthesame timerecognizingotherimagesastheirown distinctideas
+[00:48] 二
+[00:49] 不过要是我现在叫你嘿你滴给我写个程序  ||  But if I told you,'Hey! Sit down and write for me a program
+[00:53] 输入一个28×28像素的表格输出一个0到9之间的个位数  ||  that takes ina grid of 28by 28pixelslike this and outputs a single number between 0 and10
+[01:00] 来判断一个图片里到底写着哪个数字呢  ||  0.0 0.0 0.00.000000.00.00.0 0.00.0000.00.00.00.0 0.0000.00.00.0000.00.0 0.00.00.00.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0 telling you what it thinks the digit is?'
+[01:02]   ||  0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+[01:03] 好吧这个原本轻松的工作一下就变得如登天一般难了  ||  100.00.000000.00.00.00.00 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 0.0 00 0.0 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 00 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 Wellthetaskgoesfromcomicallytrivialtodauntinglydifficult
+[01:07]   ||  0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 
+[01:07] 大家又不是山顶洞人  ||  0.0 0.0 0.0 0.0 00 00 0.0 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 00 0.0 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 Unlessyou'vebeenlivingunderarock
+[01:09] 想必我没有必要再给大家展望一遍  ||  0.0 0.00.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.00.000000.00.00.0 0.00.0000.00.00.00.0 0.0 000.00.00.00.00000 0.00.00.00.0 IthinkIhardlyneed tomotivatetherelevanceandimportance
+[01:11] 机器学习和神经网络对当下和未来有多么息息相关  ||  ofmachinelearningandneural networkstothepresentinto thefuture
+[01:15] 但假设大家对神经网络没有任何背景知识  ||  ButwhatIwanttodohereisshowyou
+[01:17] 我想来给大家介绍下神经网络究竟是什么  ||  whataneural networkactuallyis assumingnobackground
+[01:20] 用视觉化的方式展示它的工作机制  ||  and tohelpvisualizewhat it's doing
+[01:22] 把它作为一门数学而不是单纯的网红热词来对待  ||  notasabuzzwordbutasapieceofmath
+[01:24] 八/
+[01:25] 这系列讲完我希望大家能够理解神经网络为什么会是这样的结构  ||  Myhopeisjustthatyoucomeawayfeelinglikethisstructureitselfismotivated
+[01:29] 让大家再度听说神经网络“学习“之时能够明白这究竟代表了什么  ||  andtofeel likeyouknowwhat itmeanswhenyoureadoryouhearabouta neural networklearning
+[01:35] /八//
+[01:35] 本期视频仅仅会介绍神经网络的结构  ||  This video is just going tobe devoted to the structure component of that
+[01:39] 下一期将会讨论它的学习原理  ||  andthefollowingoneisgoingtotacklelearning
+[01:41] 接下来我们将会手把手搭建一个  ||  What we'regoing to do is put together a neural network
+[01:43] 能够识别手写数字的神经网络  ||  thatcanlearntorecognizehandwrittendigits
+[01:49] 这是一个用于入门的经典范例  ||  This is a somewhat classic example for introducing the topic
+[01:53] 而这里我并不会标新立异的原因  ||  AndI'mhappytostickwith thestatusquohere
+[01:55] 是因为这两期结束的时候  ||  becauseat theendofthetwovideos
+[01:56] 我会附上一些不错的补充学习资料  ||  Iwanttopointyou toa couplegoodresourceswhereyoucanlearnmore
+[01:59] 你能下载它们的代码在自己的电脑上捣鼓  ||  andwhereyoucandownloadthecodethatdoesthisandplaywithitonyourowncomputer
+[02:05] 神经网络的变种非常非常之多  ||  There are many,many variants of neural networks
+[02:08] 近些年来对于这些变种的研究更呈爆发的态势  ||  andinrecentyearsthere'sbeensortofaboominresearchtowardsthesevariants
+[02:12] 不过在这几期入门介绍的视频中  ||  Butinthesetwointroductoryvideos
+[02:15] 咱们只会讨论最简单不加料的原味版（多层感知器MLP）  ||  you andIarejustgoingtolookatthesimplestplain-vanillaformwithno added frills(MLP)
+[02:20] 我们得先理解经典的原版才好理解功能更强大的现代变种  ||  This is kindof a necessary prerequisiteforunderstandingany of the more powerful modernvariants
+[02:25] 而且相信我光理解原版就够咱们吃一壶的了  ||  And trust me,it stillhas plenty of complexityfor us towrap our minds around
+[02:29] 不过即便这最简单的版本  ||  Buteven in this simplest form
+[02:31] 就已经能来识别手写数字  ||  itcanlearntorecognizehandwrittendigits
+[02:33] 对于电脑而言已经很棒了  ||  which is a pretty cool thing for a computer to be able to do
+[02:37] 与此同时  ||  And at the same time
+[02:38] 你们也会看到神经网络有时也会有不尽如人意的地方  ||  you'll seehow it doesfall short of a couple hopes thatwemighthave forit
+[02:42] 八//
+[02:43] 顾名思义神经网络之名来源自人的大脑结构  ||  As the name suggests, neural networks are inspired by the brain
+[02:47] 我们来一层层部析一下  ||  Butlet'sbreakthatdown
+[02:49] 它的神经元是什么神经元又是如何连接起来的  ||  What are the neurons and in what sense are they linked together?
+[02:52] 目前说到神经元  ||  Right now when I say neuron
+[02:54] 我想要大家把它暂时理解成一个用来装数字的容器  ||  all I wantyou to think about isa thingthat holds a number
+[02:58] 装着一个0到1之间的数字  ||  specifically a number between 0&1
+[03:01] 仅此而已  ||  It's really not more than that
+[03:04] 看例子这个网络一开始的地方有很多神经元  ||  For example,the network starts with a bunch of neurons
+[03:07] 分别对应了28x28的输入图像里的每一个像素  ||  000 correspondingto each of the28x28pixelsof theinput image
+[03:11]   ||  0000000000 0000000000000000 0000000000
+[03:12] 总计784个神经元  ||  00000000000000 0000000000000000 whichis784neuronsintotal
+[03:14] 神经元中装着的数字代表对应像素的灰度值  ||  00000 Eachone of these holdsa number thatrepresents thegrayscalevalue of the correspondingpixel
+[03:21] 0表示纯黑像素  ||  rangingfromOforblackpixels
+[03:23] 1表示纯白像素  ||  upto1forwhitepixels
+[03:25] 我们把神经元里装着的数叫做“激活值”  ||  Thisnumberinsidetheneuroniscalled itsactivation
+[03:29] 大家可以想象这么一个画面  ||  and theimageyoumight havein mind here is that
+[03:31] 激活值越大那么那个神经元就点着越亮  ||  eachneuronislitupwhenitsactivationisahighnumber
+[03:36] 这么些784个神经元就组成了网络的第一层  ||  Soallofthese784neuronsmakeupthefirstlayerofournetwork
+[03:45]   ||  [
+[03:45]   ||  188
+[03:46] 现在我们跳到网络的最后一层  ||  Now jumping over to thelast layer
+[03:48] 这一层的十个神经元分别代表0到9这十个数字  ||  Thishas ten neurons each representing one of the digits
+[03:52] 它们的激活值同理都处在0到1之间  ||  The activation in these neurons,again some number that'sbetween O and 1
+[03:57] 这些值表示系统认为输入的图像对应着哪个数字的可能性  ||  representshowmuch thesystem thinksthatagivenimagecorrespondswithagiven digit
+[04:03] 网络中间还有几层“隐含层  ||  There's alsoa couple layers inbetween called thehidden layers
+[04:06] 暂时我们就把它看做一个大黑箱  ||  whichforthetimebeingshouldjustbeagiantquestionmark
+[04:10] 里面就进行着处理识别数字的具体工作  ||  for how on earth this process of recognizing digits is going to be handled
+[04:14] 这个网络中我选择加两层隐含层每层有16个神经元  ||  InthisnetworkIchosetwohiddenlayerseachonewith16neurons
+[04:18] 我得承认这些设置都是随便选的  ||  and admittedlythat'skindofan arbitrarychoicetobehonest
+[04:21] 结构选择两层隐含层的理由过一会我自会来解释  ||  IchosetwolayersbasedonhowIwanttomotivatethestructureinjustamoment
+[04:25] 八/I
+[04:25] 而选择16个神经元无非是显得好看罢了  ||  and16well thatwas justanicenumber tofit onthescreen
+[04:28] 实际应用中在网络的结构上我们有很大的调整实验的余地  ||  Inpracticethereisalotofroomforexperimentwithaspecificstructurehere
+[04:32] 八/八二
+[04:33] 神经网络运作的时候  ||  Thewaythenetworkoperates
+[04:34] 上一层的激活值将决定下一层的激活值  ||  activationsinonelayerdeterminetheactivationsofthenextlayer
+[04:39] 所以说神经网络处理信息的核心机制正是  ||  andofcourse theheartofthenetworkasaninformationprocessingmechanism
+[04:43] 一层的激活值是通过怎样的运算算出下一层的激活值的  ||  comesdowntoexactlyhowthoseactivationsfromonelayerbringaboutactivationsinthenextlayer
+[04:49] 某种程度上讲它想模仿的是生物中神经元组成的网络  ||  It's meant to be loosely analogous to how in biological networks of neurons,
+[04:53] 某些神经元的激发就会促使另一些神经元激发  ||  some groupsof neuronsfiring cause certain others to fire.
+[04:58] 当前我给你展示的神经网络已经被训练好可以识别数字了  ||  NowthenetworkI'mshowingherehasalreadybeen trainedtorecognizedigits
+[05:01] 我来解释下这是什么意思  ||  AndletmeshowyouwhatImeanbythat
+[05:03] 这表示如果你在网络输入层的784个神经元处  ||  Itmeansifyoufeed inanimagelightingupall784neuronsoftheinputlayer
+[05:09] 输入了784个代表输入图像各像素的灰度值  ||  according to thebrightness of eachpixel in theimage
+[05:12] 那么这层激活值的图案会让下层的激活值产生某些特殊的图案  ||  Thatpattern ofactivationscausessomeveryspecificpattern inthenextlayer
+[05:17] 再让再下层的产生特殊的图案  ||  whichcausessomepattern intheone afterit
+[05:19] 最终在输出层得到某种结果  ||  whichfinallygives some pattern in the output layer
+[05:22]   ||  [：8
+[05:22] 而输出层最亮的那个神经元就表示神经网络的“选择”  ||  And thebrightest neuron of that output layer is the network's choiceso to speak
+[05:27] 它认为输入图像里写着这个数字  ||  forwhatdigitthisimagerepresents
+[05:32] 八/八
+[05:32] 在我介绍网络每层间如何影响训练过程的数学原理之前  ||  Andbeforejumpingintothemathforhowonelayerinfluencesthenextorhowtrainingworks
+[05:37] 八八八
+[05:37] 我们先讨论下凭什么我们就觉得这种层状结构可以做到智能判断  ||  let'sjusttalkaboutwhyitsevenreasonabletoexpectalayeredstructurelikethistobehaveintelligently
+[05:44] 我们在期待什么呢  ||  What are we expecting here?
+[05:45] 我们到底期望这些中间层最好能做些什么呢  ||  What is the best hope for what those middle layers might be doing?
+[05:49] 当我们人类在识别数字的时候  ||  Well when you were I recognizing digits
+[05:52] 我们是在组合数字的各个部件  ||  wepiecetogethervariouscomponents
+[05:54] 9就是上边一个圈右边再一竖  ||  A 9 has a loop up top and a line on the right
+[05:57] 8就是上边一个圈搭着下边一个圈  ||  An 8also has a loop up topbut it's paired with another loop down low
+[06:02] 4就当能拆分成3条直线诸如此类  ||  A 4basicallybreaks down into three specificlines and thingslike that
+[06:07] 在理想的情况下我们希望倒数第二层中的各个神经元  ||  Nowinaperfectworldwemighthopethateachneuroninthesecond-to-lastlayer
+[06:12] 能分别对应上一个笔画部件  ||  corresponds with one of these sub-components
+[06:15] 这样一来当我们输入一个9或者8这种带圈的数字时  ||  that anytimeyoufeed in animagewith,say,aloopuptoplikea9oran8
+[06:20] 某一个神经元中的激活值就会接近1  ||  there's some specific neuron whose activation is going to be close to 1
+[06:24]   ||  [8
+[06:24] 而且我并不特指某种样子的圈  ||  AndI don't mean this specificloop of pixels
+[06:26] 我是希望所有这种位于图像顶部的圆圈图案都能点亮这个神经元  ||  The hopewouldbe thatanygenerally loopypattern towardsthetopsets off thisneuron
+[06:31]   ||  [8
+[06:32] 这样一来从第三层到最后一层  ||  That way,going from the third layerto thelast one
+[06:35] 我们只需要学习哪些部件能组合出哪个数字即可  ||  justrequireslearningwhich combination ofsub-componentscorresponds towhichdigits
+[06:41] 当然这样一来我们就引来了更多的问题  ||  Of course,that just kicks the problem down the road
+[06:43] 例如要如何识别这些部件呢  ||  becausehowwouldyou recognizethesesub-components
+[06:45] 甚至哪些部件才算正确的呢  ||  orevenlearnwhattherightsubcomponentsshould be
+[06:47] 八八 二
+[06:48] 而且我还没提到上一层网络是如何影响下一层的  ||  andIstillhaven'teventalked abouthowonelayerinfluencesthenext
+[06:51] 不过暂时请先陪我把话题讨论完  ||  Butrunwith me onthis one foramoment
+[06:53] 识别圆圈的任务同理可以拆分成更细微的问题  ||  Recognizing a loop can alsobreakdowninto subproblems
+[06:57] 一种合理的方法便是首先识别出数字图形中更小的边  ||  Onereasonableway to dothiswouldbe to firstrecognizethevarious littleedges thatmake it up
+[07:03] 比如像147中的这种长条  ||  Similarly a long line like the kind you might see in the digits 1 or 4 or 7
+[07:08] 就是一条长边嘛  ||  Well that'sreallyjust alongedge
+[07:10] 或者把它当做几条短边组合起来的图案也可以  ||  ormaybeyou thinkof itasacertainpatternofseveralsmalleredges
+[07:14] 二
+[07:15] 于是我们希望也许网络第二层的各个神经元  ||  Somaybe,ourhope is thateachneuron in thesecond layer of thenetwork
+[07:20] 就能对应上这些各种各样的短边  ||  correspondswiththevariousrelevant littleedges
+[07:23] 没准当这样子的图像输入进来的时候  ||  Maybewhen animage like this one comes in
+[07:26] 它就能把所有关联短边的八到十个神经元都给点亮  ||  it lights up all of the neurons associated with around eight to ten specific little edges
+[07:32] 接着就能点亮对应顶部圆圈和长竖条的神经元  ||  whichinturnlights uptheneurons associatedwiththeupper loop and alongvertical line
+[07:37] 最后就能点亮对应9字的神经元  ||  and thoselight uptheneuron associatedwithanine
+[07:40] 至于咱们的网络是否真的能做到这一步  ||  Whether ornotthis iswhat ourfinalnetwork actually doesis another question
+[07:44] 等我解释完网络如何训练再来回头讨论吧  ||  OnethatIllcomebacktoonceweseehow totrain thenetwork
+[07:47] 但这就是我们的希望  ||  But thisisahopethatwemighthave
+[07:49] 希望这种层状结构能完成的目标  ||  asortofgoalwiththelayeredstructurelikethis
+[07:53] 更进一步讲假如神经网络真能识别出这类边缘和图案  ||  Moreover, you can imagine how being able to detect edges and patterns like this
+[07:57] 它就能很好地运用到其他图像的识别任务上来  ||  wouldbereallyusefulforotherimagerecognitiontasks
+[08:00] 甚至不光是图像识别  ||  And even beyond image recognition
+[08:02] 世界上各种人工智能的任务  ||  there are all sorts of intelligent things you might want to do
+[08:05] 都可以转化为抽象元素一层层的抽丝剥茧  ||  thatbreakdownintolayersofabstraction
+[08:07] 就比如说语音识别  ||  Parsing speech, for example
+[08:09] 就是要从原音频中识别出特殊的声音  ||  involvestakingraw audio andpickingout distinctsounds
+[08:12] 八/八
+[08:13] 组合成特定的音节  ||  which combinetomakecertain syllables
+[08:15] 组合成单词  ||  which combine toform words
+[08:17] 再组合成短语以及更加抽象的概念  ||  which combine tomake upphrases andmore abstract thoughts etc
+[08:20] 八/八
+[08:21] 回到神经网络工作原理的话题上来  ||  Butgettingbacktohow any ofthis actuallyworks
+[08:24] 试想一下你要设计上一层中的激活值  ||  pictureyourselfrightnowdesigninghowexactlytheactivationsinonelayer
+[08:28] 到底会如何决定下一层中的激活值  ||  mightdeterminethe activationsin thenext
+[08:31] 我们需要设计一个机制可以把像素拼成短边  ||  The goal is to have some mechanism that could conceivably combine pixels into edges
+[08:36] 把短边拼成图案  ||  or edges into patterns
+[08:38] 或者把图案拼成数字等等  ||  orpatternsinto digits
+[08:39] 这个例子里我们来放大关注其中一个  ||  And tozoom inon onevery specific example
+[08:42] 我们来设计让第二层中的这一个神经元  ||  Let's say thehope is for one particular neuron in the second layer
+[08:46] 能够正确识别出图像中的这块区域里是否存在一条边  ||  topickuponwhetherornottheimagehasanedgeinthisregionhere
+[08:51] 现在我们就需要知道这个网络的参数  ||  The question at hand is what parameters should the network have
+[08:56] 你应该如何调整网络上的旋钮开关  ||  Whatdials andknobsshouldyoube ableto tweak
+[08:59] 才能让它足以表示出要么这种图案  ||  so that it'sexpressive enough topotentially capturethispattern
+[09:02] 要么别的像素图案  ||  or anyotherpixelpattern
+[09:04] 要么是几条边组合成圆圈的图案之类  ||  or the pattern thatseveral edges can make a loop and other such things
+[09:09] 我们需要给这个神经元和第一层所有神经元间的每一条接线  ||  Wellwhatwelldoisassignaweighttoeachoneoftheconnections
+[09:12] 都赋上一个权重值  ||  between our neuron and the neurons from the first layer
+[09:16]   ||  [
+[09:16] 这些权重都不过是数字而已  ||  These weights are just numbers
+[09:18] 然后我们拿起第一层所有的激活值  ||  Thentake allthoseactivationsfrom thefirstlayer
+[09:22] 和它们对应权重值一起算出它们的加权和  ||  andcomputetheirweightedsum accordingtotheseweights
+[09:26]   ||  I!
+[09:27] 我觉得把这些权重值看做一个表格更好理解  ||  Ifind it helpful to think of these weights as being organized into a little grid of their own
+[09:32] 我会把正的权重值标记成绿色  ||  and I'm going to use green pixels to indicate positive weights
+[09:35] 负的标记成红色  ||  andredpixelstoindicatenegativeweights
+[09:37] 颜色越暗就大致表示它的权重越接近于0  ||  wherethebrightnessofthatpixelissomeloosedepictionoftheweightsvalue
+[09:42]   ||  [!
+[09:43] 现在我们如果把关注区域的权重赋为正值  ||  Nowifwemadetheweightsassociatedwith almost allof thepixelszero
+[09:46] 而其他所有的权重值一律赋为0  ||  exceptforsomepositiveweightsinthisregion thatwecareabout
+[09:50] 这样一来对所有的像素值取加权和  ||  thentakingtheweightedsumof allthepixelvalues
+[09:53] 就只会累加我们关注区域的像素值了  ||  reallyjustamountsto addingupthevaluesof thepixel just intheregionthatwecareabout
+[09:58]   ||  [!
+[09:59] 此时如果你真的想识别出这里是否存在一条边  ||  And if you really want it to pick up on whether there's anedge here
+[10:02] 你只需要给周围一圈的像素赋予负的权重  ||  whatyoumightdoishavesomenegativeweightsassociatedwiththesurroundingpixels
+[10:07]   ||  [!
+[10:07] 这样当中间的像素亮周围的像素暗时加权和就能达到最大  ||  thenthesum islargestwhenthosemiddlepixels arebrightbutthesurroundingpixels aredarker
+[10:13]   ||  [!
+[10:15] 这样计算出来的加权和可以是任意大小  ||  When you compute a weighted sum like this,you might come out with any number
+[10:18] 但这个网络中我们需要激活值都处在0与1之间  ||  Butfor thisnetworkwhatwewant isfor activations tobesomevaluebetween O&1
+[10:23] 激活值应落在这个区间因 但这个网络中我们需要激活值都处在0与1之间  ||  But for this network what we want is for activations to be some value between O &1
+[10:24] 激活值应落在这个区间内 那么我们就可以顺其自然把这个加权和输进某个函数  ||  So a common thing to do is to pump this weighted sum into some function
+[10:28] 激活值应落在这个区间内 把这条实数轴挤压进0到1的区间内  ||  that squishes the real number line into the range between O& 1
+[10:32] 激活值应落在这个区间内
+[10:32] 其中一个叫sigmoid的函数非常常用  ||  And a common function that does this is called the sigmoidfunction
+[10:36] 它又叫logistic/逻辑斯蒂曲线  ||  alsoknown as a logistic curve
+[10:38] 简而言之它能把非常大的负值变成接近0  ||  Basically very negative inputs end up close to 0
+[10:41] 非常大的正值变成接近1  ||  Very positive inputs end up close to 1
+[10:44] 而在取值0附近则是平稳增长的  ||  And it just steadily increases around the input O
+[10:49] 所以这个神经元中的激活值  ||  So the activation of theneuron here
+[10:52] 实际上就是一个对加权和到底有多正的打分  ||  is basically a measure of how positive the relevant weighted sum is
+[10:58] 但有时即使加权和大于0时你也不想把神经元点亮  ||  But maybe it's not that you want the neuron to light up when the weighted sum isbigger than 0
+[11:02] 可能只有当和大于例如10的时候才让它激发  ||  Maybeyou only want it tobe active when the sum isbigger than,say,10
+[11:07] 此时你就需要加上一个偏置值保证不能随便激发  ||  Thatisyouwantsomebiasforittobeinactive
+[11:11] 而我们只需要在加权和之后加上一个负10之类的数  ||  Whatwe'lldothenisjustaddinsomeothernumberlike-10tothisweightedsum
+[11:16] 再把它送进sigmoid压缩/映射函数即可  ||  before plugging it through the sigmoid squishification function
+[11:20] 这个附加的数就叫做偏置  ||  That additional number is called thebias
+[11:23] 总而言之权重告诉你这个第二层的神经元关注什么样的像素图案  ||  So theweightstell you what pixelpattern thisneuron in the second layer ispickingup on
+[11:28] 偏置则告诉你加权和得有多大  ||  and thebiastellsyouhowhightheweightedsumneedstobe
+[11:32] 才能让神经元的激发变得有意义  ||  before the neuron starts getting meaningfully active
+[11:36] 我们这就解说完了其中一个神经元  ||  And thatisjustoneneuron
+[11:38] 但这一层的每一个神经元都会和第一层全部的784个神经元相连接  ||  Every other neuron in this layer is going to be connected to all 784 pixels neurons from the first layer
+[11:45] 每一个的784个接线上都带着一个权重  ||  andeachoneof those784connectionshasitsownweightassociatedwithit
+[11:51]   ||  18
+[11:51] 而且每一个神经元都会在计算自己的加权和后加上自己的偏置  ||  Aisoeachonehassomebiassomeothernumberthatyouaddontotheweightedsum
+[11:56] 再通过sigmoid压缩输出自己的结果  ||  beforesquishingitwith thesigmoid
+[11:58] 一下子要考虑的就多起来了  ||  And that'salottothinkabout
+[12:00] 这层隐含层的16个神经元  ||  With thishiddenlayer of 16neurons
+[12:02] 就需要总计784×16个权重值和16个偏置值  ||  that'satotalof784x16weights alongwith16biases
+[12:09] 而且这还是单单第一层和第二层之间的连接  ||  Andallof thatisjust the connectionsfrom thefirstlayerto the second
+[12:12] 别的层之间的连接还有它们分别自带的权重和偏置  ||  The connectionsbetween theother layers alsohave abunchof weights and biasesassociated with them
+[12:18] 一套下来整个网络一共会用上将近13000个权重加偏置  ||  Allsaidand done thisnetworkhasalmostexactly13,0o0totalweightsandbiases
+[12:24] 相当于这个网络上有13000多个旋钮开关让你调整  ||  13,0o0knobsanddialsthatcanbetweakedandturned
+[12:27] 从而带来不一样的结果  ||  tomake this network behave in different ways
+[12:31] 所以当我们讨论机器如何学习的时候  ||  Sowhenwe talkaboutlearning
+[12:33] 我们其实在讲电脑应该如何设置这一大坨的数字参数  ||  what thatsreferringtoisgettingthecomputertofindavalidsettingforallof thesemanymanynumbers
+[12:39] 才能让它正确地解决问题  ||  sothatitll actuallysolvetheproblem athand
+[12:42] 八 这里有个细思极恐的思想实验  ||  One thought experiment that is at once fun and kind of horrifying
+[12:46] 想象一下你自己手动调整这些权重还有偏置参数  ||  istoimaginesittingdownandsettingallof theseweightsandbiasesbyhandpurposefullytweakingthenumbers
+[12:52] 让第二层识别短边第三层识别图案  ||  sothatthesecond layerpicks uponedges,thethird layerpicksuponpatterns etc
+[12:57] 比起把网络完全当做一个黑箱我个人觉得这么考虑更加令人满足  ||  Ipersonallyfind thissatisfyingratherthanjustreadingthenetworkasa totalblackbox
+[13:02] 毕竟当网络的输出和期望出了偏差的时候  ||  becausewhen thenetworkdoesn'tperform thewayyou anticipate
+[13:05] 如果你一定程度上了解了这些权重和偏置的意义  ||  ifyou'vebuiltupalittlebitofarelationshipwithwhatthoseweights andbiasesactuallymean
+[13:10] 那么你再尝试对结构进行修正就有出发点了  ||  youhaveastartingplaceforexperimentingwithhowtochangethestructuretoimprove
+[13:15] 或许你的神经网络能输出正确的结果但过程和你想象的不一样  ||  Orwhen thenetworkdoesworkbutnotforthereasonsyoumightexpect
+[13:18] 八/八八
+[13:18] 那么深挖权重和偏置的实际意义就可以有效挑战你的假设  ||  digging intowhat theweights andbiases aredoingisagoodwaytochallengeyour assumptions
+[13:23] 进而探索出所有可能的解决方案  ||  andreallyexposethefullspaceofpossible solutions
+[13:26] 八/八
+[13:26] 顺便一提整个函数这么写下来是不是很难懂  ||  By theway,theactualfunctionhereis a little cumbersome towrite down don't you think
+[13:31]   ||  (0)
+[13:32] 我这里就给大家展示个既能表示所有的连线看着又清爽的符号表达好了  ||  so let me show you a more notationally compact way that these connections arerepresented
+[13:37] 你之后学习神经网络你就会一直见到这种符号  ||  This ishow you'd see it if you choose to read upmore about neural networks
+[13:40]   ||  (0) a
+[13:41] 我们把某一层中所有的激活值统一成一列向量  ||  Organizealloftheactivationsfromonelayerintoacolumnasavector
+[13:46]   ||  (0) a
+[13:47]   ||  (0)
+[13:47] 再把它和下一层间所有的权重放到一个矩阵中  ||  (O) Thenorganizealloftheweightsasamatrix
+[13:50] 矩阵第n行就是这一层的所有神经元  ||  (O whereeachrowofthatmatrixcorrespondstotheconnectionsbetweenonelayer
+[13:55] 和下一层第n个神经元间所有连线的权重  ||  andaparticularneuroninthenextlayer
+[13:58] 这样权重矩阵和向量乘积的第n项  ||  Whatthatmeansisthattakingtheweightedsumof theactivationsinthefirstlayeraccordingtotheseweights
+[14:04] 就是这一层所有的激活值和下一层第n个神经元间连线权重的加权和  ||  correspondstooneof thetermsinthematrixvectorproductofeverythingwehaveonthelefthere
+[14:09]   ||  (0)
+[14:13] 顺带一句机器学习到头来和线性代数是不分家的  ||  By theway,somuchofmachinelearningjustcomesdowntohavingagoodgraspof linearalgebra
+[14:18] 如果大家想更形象地理解矩阵和矩阵乘法的意义的话  ||  Soforanyof youwhowantanicevisual understandingformatrices andwhatmatrixvectormultiplicationmeans
+[14:24] 不妨去看下我之前做的线代本质系列吧  ||  takealookattheseriesIdidonlinearalgebra
+[14:27] 特别是第三章  ||  especially Chapter3
+[14:29] 回到符号表达的话题  ||  Backto our expression
+[14:30] 表达偏置值的时候我们并不会把一个个值都拎出来单独讨论  ||  insteadoftalkingaboutaddingthebiastoeachoneofthesevaluesindependently
+[14:35] 相反我们会把它们都放到一个向量里  ||  werepresentitbyorganizing allthosebiasesintoavector
+[14:38] 然后把它和之前的矩阵乘法的结果相加  ||  and addingtheentirevectortothepreviousmatrixvectorproduct
+[14:43] 最后一步我们把整个表达式用一个sigmoid包起来  ||  Then asafinal stepIllwrapasigmoidaround theoutsidehere
+[14:47] 所谓包起来就是指  ||  And what that's supposed to represent is that
+[14:49] 对表达式结果向量中的每一项都取一次sigmoid  ||  youregoingtoapplythesigmoidfunctiontoeachspecificcomponentof theresultingvectorinside
+[14:55] 现在只要我们一写下权重矩阵和相应向量的符号  ||  So once you write down this weight matrix and these vectors as their own symbols
+[15:00] 神经网络各层之间激活值的转化  ||  you can communicatethefull transition of activationsfrom one layerto the next
+[15:05] 就可以表达得清晰简洁明了了  ||  inanextremelytightandneatlittleexpression
+[15:08] 这种表达也让我们写程序变得简便了许多  ||  And thismakestherelevantcodebothalotsimpler and alotfaster
+[15:12] 因为很多库在矩阵乘法方面做了十足的优化（比如屏幕里用的numpy）  ||  sincemanylibrariesoptimizetheheckoutofmatrixmultiplication
+[15:16]   ||  (0)
+[15:17] 还记得之前我要叫大家把神经元看作数字的容器吗  ||  RememberhowearlierIsaid theseneurons aresimplythings thatholdnumbers
+[15:22] 实际上神经元中装着的值是取决于你的输入图像的  ||  Well of course the specificnumbers that theyhold depends on the image you feed in
+[15:28] 所以我们把神经元看作一个函数才更加准确  ||  So it's actually more accurate to think of each neuron as a function
+[15:31]   ||  ling that holds
+[15:32] 它输入的是上一层所有的神经元的输出  ||  hhing that holds Onethattakesin theoutputsof alltheneuronsin thepreviouslayer
+[15:36] 而它的输出是一个0到1之间的值  ||  that holds number andspitsoutanumberbetweenzeroandone
+[15:38]   ||  hing that holds
+[15:39] 其实整个神经网络就是一个函数anumber  ||  hing that holds Reallythe entire networkisjust a function
+[15:41] 一个输入784个值输出10个值的函数  ||  that holds onethat takesin784numbers asan input andspitsouttennumbers asanoutput
+[15:47]   ||  hing that holds
+[15:47] 不过这个函数极其的复杂  ||   that holds anumber It'san absurdly complicatedfunction
+[15:49] 它用了13000个权重参数偏置参数number  ||  ing that holds one thatinvolves13,0o0parameters intheformsof theseweightsandbiases
+[15:53] 来识别特殊图案  ||  that pickup on certain patterns
+[15:55]   ||  [!
+[15:55] 又要循环不停地用到矩阵乘法和sigmoid映射运算  ||  andwhichinvolvesiteratingmanymatrixvectorproductsandthesigmoidsquishificationfunction
+[16:00] 但它终究只是个函数而已  ||  that holds num But it'sjustafunction nonetheless
+[16:03]   ||  hing that holds
+[16:03] 而它的复杂程度可以稍微让人安点心number  ||  hhing that holds And ina way it'skind of reassuring that it looks complicated
+[16:06]   ||  that holds
+[16:07] 如果它没这么复杂的话  ||  Imean if itwere anysimpler
+[16:08] 我们恐怕就不大能指望它数字识别能多准了  ||  whathopewouldwehavethatitcould takeonthechallengeofrecognizingdigits
+[16:12] 八/八八
+[16:13] 那么它是如何处理这项艰巨任务的  ||  Andhowdoesittakeon thatchallenge
+[16:14] 神经网络是如何通过数据来获得合适的权重和偏置的  ||  howdoesthisnetworklearntheappropriateweightsandbiasesjustbylookingatdata
+[16:20] 这就是下一集的内容了  ||  Ohthat'swhatIll showinthenextvideo
+[16:22] 我们会继续探究这一种特殊的神经网络的运作方式  ||  AndIllalso diga littlemore intowhat thisparticularnetworkwe'reseeingisreally doing
+[16:27] 虽说又到了提醒大家赶紧订阅来获得下一期新视频推送的时间  ||  Now isthe pointIsupposeIshouldsaysubscribe tostay notified about when that videoorany newvideos come out
+[16:32] 二
+[16:33] 但大家伙基本上都没获得过YouTube的推送消息吧  ||  But realistically most of you don't actually receive notifications from YouTube, do you?
+[16:37] 也许我更该说大家赶紧订阅我的频道  ||  MaybemorehonestlyI should say subscribe
+[16:40] 这样YouTube后端推荐算法用的神经网络  ||  sothattheneuralnetworksthatunderlieYouTube'srecommendationalgorithm
+[16:44] 才会相信大家想看到这个频道的内容出现在推荐栏  ||  areprimed tobelievethatyouwanttoseecontentfromthischannelgetrecommended toyou
+[16:48] 二
+[16:48] 总之我们不见不散  ||  Anyway stay posted for more
+[16:51] 非常感谢所有在Patreon上资助我的人  ||  Thank you very much to everyone supporting these videos on Patreon
+[16:52] 非常感谢所有在Patreon上资助我的人David G.Stork  ||  Xueqi Li Kathryn Schmiedicke YuJun Thank you very much to everyone supporting these videos on Patreon
+[16:54] 这个夏天我稍微有点偏离了概率论系列的计划dG.Stork  ||  Xueqi Li Kathryn Schmiedicke YuJun I'vebeena little afloat toprogress in theprobability seriesthis summer
+[16:57] 但做完这个系列我会回到计划上来  ||  but I'm jumpingbackintoit after thisproject
+[16:59] 所以资助的大家可以随时在那获取更新caPasay  ||  CooperJones AchilleBrighton Ryan Dahl So patrons,you can look out for updates there
+[17:02]   ||  Cooper Jones Achille Brighton Ryan Dahl Ripta Pasay
+[17:04] 节目的结尾我请到了Lisha Li  ||  To close things off,hereIhave with me Lisha Li
+[17:06] 她在博士期间做了深度学习理论方面的研究  ||  who didherPhDwork on the theoretical sideofdeeplearning
+[17:09] 而她现在在一家叫AmplifyPartners的风投公司工作  ||  andwho currentlyworksataventurecapitalfirmcalledAmplifyPartners
+[17:12] 他们慷概地为本期视频提供了一部分资金资助  ||  whokindlyprovidedsomeofthefundingforthisvideo
+[17:15] 二
+[17:15] 那么Lisha有个事情我想稍微提到一下就是这个sigmoid函数  ||  SoLisha,onethingI thinkwe should quicklybringup is thissigmoidfunction
+[17:19] 以我的理解早期的网络都是用这个  ||  AsIunderstand it early networks used this
+[17:21] 把加权和映射到0至1的区间内的  ||  tosquishtherelevantweightedsum intothatinterval betweenO and1
+[17:25] 当年正是这么来模仿生物学上的神经元是否激发的来着  ||  youknowkindofmotivatedbythisbiologicalanalogyofneurons eitherbeinginactiveoractive
+[17:30] 没错  ||  Exactly
+[17:30] 但现在的神经网络基本上都不用sigmoid了  ||  Butrelativelyfewmodernnetworksactuallyusesigmoid anymore
+[17:34] 就很过时  ||  That's kind of old school,right
+[17:36] 没错没错ReLU应该更好训练  ||  yeahorratherReLUseemstobemucheasierto train
+[17:39] ReLU全称叫“线性整流函数“吧  ||  And ReLUreallystandsforRectified LinearUnit
+[17:42] 是的这种函数就是返回  ||  Yes it's this kind of function
+[17:44] 0和a的最大值其中a就是函数的输入  ||  whereyou're justtakinga max of O and a,whereaisgivenby
+[17:49] 你在视频中解释神经元之所以会采用这种函数  ||  What you were explaining in thevideo andwhat thiswas sort of motivated from
+[17:53] 我认为一部分是为了模仿生物学上的神经元什么时候会激发  ||  I thinkwaspartiallyby a biological analogy withhow neurons would either be activated or not
+[18:01] 所以当超过一个國值的时候ReLU就和恒定函数一样  ||  Andsoif itpassesacertainthreshold itwouldbetheidentityfunction
+[18:06] 而没过这个阀值那么就不激发输出0  ||  but if it didnot then itwould justnotbe activatedsobeO
+[18:09] 可以当作是一种简化版  ||  So it'skind of a simplification
+[18:11] Sigmoid并没有让训练结果变得更好  ||  Using sigmoids didn't help training
+[18:13] 或者某种程度上讲它很难训练  ||  or it wasvery difficult totrain at somepoint
+[18:15] 后来有人就拿ReLU试了试  ||  And people just tried ReLU
+[18:18] 结果发现在特别深的神经网络上效果特别的好  ||  and ithappened toworkverywellfortheseincrediblydeepneuralnetworks
+[18:25] 非常感谢Lisha  ||  All right thank you Lisha
+[18:26] 二
+[18:26] AmplifyPartners是一家为早期技术创业公司设立的风险投资  ||  Forbackground,AmplifyPartnersinearly-stageVCinvests in technical founders
+[18:31] 致力于资助下一代人工智能应用的开发  ||  building the next generation of companies focused on the applications of Al
+[18:35] 如果你自己你认识有人想有朝一日创业  ||  Ifyou orsomeonethatyouknowhaseverthought aboutstartingacompanysomeday
+[18:39] 或者你自己现在就在一家草创公司工作的话  ||  orifyou'reworkingon anearly-stageonerightnow
+[18:41] Amplify很乐意与你联系  ||  the Amplify folks would love to hearfrom you
+[18:43] 他们为本期视频还专门设立了唯一指定邮箱  ||  They even set up a specific email for this video 3blue1brown@amplifypartners.com
+[18:49] 欢迎大家前去咨询  ||  Sofeelfreetoreachout to them through that
+[18:53] 二
+[18:58] I二

@@ -1,0 +1,273 @@
+[00:04] This is a 3.
+[00:05] It's sloppily written and rendered at an extremely low resolution of 28x28 pixels,
+[00:10] but your brain has no trouble recognizing it as a 3.
+[00:13] And I want you to take a moment to appreciate how crazy it is that brains can do this so
+[00:18] effortlessly.
+[00:19] I mean, this, this, and this are also recognizable as 3s, even though the specific values of
+[00:25] each pixel is very different from one image to the next.
+[00:28] The particular light-sensitive cells in your eye that are firing when you see these three
+[00:33] are very different from the ones firing when you see these three.
+[00:37] But something in that crazy-smart visual cortex of yours resolves these as representing the
+[00:43] same idea, while at the same time recognizing other images as their own distinct ideas.
+[00:48] But if I told you, hey, sit down and write for me a program that takes in a grid of 28x28
+[00:55] 28 pixels like this, and outputs a single number between 0 and 10, telling you what
+[01:00] it thinks the digit is, well the task goes from comically trivial to dauntingly difficult.
+[01:06] Unless you've been living under a rock, I think I hardly need to motivate the relevance
+[01:10] and importance of machine learning and neural networks to the present and future, but what
+[01:15] I want to do here is show you what a neural network actually is, assuming no background,
+[01:20] and to help visualize what it's doing, not as a buzzword, but as a piece of math.
+[01:24] path.
+[01:24] My hope is just that you come away feeling like the structure itself is motivated, and
+[01:29] to feel like you know what it means when you read or hear about a neural network quote
+[01:33] unquote learning.
+[01:35] This video is just going to be devoted to the structure component of that, and the following
+[01:39] one is going to tackle learning.
+[01:40] What we're going to do is put together a neural network that can learn to recognize
+[01:44] handwritten digits.
+[01:49] This is a somewhat classic example for introducing the topic, and I'm happy to stick with
+[01:53] the status quo here because at the end of the two videos I want to point you to a couple good
+[01:57] resources where you can learn more and where you can download the code that does this and play with
+[02:02] it on your own computer. There are many many variants of neural networks and in recent years
+[02:09] there's been sort of a boom in research towards these variants, but in these two introductory
+[02:13] videos you and I are just going to look at the simplest plain vanilla form with no added frills.
+[02:19] This is kind of a necessary prerequisite for understanding any of the more powerful modern
+[02:23] variants, and trust me, it still has plenty of complexity for us to wrap our minds around.
+[02:28] But even in this simplest form, it can learn to recognize handwritten digits, which is
+[02:33] a pretty cool thing for a computer to be able to do.
+[02:37] And at the same time, you'll see how it does fall short of a couple hopes we might
+[02:41] have for it.
+[02:43] As the name suggests, neural networks are inspired by the brain.
+[02:47] But let's break that down.
+[02:48] What are the neurons, and in what sense are they linked together?
+[02:52] Right now, when I say neuron, all I want you to think about is a thing that holds a number,
+[02:57] specifically a number between 0 and 1.
+[03:00] It's really not more than that.
+[03:03] For example, the network starts with a bunch of neurons corresponding to each of the 28
+[03:08] times 28 pixels of the input image, which is 784 neurons in total.
+[03:14] Each one of these holds a number that represents the grayscale value of the corresponding pixel,
+[03:20] ranging from 0 for black pixels up to 1 for white pixels.
+[03:24] This number inside the neuron is called its activation, and the image you might have in
+[03:30] mind here is that each neuron is lit up when its activation is a high number.
+[03:36] So all of these 784 neurons make up the first layer of our network.
+[03:41] network.
+[03:46] Now jumping over to the last layer, this has 10 neurons, each representing one of the digits.
+[03:51] The activation in these neurons, again some number between 0 and 1, represents how much
+[03:58] the system thinks that a given image corresponds with a given digit.
+[04:02] There's also a couple layers in between, called the hidden layers, which for the time being
+[04:08] should just be a giant question mark for how on earth this process of recognizing digits
+[04:12] is going to be handled.
+[04:13] In this network I chose two hidden layers, each one with 16 neurons, and admittedly that's
+[04:19] kind of an arbitrary choice.
+[04:20] To be honest, I chose two layers based on how I want to motivate the structure in just
+[04:24] a moment, and 16 was just a nice number to fit on the screen.
+[04:28] In practice there is a lot of room for experiment with a specific structure here.
+[04:32] The way the network operates, activations in one layer determine the activations of
+[04:37] the next layer.
+[04:38] And of course, the heart of the network, as an information processing mechanism, comes
+[04:43] down to exactly how those activations from one layer bring about activations in the next
+[04:48] layer.
+[04:49] It's meant to be loosely analogous to how in biological networks of neurons, some groups
+[04:54] of neurons firing cause certain others to fire.
+[04:57] The network I'm showing here has already been trained to recognize digits, and let
+[05:02] me show you what I mean by that.
+[05:03] It means if you feed in an image, lighting up all 784 neurons of the input layer according
+[05:09] to the brightness of each pixel in the image, that pattern of activations causes some very
+[05:15] specific pattern in the next layer, which causes some pattern in the one after it, which
+[05:20] finally gives some pattern in the output layer, and the brightest neuron of that output layer
+[05:25] is the network's choice for what digit this image represents.
+[05:29] sense.
+[05:32] And before jumping into the math for how one layer influences the next, or how training
+[05:36] works, let's just talk about why it's even reasonable to expect a layered structure
+[05:41] like this to behave intelligently.
+[05:43] What are we expecting here?
+[05:45] What is the best hope for what those middle layers might be doing?
+[05:49] When you or I recognize digits, we piece together various components.
+[05:53] A 9 has a loop up top and a line on the right.
+[05:56] right.
+[05:57] An 8 also has a loop up top, but it's paired with another loop down low.
+[06:01] A 4 basically breaks down into three specific lines, and things like that.
+[06:07] In a perfect world, we might hope that each neuron in the second to last layer corresponds
+[06:12] with one of these subcomponents.
+[06:14] That any time you feed in an image with a loop up top, like a 9 or an 8, there's some
+[06:20] specific neuron whose activation is close to 1.
+[06:23] And I don't mean this specific loop of pixels, the hope would be that any generally loopy
+[06:29] pattern towards the top sets off this neuron.
+[06:32] That way, going from the third layer to the last one just requires learning which combination
+[06:37] of subcomponents corresponds to which digits.
+[06:40] Of course that just kicks the problem down the road, because how would you recognize
+[06:44] these subcomponents, or even learn what the right subcomponents should be, and I still
+[06:48] haven't even talked about how one layer influences the next, but run with me on this
+[06:52] one for a moment.
+[06:53] Recognizing a loop can also break down into subproblems.
+[06:56] One reasonable way to do this would be to first recognize the various little edges that
+[07:02] make it up.
+[07:03] Similarly, a long line like the kind you might see in the digits 1, 4, or 7 is really just
+[07:09] a long edge, or maybe you think of it as a certain pattern of several smaller edges.
+[07:15] So maybe our hope is that each neuron in the second layer of the network corresponds with
+[07:20] the various relevant little edges. Maybe when an image like this one comes in, it lights up
+[07:27] all of the neurons associated with around 8 to 10 specific little edges, which in turn lights
+[07:33] up the neurons associated with the upper loop and a long vertical line, and those light up the neuron
+[07:38] associated with a 9. Whether or not this is what our final network actually does is another question,
+[07:44] one that I'll come back to once we see how to train the network. But this is a hope that we
+[07:48] might have, a sort of goal with a layered structure like this.
+[07:52] Moreover, you can imagine how being able to detect edges and patterns like this would
+[07:57] be really useful for other image recognition tasks.
+[08:00] And even beyond image recognition, there are all sorts of intelligent things you might
+[08:04] want to do that break down into layers of abstraction.
+[08:07] Parsing speech, for example, involves taking raw audio and picking out distinct sounds,
+[08:12] which combine to make certain syllables, which combine to form words, which combine to make
+[08:17] up phrases and more abstract thoughts, etc.
+[08:20] But getting back to how any of this actually works, picture yourself designing how exactly
+[08:26] the activations in one layer might determine the activations in the next.
+[08:30] The goal is to have some mechanism that could conceivably combine pixels into edges, or
+[08:36] edges into patterns, or patterns into digits.
+[08:39] And to zoom in on one very specific example, let's say the hope is for one particular
+[08:44] particular neuron in the second layer to pick up on whether or not the image has an edge
+[08:48] in this region here.
+[08:51] The question at hand is, what parameters should the network have?
+[08:55] What dials and knobs should you be able to tweak so that it's expressive enough to
+[09:00] potentially capture this pattern, or any other pixel pattern, or the pattern that several
+[09:05] edges can make a loop, and other such things?
+[09:08] What we'll do is assign a weight to each one of the connections between our neuron
+[09:13] neuron, and the neurons from the first layer.
+[09:15] These weights are just numbers.
+[09:18] Then take all of those activations from the first layer, and compute their weighted sum
+[09:23] according to these weights.
+[09:27] I find it helpful to think of these weights as being organized into a little grid of their
+[09:31] own, and I'm going to use green pixels to indicate positive weights, and red pixels
+[09:35] to indicate negative weights, where the brightness of that pixel is some loose depiction of the
+[09:41] weights value.
+[09:42] If we made the weights associated with almost all of the pixels zero, except for some positive
+[09:47] weights in this region that we care about, then taking the weighted sum of all the pixel
+[09:52] values really just amounts to adding up the values of the pixel just in the region that
+[09:56] we care about.
+[09:58] And if you really wanted to pick up on whether there's an edge here, what you might do
+[10:03] is have some negative weights associated with the surrounding pixels.
+[10:06] Then, the sum is largest when those middle pixels are bright, but the surrounding pixels
+[10:11] are darker.
+[10:14] When you compute a weighted sum like this, you might come out with any number, but for
+[10:19] this network, what we want is for activations to be some value between 0 and 1.
+[10:23] So a common thing to do is to pump this weighted sum into some function that squishes the real
+[10:29] number line into the range between 0 and 1.
+[10:31] And a common function that does this is called the sigmoid function, also known as a logistic
+[10:36] curve.
+[10:37] Basically very negative inputs end up close to zero, very positive inputs end up close
+[10:43] to one, and it just steadily increases around the input zero.
+[10:49] So the activation of the neuron here is basically a measure of how positive the relevant weighted
+[10:55] sum is.
+[10:57] But maybe it's not that you want the neuron to light up when the weighted sum is bigger
+[11:01] than zero.
+[11:01] 0.
+[11:02] Maybe you only want it to be active when the sum is bigger than, say, 10.
+[11:06] That is, you want some bias for it to be inactive.
+[11:10] What we'll do then is just add in some other number, like negative 10, to this weighted
+[11:15] sum before plugging it through the sigmoid squishification function.
+[11:20] That additional number is called the bias.
+[11:23] So the weights tell you what pixel pattern this neuron in the second layer is picking
+[11:27] picking up on, and the bias tells you how high the weighted sum needs to be before the
+[11:33] neuron starts getting meaningfully active.
+[11:35] And that is just one neuron, every other neuron in this layer is going to be connected to
+[11:41] all 784 pixel neurons from the first layer, and each one of those 784 connections has
+[11:48] its own weight associated with it.
+[11:51] Also each one has some bias, some other number that you add on to the weighted sum before
+[11:56] squishing it with the sigmoid. And that's a lot to think about! With this hidden
+[12:00] layer of 16 neurons, that's a total of 784 times 16 weights, along with 16
+[12:07] biases. And all of that is just the connections from the first layer to the
+[12:11] second. The connections between the other layers also have a bunch of weights and
+[12:15] biases associated with them. All said and done, this network has almost exactly
+[12:20] 13,000 total weights and biases, 13,000 knobs and dials that can be tweaked and turned to
+[12:27] make this network behave in different ways.
+[12:30] So when we talk about learning, what that's referring to is getting the computer to find
+[12:35] a valid setting for all of these many, many numbers so that it'll actually solve the
+[12:40] problem at hand.
+[12:42] One thought experiment that is at once fun and horrifying is to imagine sitting down
+[12:47] down, and setting all these weights and biases by hand, purposefully tweaking the numbers
+[12:51] so that the second layer picks up on edges, the third layer picks up on patterns, etc.
+[12:57] I personally find this satisfying, rather than just treating the network as a total
+[13:00] black box, because when the network doesn't perform the way you anticipate, if you've
+[13:05] built up a little bit of a relationship with what those weights and biases actually mean,
+[13:09] you have a starting place for experimenting with how to change the structure to improve.
+[13:14] move.
+[13:14] Or when the network does work, but not for the reasons you might expect, digging into
+[13:19] what the weights and biases are doing is a good way to challenge your assumptions and
+[13:23] really expose the full space of possible solutions.
+[13:26] By the way, the actual function here is a little cumbersome to write down, don't you
+[13:30] think?
+[13:32] So let me show you a more notationally compact way that these connections are represented.
+[13:37] This is how you'd see it if you choose to read up more about neural networks.
+[13:40] works.
+[13:41] Organize all of the activations from one layer into a column as a vector.
+[13:47] Then organize all of the weights as a matrix, where each row of that matrix corresponds
+[13:53] to the connections between one layer and a particular neuron in the next layer.
+[13:58] What that means is that taking the weighted sum of the activations in the first layer
+[14:02] according to these weights corresponds to one of the terms in the matrix-vector product
+[14:07] of everything we have on the left here.
+[14:13] By the way, so much of machine learning just comes down to having a good grasp of linear algebra,
+[14:18] so for any of you who want a nice visual understanding for matrices and what matrix
+[14:22] vector multiplication means, take a look at the series I did on linear algebra,
+[14:27] especially chapter 3. Back to our expression, instead of talking about adding the bias to each
+[14:32] one of these values independently, we represent it by organizing all those biases into a vector,
+[14:38] vector, and adding the entire vector to the previous matrix vector product.
+[14:42] Then as a final step, I'll wrap a sigmoid around the outside here, and what that's
+[14:48] supposed to represent is that you're going to apply the sigmoid function to each specific
+[14:52] component of the resulting vector inside.
+[14:55] So once you write down this weight matrix and these vectors as their own symbols, you
+[15:00] can communicate the full transition of activations from one layer to the next in an extremely
+[15:07] This makes the relevant code both a lot simpler and a lot faster, since many libraries optimize
+[15:13] the heck out of matrix multiplication.
+[15:17] Remember how earlier I said these neurons are simply things that hold numbers?
+[15:21] Well, of course, the specific numbers they hold depends on the image you feed in.
+[15:27] So it's actually more accurate to think of each neuron as a function, one that takes
+[15:32] takes in the outputs of all the neurons in the previous layer, and spits out a number
+[15:37] between 0 and 1.
+[15:38] Really the entire network is just a function, one that takes in 784 numbers as an input
+[15:44] and spits out 10 numbers as an output.
+[15:47] It's an absurdly complicated function, one that involves 13,000 parameters in the forms
+[15:52] of these weights and biases that pick up on certain patterns, and which involves iterating
+[15:56] many matrix vector products and the sigmoid squishification function.
+[16:00] function, but it's just a function nonetheless.
+[16:03] And in a way, it's kind of reassuring that it looks complicated.
+[16:07] I mean, if it were any simpler, what hope would we have that it could take on the challenge
+[16:11] of recognizing digits?
+[16:13] And how does it take on that challenge?
+[16:14] How does this network learn the appropriate weights and biases just by looking at data?
+[16:19] Well, that's what I'll show in the next video, and I'll also dig a little more into
+[16:23] what this particular network we're seeing is really doing.
+[16:27] Now is the point I suppose I should say subscribe to stay notified about when that video or
+[16:31] any new videos come out, but realistically most of you don't actually receive notifications
+[16:36] from YouTube, do you?
+[16:37] Maybe more honestly I should say subscribe so that the neural networks that underlie
+[16:41] YouTube's recommendation algorithm are primed to believe that you want to see content from
+[16:46] this channel get recommended to you.
+[16:48] Anyway, stay posted for more.
+[16:50] Thank you very much to everyone supporting these videos on Patreon, I've been a little
+[16:54] slow to progress in the probability series this summer, but I'm jumping back into it after this
+[16:58] project, so patrons, you can look out for updates there. To close things off here, I have with me
+[17:05] Leisha Lee, who did her PhD work on the theoretical side of deep learning, and who currently works at
+[17:09] a venture capital firm called Amplify Partners, who kindly provided some of the funding for this
+[17:14] video. So Leisha, one thing I think we should quickly bring up is this sigmoid function. As
+[17:19] I understand it, early networks used this to squish the relevant weighted sum into that interval
+[17:23] between zero and one you know kind of motivated by this biological analogy of neurons either being
+[17:28] inactive or active exactly but relatively few modern networks actually use sigmoid anymore
+[17:34] that's kind of old school right yeah or rather relu seems to be much easier to train and relu
+[17:39] relu stands for rectified linear unit yes it's this kind of function where you're just taking
+[17:45] a max of zero and a where a is given by what you were explaining in the video and what this was
+[17:52] sort of motivated from I think was a partially by a biological analogy with
+[17:57] how neurons would either be activated or not and so if it passes a certain
+[18:02] threshold it would be the identity function but if it did not then it would
+[18:07] just not be activated so be zero so it's kind of a simplification using sigmoids
+[18:11] didn't help training or it was very difficult to train it's at some point
+[18:15] and people just tried ReLU and it happened to work very well for these
+[18:21] these incredibly deep neural networks.
+[18:24] All right, thank you, Alicia.
+[18:26] For background, Amplify Partners, an early stage VC,
+[18:29] invests in technical founders
+[18:31] building the next generation of companies
+[18:32] focused on the applications of AI.
+[18:35] If you or someone that you know
+[18:36] has ever thought about starting a company someday,
+[18:38] or if you're working on an early stage one right now,
+[18:41] the Amplify folks would love to hear from you.
+[18:43] They even set up a specific email for this video,
+[18:46] threeblueonebrown at amplifypartners.com,
+[18:48] so feel free to reach out to them through that.

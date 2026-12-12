@@ -1,0 +1,2096 @@
+[
+ {
+  "start": 4.5,
+  "end": 6.01,
+  "zh": "这是一个3",
+  "en": "This is a 3"
+ },
+ {
+  "start": 6.01,
+  "end": 11.51,
+  "zh": "一个字迹歪斜28×28像素超低分辨率的3",
+  "en": "It'ssloppilywrittenandrenderedatanextremelylowresolutionof28by28pixels"
+ },
+ {
+  "start": 11.51,
+  "end": 14.01,
+  "zh": "但你的大脑把它辨认成3一点问题也没有",
+  "en": "Butyourbrainhasno troublerecognizingit asa three"
+ },
+ {
+  "start": 14.51,
+  "end": 19.52,
+  "zh": "我希望大家能稍微感叹一下人脑\"竟然“能如此轻而易举地完成这项工作",
+  "en": "And Iwantyouto takea momentto appreciatehowcrazyitisthatbrainscandothissoeffortlessly"
+ },
+ {
+  "start": 20.02,
+  "end": 23.52,
+  "zh": "你看这个这个和这个图我们都认作3",
+  "en": "Imean this,this,and this are also recognizable as 3s"
+ },
+ {
+  "start": 23.52,
+  "end": 29.03,
+  "zh": "但他们每个图中各个像素的值是大相径庭的",
+  "en": "eventhoughthespecificvaluesofeachpixel isverydifferentfromoneimagetothenext"
+ },
+ {
+  "start": 29.03,
+  "end": 34.53,
+  "zh": "你眼睛中看到这张3时激发的光感细胞",
+  "en": "Theparticularlight-sensitivecellsinyoureye thatarefiringwhenyouseethisthree"
+ },
+ {
+  "start": 34.53,
+  "end": 37.54,
+  "zh": "和看到这张3时激发的细胞有着千差万别",
+  "en": "areverydifferentfromtheonesfiringwhenyouseethisthree"
+ },
+ {
+  "start": 37.54,
+  "end": 41.54,
+  "zh": "但你大脑皮层中小小的一块处理视觉的智能区域",
+  "en": "Butsomethinginthatcrazysmartvisual cortexofyours"
+ },
+ {
+  "start": 41.54,
+  "end": 44.54,
+  "zh": "却居然能够把这些图像处理成相同信息",
+  "en": "resolves these asrepresentingthe sameidea"
+ },
+ {
+  "start": 44.54,
+  "end": 48.55,
+  "zh": "同时还能把其他的图像解释成各自不同的信息",
+  "en": "whileatthesame timerecognizingotherimagesastheirown distinctideas"
+ },
+ {
+  "start": 48.55,
+  "end": 49.55,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 49.55,
+  "end": 53.05,
+  "zh": "不过要是我现在叫你嘿你滴给我写个程序",
+  "en": "But if I told you,'Hey! Sit down and write for me a program"
+ },
+ {
+  "start": 53.05,
+  "end": 60.06,
+  "zh": "输入一个28×28像素的表格输出一个0到9之间的个位数",
+  "en": "that takes ina grid of 28by 28pixelslike this and outputs a single number between 0 and10"
+ },
+ {
+  "start": 60.06,
+  "end": 62.56,
+  "zh": "来判断一个图片里到底写着哪个数字呢",
+  "en": "0.0 0.0 0.00.000000.00.00.0 0.00.0000.00.00.00.0 0.0000.00.00.0000.00.0 0.00.00.00.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0 telling you what it thinks the digit is?'"
+ },
+ {
+  "start": 62.56,
+  "end": 63.06,
+  "zh": "",
+  "en": "0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0"
+ },
+ {
+  "start": 63.06,
+  "end": 67.07,
+  "zh": "好吧这个原本轻松的工作一下就变得如登天一般难了",
+  "en": "100.00.000000.00.00.00.00 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 0.0 00 0.0 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 00 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 Wellthetaskgoesfromcomicallytrivialtodauntinglydifficult"
+ },
+ {
+  "start": 67.07,
+  "end": 67.57,
+  "zh": "",
+  "en": "0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 "
+ },
+ {
+  "start": 67.57,
+  "end": 69.07,
+  "zh": "大家又不是山顶洞人",
+  "en": "0.0 0.0 0.0 0.0 00 00 0.0 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 0.0 0.0 00 0.0 0.0 0.0 00 0.0 00 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 Unlessyou'vebeenlivingunderarock"
+ },
+ {
+  "start": 69.07,
+  "end": 71.57,
+  "zh": "想必我没有必要再给大家展望一遍",
+  "en": "0.0 0.00.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.0 0.00.000000.00.00.0 0.00.0000.00.00.00.0 0.0 000.00.00.00.00000 0.00.00.00.0 IthinkIhardlyneed tomotivatetherelevanceandimportance"
+ },
+ {
+  "start": 71.57,
+  "end": 75.07,
+  "zh": "机器学习和神经网络对当下和未来有多么息息相关",
+  "en": "ofmachinelearningandneural networkstothepresentinto thefuture"
+ },
+ {
+  "start": 75.07,
+  "end": 77.08,
+  "zh": "但假设大家对神经网络没有任何背景知识",
+  "en": "ButwhatIwanttodohereisshowyou"
+ },
+ {
+  "start": 77.08,
+  "end": 80.58,
+  "zh": "我想来给大家介绍下神经网络究竟是什么",
+  "en": "whataneural networkactuallyis assumingnobackground"
+ },
+ {
+  "start": 80.58,
+  "end": 82.58,
+  "zh": "用视觉化的方式展示它的工作机制",
+  "en": "and tohelpvisualizewhat it's doing"
+ },
+ {
+  "start": 82.58,
+  "end": 84.58,
+  "zh": "把它作为一门数学而不是单纯的网红热词来对待",
+  "en": "notasabuzzwordbutasapieceofmath"
+ },
+ {
+  "start": 84.58,
+  "end": 85.08,
+  "zh": "八/",
+  "en": ""
+ },
+ {
+  "start": 85.08,
+  "end": 89.59,
+  "zh": "这系列讲完我希望大家能够理解神经网络为什么会是这样的结构",
+  "en": "Myhopeisjustthatyoucomeawayfeelinglikethisstructureitselfismotivated"
+ },
+ {
+  "start": 89.59,
+  "end": 95.09,
+  "zh": "让大家再度听说神经网络“学习“之时能够明白这究竟代表了什么",
+  "en": "andtofeel likeyouknowwhat itmeanswhenyoureadoryouhearabouta neural networklearning"
+ },
+ {
+  "start": 95.09,
+  "end": 95.59,
+  "zh": "/八//",
+  "en": ""
+ },
+ {
+  "start": 95.6,
+  "end": 99.1,
+  "zh": "本期视频仅仅会介绍神经网络的结构",
+  "en": "This video is just going tobe devoted to the structure component of that"
+ },
+ {
+  "start": 99.1,
+  "end": 101.1,
+  "zh": "下一期将会讨论它的学习原理",
+  "en": "andthefollowingoneisgoingtotacklelearning"
+ },
+ {
+  "start": 101.1,
+  "end": 103.6,
+  "zh": "接下来我们将会手把手搭建一个",
+  "en": "What we'regoing to do is put together a neural network"
+ },
+ {
+  "start": 103.6,
+  "end": 106.61,
+  "zh": "能够识别手写数字的神经网络",
+  "en": "thatcanlearntorecognizehandwrittendigits"
+ },
+ {
+  "start": 109.61,
+  "end": 113.11,
+  "zh": "这是一个用于入门的经典范例",
+  "en": "This is a somewhat classic example for introducing the topic"
+ },
+ {
+  "start": 113.11,
+  "end": 115.11,
+  "zh": "而这里我并不会标新立异的原因",
+  "en": "AndI'mhappytostickwith thestatusquohere"
+ },
+ {
+  "start": 115.11,
+  "end": 116.62,
+  "zh": "是因为这两期结束的时候",
+  "en": "becauseat theendofthetwovideos"
+ },
+ {
+  "start": 116.62,
+  "end": 119.62,
+  "zh": "我会附上一些不错的补充学习资料",
+  "en": "Iwanttopointyou toa couplegoodresourceswhereyoucanlearnmore"
+ },
+ {
+  "start": 119.62,
+  "end": 123.62,
+  "zh": "你能下载它们的代码在自己的电脑上捣鼓",
+  "en": "andwhereyoucandownloadthecodethatdoesthisandplaywithitonyourowncomputer"
+ },
+ {
+  "start": 125.12,
+  "end": 128.13,
+  "zh": "神经网络的变种非常非常之多",
+  "en": "There are many,many variants of neural networks"
+ },
+ {
+  "start": 128.13,
+  "end": 132.63,
+  "zh": "近些年来对于这些变种的研究更呈爆发的态势",
+  "en": "andinrecentyearsthere'sbeensortofaboominresearchtowardsthesevariants"
+ },
+ {
+  "start": 132.63,
+  "end": 135.13,
+  "zh": "不过在这几期入门介绍的视频中",
+  "en": "Butinthesetwointroductoryvideos"
+ },
+ {
+  "start": 135.13,
+  "end": 139.64,
+  "zh": "咱们只会讨论最简单不加料的原味版（多层感知器MLP）",
+  "en": "you andIarejustgoingtolookatthesimplestplain-vanillaformwithno added frills(MLP)"
+ },
+ {
+  "start": 140.14,
+  "end": 145.14,
+  "zh": "我们得先理解经典的原版才好理解功能更强大的现代变种",
+  "en": "This is kindof a necessary prerequisiteforunderstandingany of the more powerful modernvariants"
+ },
+ {
+  "start": 145.14,
+  "end": 149.15,
+  "zh": "而且相信我光理解原版就够咱们吃一壶的了",
+  "en": "And trust me,it stillhas plenty of complexityfor us towrap our minds around"
+ },
+ {
+  "start": 149.15,
+  "end": 151.15,
+  "zh": "不过即便这最简单的版本",
+  "en": "Buteven in this simplest form"
+ },
+ {
+  "start": 151.15,
+  "end": 153.65,
+  "zh": "就已经能来识别手写数字",
+  "en": "itcanlearntorecognizehandwrittendigits"
+ },
+ {
+  "start": 153.65,
+  "end": 156.66,
+  "zh": "对于电脑而言已经很棒了",
+  "en": "which is a pretty cool thing for a computer to be able to do"
+ },
+ {
+  "start": 157.66,
+  "end": 158.66,
+  "zh": "与此同时",
+  "en": "And at the same time"
+ },
+ {
+  "start": 158.66,
+  "end": 162.16,
+  "zh": "你们也会看到神经网络有时也会有不尽如人意的地方",
+  "en": "you'll seehow it doesfall short of a couple hopes thatwemighthave forit"
+ },
+ {
+  "start": 162.16,
+  "end": 163.66,
+  "zh": "八//",
+  "en": ""
+ },
+ {
+  "start": 163.66,
+  "end": 167.17,
+  "zh": "顾名思义神经网络之名来源自人的大脑结构",
+  "en": "As the name suggests, neural networks are inspired by the brain"
+ },
+ {
+  "start": 167.67,
+  "end": 169.17,
+  "zh": "我们来一层层部析一下",
+  "en": "Butlet'sbreakthatdown"
+ },
+ {
+  "start": 169.17,
+  "end": 172.17,
+  "zh": "它的神经元是什么神经元又是如何连接起来的",
+  "en": "What are the neurons and in what sense are they linked together?"
+ },
+ {
+  "start": 172.67,
+  "end": 174.67,
+  "zh": "目前说到神经元",
+  "en": "Right now when I say neuron"
+ },
+ {
+  "start": 174.67,
+  "end": 178.18,
+  "zh": "我想要大家把它暂时理解成一个用来装数字的容器",
+  "en": "all I wantyou to think about isa thingthat holds a number"
+ },
+ {
+  "start": 178.68,
+  "end": 181.18,
+  "zh": "装着一个0到1之间的数字",
+  "en": "specifically a number between 0&1"
+ },
+ {
+  "start": 181.18,
+  "end": 182.68,
+  "zh": "仅此而已",
+  "en": "It's really not more than that"
+ },
+ {
+  "start": 184.18,
+  "end": 187.19,
+  "zh": "看例子这个网络一开始的地方有很多神经元",
+  "en": "For example,the network starts with a bunch of neurons"
+ },
+ {
+  "start": 187.19,
+  "end": 191.69,
+  "zh": "分别对应了28x28的输入图像里的每一个像素",
+  "en": "000 correspondingto each of the28x28pixelsof theinput image"
+ },
+ {
+  "start": 191.69,
+  "end": 192.19,
+  "zh": "",
+  "en": "0000000000 0000000000000000 0000000000"
+ },
+ {
+  "start": 192.19,
+  "end": 194.69,
+  "zh": "总计784个神经元",
+  "en": "00000000000000 0000000000000000 whichis784neuronsintotal"
+ },
+ {
+  "start": 194.69,
+  "end": 200.7,
+  "zh": "神经元中装着的数字代表对应像素的灰度值",
+  "en": "00000 Eachone of these holdsa number thatrepresents thegrayscalevalue of the correspondingpixel"
+ },
+ {
+  "start": 201.2,
+  "end": 203.2,
+  "zh": "0表示纯黑像素",
+  "en": "rangingfromOforblackpixels"
+ },
+ {
+  "start": 203.2,
+  "end": 204.7,
+  "zh": "1表示纯白像素",
+  "en": "upto1forwhitepixels"
+ },
+ {
+  "start": 205.71,
+  "end": 208.71,
+  "zh": "我们把神经元里装着的数叫做“激活值”",
+  "en": "Thisnumberinsidetheneuroniscalled itsactivation"
+ },
+ {
+  "start": 209.21,
+  "end": 211.21,
+  "zh": "大家可以想象这么一个画面",
+  "en": "and theimageyoumight havein mind here is that"
+ },
+ {
+  "start": 211.21,
+  "end": 214.21,
+  "zh": "激活值越大那么那个神经元就点着越亮",
+  "en": "eachneuronislitupwhenitsactivationisahighnumber"
+ },
+ {
+  "start": 216.72,
+  "end": 222.22,
+  "zh": "这么些784个神经元就组成了网络的第一层",
+  "en": "Soallofthese784neuronsmakeupthefirstlayerofournetwork"
+ },
+ {
+  "start": 225.22,
+  "end": 225.72,
+  "zh": "",
+  "en": "["
+ },
+ {
+  "start": 225.73,
+  "end": 226.23,
+  "zh": "",
+  "en": "188"
+ },
+ {
+  "start": 226.73,
+  "end": 228.23,
+  "zh": "现在我们跳到网络的最后一层",
+  "en": "Now jumping over to thelast layer"
+ },
+ {
+  "start": 228.23,
+  "end": 231.73,
+  "zh": "这一层的十个神经元分别代表0到9这十个数字",
+  "en": "Thishas ten neurons each representing one of the digits"
+ },
+ {
+  "start": 232.23,
+  "end": 236.74,
+  "zh": "它们的激活值同理都处在0到1之间",
+  "en": "The activation in these neurons,again some number that'sbetween O and 1"
+ },
+ {
+  "start": 237.24,
+  "end": 242.74,
+  "zh": "这些值表示系统认为输入的图像对应着哪个数字的可能性",
+  "en": "representshowmuch thesystem thinksthatagivenimagecorrespondswithagiven digit"
+ },
+ {
+  "start": 243.24,
+  "end": 246.75,
+  "zh": "网络中间还有几层“隐含层",
+  "en": "There's alsoa couple layers inbetween called thehidden layers"
+ },
+ {
+  "start": 246.75,
+  "end": 250.25,
+  "zh": "暂时我们就把它看做一个大黑箱",
+  "en": "whichforthetimebeingshouldjustbeagiantquestionmark"
+ },
+ {
+  "start": 250.25,
+  "end": 254.25,
+  "zh": "里面就进行着处理识别数字的具体工作",
+  "en": "for how on earth this process of recognizing digits is going to be handled"
+ },
+ {
+  "start": 254.25,
+  "end": 258.26,
+  "zh": "这个网络中我选择加两层隐含层每层有16个神经元",
+  "en": "InthisnetworkIchosetwohiddenlayerseachonewith16neurons"
+ },
+ {
+  "start": 258.26,
+  "end": 261.76,
+  "zh": "我得承认这些设置都是随便选的",
+  "en": "and admittedlythat'skindofan arbitrarychoicetobehonest"
+ },
+ {
+  "start": 261.76,
+  "end": 265.26,
+  "zh": "结构选择两层隐含层的理由过一会我自会来解释",
+  "en": "IchosetwolayersbasedonhowIwanttomotivatethestructureinjustamoment"
+ },
+ {
+  "start": 265.26,
+  "end": 265.76,
+  "zh": "八/I",
+  "en": ""
+ },
+ {
+  "start": 265.76,
+  "end": 268.77,
+  "zh": "而选择16个神经元无非是显得好看罢了",
+  "en": "and16well thatwas justanicenumber tofit onthescreen"
+ },
+ {
+  "start": 268.77,
+  "end": 272.77,
+  "zh": "实际应用中在网络的结构上我们有很大的调整实验的余地",
+  "en": "Inpracticethereisalotofroomforexperimentwithaspecificstructurehere"
+ },
+ {
+  "start": 272.77,
+  "end": 273.27,
+  "zh": "八/八二",
+  "en": ""
+ },
+ {
+  "start": 273.27,
+  "end": 274.77,
+  "zh": "神经网络运作的时候",
+  "en": "Thewaythenetworkoperates"
+ },
+ {
+  "start": 274.77,
+  "end": 278.78,
+  "zh": "上一层的激活值将决定下一层的激活值",
+  "en": "activationsinonelayerdeterminetheactivationsofthenextlayer"
+ },
+ {
+  "start": 279.28,
+  "end": 283.28,
+  "zh": "所以说神经网络处理信息的核心机制正是",
+  "en": "andofcourse theheartofthenetworkasaninformationprocessingmechanism"
+ },
+ {
+  "start": 283.28,
+  "end": 288.79,
+  "zh": "一层的激活值是通过怎样的运算算出下一层的激活值的",
+  "en": "comesdowntoexactlyhowthoseactivationsfromonelayerbringaboutactivationsinthenextlayer"
+ },
+ {
+  "start": 289.29,
+  "end": 293.79,
+  "zh": "某种程度上讲它想模仿的是生物中神经元组成的网络",
+  "en": "It's meant to be loosely analogous to how in biological networks of neurons,"
+ },
+ {
+  "start": 293.79,
+  "end": 297.8,
+  "zh": "某些神经元的激发就会促使另一些神经元激发",
+  "en": "some groupsof neuronsfiring cause certain others to fire."
+ },
+ {
+  "start": 298.3,
+  "end": 301.8,
+  "zh": "当前我给你展示的神经网络已经被训练好可以识别数字了",
+  "en": "NowthenetworkI'mshowingherehasalreadybeen trainedtorecognizedigits"
+ },
+ {
+  "start": 301.8,
+  "end": 303.8,
+  "zh": "我来解释下这是什么意思",
+  "en": "AndletmeshowyouwhatImeanbythat"
+ },
+ {
+  "start": 303.8,
+  "end": 309.81,
+  "zh": "这表示如果你在网络输入层的784个神经元处",
+  "en": "Itmeansifyoufeed inanimagelightingupall784neuronsoftheinputlayer"
+ },
+ {
+  "start": 309.81,
+  "end": 312.81,
+  "zh": "输入了784个代表输入图像各像素的灰度值",
+  "en": "according to thebrightness of eachpixel in theimage"
+ },
+ {
+  "start": 312.81,
+  "end": 317.82,
+  "zh": "那么这层激活值的图案会让下层的激活值产生某些特殊的图案",
+  "en": "Thatpattern ofactivationscausessomeveryspecificpattern inthenextlayer"
+ },
+ {
+  "start": 317.82,
+  "end": 319.82,
+  "zh": "再让再下层的产生特殊的图案",
+  "en": "whichcausessomepattern intheone afterit"
+ },
+ {
+  "start": 319.82,
+  "end": 322.32,
+  "zh": "最终在输出层得到某种结果",
+  "en": "whichfinallygives some pattern in the output layer"
+ },
+ {
+  "start": 322.32,
+  "end": 322.82,
+  "zh": "",
+  "en": "[：8"
+ },
+ {
+  "start": 322.82,
+  "end": 327.83,
+  "zh": "而输出层最亮的那个神经元就表示神经网络的“选择”",
+  "en": "And thebrightest neuron of that output layer is the network's choiceso to speak"
+ },
+ {
+  "start": 327.83,
+  "end": 330.33,
+  "zh": "它认为输入图像里写着这个数字",
+  "en": "forwhatdigitthisimagerepresents"
+ },
+ {
+  "start": 332.33,
+  "end": 332.83,
+  "zh": "八/八",
+  "en": ""
+ },
+ {
+  "start": 332.83,
+  "end": 337.34,
+  "zh": "在我介绍网络每层间如何影响训练过程的数学原理之前",
+  "en": "Andbeforejumpingintothemathforhowonelayerinfluencesthenextorhowtrainingworks"
+ },
+ {
+  "start": 337.34,
+  "end": 337.84,
+  "zh": "八八八",
+  "en": ""
+ },
+ {
+  "start": 337.84,
+  "end": 344.34,
+  "zh": "我们先讨论下凭什么我们就觉得这种层状结构可以做到智能判断",
+  "en": "let'sjusttalkaboutwhyitsevenreasonabletoexpectalayeredstructurelikethistobehaveintelligently"
+ },
+ {
+  "start": 344.34,
+  "end": 345.84,
+  "zh": "我们在期待什么呢",
+  "en": "What are we expecting here?"
+ },
+ {
+  "start": 345.84,
+  "end": 348.85,
+  "zh": "我们到底期望这些中间层最好能做些什么呢",
+  "en": "What is the best hope for what those middle layers might be doing?"
+ },
+ {
+  "start": 349.35,
+  "end": 352.35,
+  "zh": "当我们人类在识别数字的时候",
+  "en": "Well when you were I recognizing digits"
+ },
+ {
+  "start": 352.35,
+  "end": 354.35,
+  "zh": "我们是在组合数字的各个部件",
+  "en": "wepiecetogethervariouscomponents"
+ },
+ {
+  "start": 354.35,
+  "end": 357.36,
+  "zh": "9就是上边一个圈右边再一竖",
+  "en": "A 9 has a loop up top and a line on the right"
+ },
+ {
+  "start": 357.36,
+  "end": 361.86,
+  "zh": "8就是上边一个圈搭着下边一个圈",
+  "en": "An 8also has a loop up topbut it's paired with another loop down low"
+ },
+ {
+  "start": 362.36,
+  "end": 367.37,
+  "zh": "4就当能拆分成3条直线诸如此类",
+  "en": "A 4basicallybreaks down into three specificlines and thingslike that"
+ },
+ {
+  "start": 367.87,
+  "end": 372.87,
+  "zh": "在理想的情况下我们希望倒数第二层中的各个神经元",
+  "en": "Nowinaperfectworldwemighthopethateachneuroninthesecond-to-lastlayer"
+ },
+ {
+  "start": 372.87,
+  "end": 375.37,
+  "zh": "能分别对应上一个笔画部件",
+  "en": "corresponds with one of these sub-components"
+ },
+ {
+  "start": 375.37,
+  "end": 380.38,
+  "zh": "这样一来当我们输入一个9或者8这种带圈的数字时",
+  "en": "that anytimeyoufeed in animagewith,say,aloopuptoplikea9oran8"
+ },
+ {
+  "start": 380.38,
+  "end": 384.38,
+  "zh": "某一个神经元中的激活值就会接近1",
+  "en": "there's some specific neuron whose activation is going to be close to 1"
+ },
+ {
+  "start": 384.38,
+  "end": 384.88,
+  "zh": "",
+  "en": "[8"
+ },
+ {
+  "start": 384.88,
+  "end": 386.89,
+  "zh": "而且我并不特指某种样子的圈",
+  "en": "AndI don't mean this specificloop of pixels"
+ },
+ {
+  "start": 386.89,
+  "end": 391.89,
+  "zh": "我是希望所有这种位于图像顶部的圆圈图案都能点亮这个神经元",
+  "en": "The hopewouldbe thatanygenerally loopypattern towardsthetopsets off thisneuron"
+ },
+ {
+  "start": 391.89,
+  "end": 392.39,
+  "zh": "",
+  "en": "[8"
+ },
+ {
+  "start": 392.39,
+  "end": 395.39,
+  "zh": "这样一来从第三层到最后一层",
+  "en": "That way,going from the third layerto thelast one"
+ },
+ {
+  "start": 395.39,
+  "end": 400.4,
+  "zh": "我们只需要学习哪些部件能组合出哪个数字即可",
+  "en": "justrequireslearningwhich combination ofsub-componentscorresponds towhichdigits"
+ },
+ {
+  "start": 401.4,
+  "end": 403.4,
+  "zh": "当然这样一来我们就引来了更多的问题",
+  "en": "Of course,that just kicks the problem down the road"
+ },
+ {
+  "start": 403.4,
+  "end": 405.9,
+  "zh": "例如要如何识别这些部件呢",
+  "en": "becausehowwouldyou recognizethesesub-components"
+ },
+ {
+  "start": 405.9,
+  "end": 407.91,
+  "zh": "甚至哪些部件才算正确的呢",
+  "en": "orevenlearnwhattherightsubcomponentsshould be"
+ },
+ {
+  "start": 407.91,
+  "end": 408.41,
+  "zh": "八八 二",
+  "en": ""
+ },
+ {
+  "start": 408.41,
+  "end": 411.41,
+  "zh": "而且我还没提到上一层网络是如何影响下一层的",
+  "en": "andIstillhaven'teventalked abouthowonelayerinfluencesthenext"
+ },
+ {
+  "start": 411.41,
+  "end": 413.41,
+  "zh": "不过暂时请先陪我把话题讨论完",
+  "en": "Butrunwith me onthis one foramoment"
+ },
+ {
+  "start": 413.91,
+  "end": 417.42,
+  "zh": "识别圆圈的任务同理可以拆分成更细微的问题",
+  "en": "Recognizing a loop can alsobreakdowninto subproblems"
+ },
+ {
+  "start": 417.42,
+  "end": 422.92,
+  "zh": "一种合理的方法便是首先识别出数字图形中更小的边",
+  "en": "Onereasonableway to dothiswouldbe to firstrecognizethevarious littleedges thatmake it up"
+ },
+ {
+  "start": 423.92,
+  "end": 428.93,
+  "zh": "比如像147中的这种长条",
+  "en": "Similarly a long line like the kind you might see in the digits 1 or 4 or 7"
+ },
+ {
+  "start": 428.93,
+  "end": 430.93,
+  "zh": "就是一条长边嘛",
+  "en": "Well that'sreallyjust alongedge"
+ },
+ {
+  "start": 430.93,
+  "end": 434.93,
+  "zh": "或者把它当做几条短边组合起来的图案也可以",
+  "en": "ormaybeyou thinkof itasacertainpatternofseveralsmalleredges"
+ },
+ {
+  "start": 434.93,
+  "end": 435.43,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 435.43,
+  "end": 440.44,
+  "zh": "于是我们希望也许网络第二层的各个神经元",
+  "en": "Somaybe,ourhope is thateachneuron in thesecond layer of thenetwork"
+ },
+ {
+  "start": 440.44,
+  "end": 443.44,
+  "zh": "就能对应上这些各种各样的短边",
+  "en": "correspondswiththevariousrelevant littleedges"
+ },
+ {
+  "start": 443.94,
+  "end": 446.44,
+  "zh": "没准当这样子的图像输入进来的时候",
+  "en": "Maybewhen animage like this one comes in"
+ },
+ {
+  "start": 446.95,
+  "end": 452.45,
+  "zh": "它就能把所有关联短边的八到十个神经元都给点亮",
+  "en": "it lights up all of the neurons associated with around eight to ten specific little edges"
+ },
+ {
+  "start": 452.45,
+  "end": 457.46,
+  "zh": "接着就能点亮对应顶部圆圈和长竖条的神经元",
+  "en": "whichinturnlights uptheneurons associatedwiththeupper loop and alongvertical line"
+ },
+ {
+  "start": 457.46,
+  "end": 460.46,
+  "zh": "最后就能点亮对应9字的神经元",
+  "en": "and thoselight uptheneuron associatedwithanine"
+ },
+ {
+  "start": 460.96,
+  "end": 464.96,
+  "zh": "至于咱们的网络是否真的能做到这一步",
+  "en": "Whether ornotthis iswhat ourfinalnetwork actually doesis another question"
+ },
+ {
+  "start": 464.96,
+  "end": 467.97,
+  "zh": "等我解释完网络如何训练再来回头讨论吧",
+  "en": "OnethatIllcomebacktoonceweseehow totrain thenetwork"
+ },
+ {
+  "start": 467.97,
+  "end": 469.97,
+  "zh": "但这就是我们的希望",
+  "en": "But thisisahopethatwemighthave"
+ },
+ {
+  "start": 469.97,
+  "end": 472.97,
+  "zh": "希望这种层状结构能完成的目标",
+  "en": "asortofgoalwiththelayeredstructurelikethis"
+ },
+ {
+  "start": 473.47,
+  "end": 477.48,
+  "zh": "更进一步讲假如神经网络真能识别出这类边缘和图案",
+  "en": "Moreover, you can imagine how being able to detect edges and patterns like this"
+ },
+ {
+  "start": 477.48,
+  "end": 480.98,
+  "zh": "它就能很好地运用到其他图像的识别任务上来",
+  "en": "wouldbereallyusefulforotherimagerecognitiontasks"
+ },
+ {
+  "start": 480.98,
+  "end": 482.98,
+  "zh": "甚至不光是图像识别",
+  "en": "And even beyond image recognition"
+ },
+ {
+  "start": 482.98,
+  "end": 485.48,
+  "zh": "世界上各种人工智能的任务",
+  "en": "there are all sorts of intelligent things you might want to do"
+ },
+ {
+  "start": 485.48,
+  "end": 487.99,
+  "zh": "都可以转化为抽象元素一层层的抽丝剥茧",
+  "en": "thatbreakdownintolayersofabstraction"
+ },
+ {
+  "start": 487.99,
+  "end": 489.99,
+  "zh": "就比如说语音识别",
+  "en": "Parsing speech, for example"
+ },
+ {
+  "start": 489.99,
+  "end": 492.99,
+  "zh": "就是要从原音频中识别出特殊的声音",
+  "en": "involvestakingraw audio andpickingout distinctsounds"
+ },
+ {
+  "start": 492.99,
+  "end": 493.49,
+  "zh": "八/八",
+  "en": ""
+ },
+ {
+  "start": 493.49,
+  "end": 495.49,
+  "zh": "组合成特定的音节",
+  "en": "which combinetomakecertain syllables"
+ },
+ {
+  "start": 495.49,
+  "end": 497.5,
+  "zh": "组合成单词",
+  "en": "which combine toform words"
+ },
+ {
+  "start": 497.5,
+  "end": 500.5,
+  "zh": "再组合成短语以及更加抽象的概念",
+  "en": "which combine tomake upphrases andmore abstract thoughts etc"
+ },
+ {
+  "start": 500.5,
+  "end": 501.5,
+  "zh": "八/八",
+  "en": ""
+ },
+ {
+  "start": 501.5,
+  "end": 504.0,
+  "zh": "回到神经网络工作原理的话题上来",
+  "en": "Butgettingbacktohow any ofthis actuallyworks"
+ },
+ {
+  "start": 504.0,
+  "end": 508.51,
+  "zh": "试想一下你要设计上一层中的激活值",
+  "en": "pictureyourselfrightnowdesigninghowexactlytheactivationsinonelayer"
+ },
+ {
+  "start": 508.51,
+  "end": 511.01,
+  "zh": "到底会如何决定下一层中的激活值",
+  "en": "mightdeterminethe activationsin thenext"
+ },
+ {
+  "start": 511.51,
+  "end": 516.51,
+  "zh": "我们需要设计一个机制可以把像素拼成短边",
+  "en": "The goal is to have some mechanism that could conceivably combine pixels into edges"
+ },
+ {
+  "start": 516.51,
+  "end": 518.02,
+  "zh": "把短边拼成图案",
+  "en": "or edges into patterns"
+ },
+ {
+  "start": 518.02,
+  "end": 519.52,
+  "zh": "或者把图案拼成数字等等",
+  "en": "orpatternsinto digits"
+ },
+ {
+  "start": 519.52,
+  "end": 522.52,
+  "zh": "这个例子里我们来放大关注其中一个",
+  "en": "And tozoom inon onevery specific example"
+ },
+ {
+  "start": 522.52,
+  "end": 526.52,
+  "zh": "我们来设计让第二层中的这一个神经元",
+  "en": "Let's say thehope is for one particular neuron in the second layer"
+ },
+ {
+  "start": 526.52,
+  "end": 531.03,
+  "zh": "能够正确识别出图像中的这块区域里是否存在一条边",
+  "en": "topickuponwhetherornottheimagehasanedgeinthisregionhere"
+ },
+ {
+  "start": 531.53,
+  "end": 535.53,
+  "zh": "现在我们就需要知道这个网络的参数",
+  "en": "The question at hand is what parameters should the network have"
+ },
+ {
+  "start": 536.03,
+  "end": 539.04,
+  "zh": "你应该如何调整网络上的旋钮开关",
+  "en": "Whatdials andknobsshouldyoube ableto tweak"
+ },
+ {
+  "start": 539.04,
+  "end": 542.54,
+  "zh": "才能让它足以表示出要么这种图案",
+  "en": "so that it'sexpressive enough topotentially capturethispattern"
+ },
+ {
+  "start": 542.54,
+  "end": 544.54,
+  "zh": "要么别的像素图案",
+  "en": "or anyotherpixelpattern"
+ },
+ {
+  "start": 544.54,
+  "end": 548.05,
+  "zh": "要么是几条边组合成圆圈的图案之类",
+  "en": "or the pattern thatseveral edges can make a loop and other such things"
+ },
+ {
+  "start": 549.05,
+  "end": 552.55,
+  "zh": "我们需要给这个神经元和第一层所有神经元间的每一条接线",
+  "en": "Wellwhatwelldoisassignaweighttoeachoneoftheconnections"
+ },
+ {
+  "start": 552.55,
+  "end": 556.05,
+  "zh": "都赋上一个权重值",
+  "en": "between our neuron and the neurons from the first layer"
+ },
+ {
+  "start": 556.05,
+  "end": 556.55,
+  "zh": "",
+  "en": "["
+ },
+ {
+  "start": 556.55,
+  "end": 558.56,
+  "zh": "这些权重都不过是数字而已",
+  "en": "These weights are just numbers"
+ },
+ {
+  "start": 558.56,
+  "end": 562.56,
+  "zh": "然后我们拿起第一层所有的激活值",
+  "en": "Thentake allthoseactivationsfrom thefirstlayer"
+ },
+ {
+  "start": 562.56,
+  "end": 566.06,
+  "zh": "和它们对应权重值一起算出它们的加权和",
+  "en": "andcomputetheirweightedsum accordingtotheseweights"
+ },
+ {
+  "start": 566.06,
+  "end": 567.57,
+  "zh": "",
+  "en": "I!"
+ },
+ {
+  "start": 567.57,
+  "end": 572.57,
+  "zh": "我觉得把这些权重值看做一个表格更好理解",
+  "en": "Ifind it helpful to think of these weights as being organized into a little grid of their own"
+ },
+ {
+  "start": 572.57,
+  "end": 575.07,
+  "zh": "我会把正的权重值标记成绿色",
+  "en": "and I'm going to use green pixels to indicate positive weights"
+ },
+ {
+  "start": 575.07,
+  "end": 577.58,
+  "zh": "负的标记成红色",
+  "en": "andredpixelstoindicatenegativeweights"
+ },
+ {
+  "start": 577.58,
+  "end": 582.08,
+  "zh": "颜色越暗就大致表示它的权重越接近于0",
+  "en": "wherethebrightnessofthatpixelissomeloosedepictionoftheweightsvalue"
+ },
+ {
+  "start": 582.08,
+  "end": 583.08,
+  "zh": "",
+  "en": "[!"
+ },
+ {
+  "start": 583.08,
+  "end": 586.58,
+  "zh": "现在我们如果把关注区域的权重赋为正值",
+  "en": "Nowifwemadetheweightsassociatedwith almost allof thepixelszero"
+ },
+ {
+  "start": 586.58,
+  "end": 590.09,
+  "zh": "而其他所有的权重值一律赋为0",
+  "en": "exceptforsomepositiveweightsinthisregion thatwecareabout"
+ },
+ {
+  "start": 590.09,
+  "end": 593.09,
+  "zh": "这样一来对所有的像素值取加权和",
+  "en": "thentakingtheweightedsumof allthepixelvalues"
+ },
+ {
+  "start": 593.09,
+  "end": 598.1,
+  "zh": "就只会累加我们关注区域的像素值了",
+  "en": "reallyjustamountsto addingupthevaluesof thepixel just intheregionthatwecareabout"
+ },
+ {
+  "start": 598.1,
+  "end": 599.1,
+  "zh": "",
+  "en": "[!"
+ },
+ {
+  "start": 599.1,
+  "end": 602.6,
+  "zh": "此时如果你真的想识别出这里是否存在一条边",
+  "en": "And if you really want it to pick up on whether there's anedge here"
+ },
+ {
+  "start": 602.6,
+  "end": 607.1,
+  "zh": "你只需要给周围一圈的像素赋予负的权重",
+  "en": "whatyoumightdoishavesomenegativeweightsassociatedwiththesurroundingpixels"
+ },
+ {
+  "start": 607.11,
+  "end": 607.61,
+  "zh": "",
+  "en": "[!"
+ },
+ {
+  "start": 607.61,
+  "end": 613.11,
+  "zh": "这样当中间的像素亮周围的像素暗时加权和就能达到最大",
+  "en": "thenthesum islargestwhenthosemiddlepixels arebrightbutthesurroundingpixels aredarker"
+ },
+ {
+  "start": 613.11,
+  "end": 614.61,
+  "zh": "",
+  "en": "[!"
+ },
+ {
+  "start": 615.11,
+  "end": 618.62,
+  "zh": "这样计算出来的加权和可以是任意大小",
+  "en": "When you compute a weighted sum like this,you might come out with any number"
+ },
+ {
+  "start": 618.62,
+  "end": 623.62,
+  "zh": "但这个网络中我们需要激活值都处在0与1之间",
+  "en": "Butfor thisnetworkwhatwewant isfor activations tobesomevaluebetween O&1"
+ },
+ {
+  "start": 623.62,
+  "end": 624.12,
+  "zh": "激活值应落在这个区间因 但这个网络中我们需要激活值都处在0与1之间",
+  "en": "But for this network what we want is for activations to be some value between O &1"
+ },
+ {
+  "start": 624.12,
+  "end": 628.63,
+  "zh": "激活值应落在这个区间内 那么我们就可以顺其自然把这个加权和输进某个函数",
+  "en": "So a common thing to do is to pump this weighted sum into some function"
+ },
+ {
+  "start": 628.63,
+  "end": 632.13,
+  "zh": "激活值应落在这个区间内 把这条实数轴挤压进0到1的区间内",
+  "en": "that squishes the real number line into the range between O& 1"
+ },
+ {
+  "start": 632.13,
+  "end": 632.63,
+  "zh": "激活值应落在这个区间内",
+  "en": ""
+ },
+ {
+  "start": 632.63,
+  "end": 636.13,
+  "zh": "其中一个叫sigmoid的函数非常常用",
+  "en": "And a common function that does this is called the sigmoidfunction"
+ },
+ {
+  "start": 636.13,
+  "end": 638.14,
+  "zh": "它又叫logistic/逻辑斯蒂曲线",
+  "en": "alsoknown as a logistic curve"
+ },
+ {
+  "start": 638.14,
+  "end": 641.14,
+  "zh": "简而言之它能把非常大的负值变成接近0",
+  "en": "Basically very negative inputs end up close to 0"
+ },
+ {
+  "start": 641.64,
+  "end": 644.14,
+  "zh": "非常大的正值变成接近1",
+  "en": "Very positive inputs end up close to 1"
+ },
+ {
+  "start": 644.14,
+  "end": 647.14,
+  "zh": "而在取值0附近则是平稳增长的",
+  "en": "And it just steadily increases around the input O"
+ },
+ {
+  "start": 649.65,
+  "end": 652.15,
+  "zh": "所以这个神经元中的激活值",
+  "en": "So the activation of theneuron here"
+ },
+ {
+  "start": 652.15,
+  "end": 656.65,
+  "zh": "实际上就是一个对加权和到底有多正的打分",
+  "en": "is basically a measure of how positive the relevant weighted sum is"
+ },
+ {
+  "start": 658.16,
+  "end": 662.16,
+  "zh": "但有时即使加权和大于0时你也不想把神经元点亮",
+  "en": "But maybe it's not that you want the neuron to light up when the weighted sum isbigger than 0"
+ },
+ {
+  "start": 662.66,
+  "end": 666.66,
+  "zh": "可能只有当和大于例如10的时候才让它激发",
+  "en": "Maybeyou only want it tobe active when the sum isbigger than,say,10"
+ },
+ {
+  "start": 667.17,
+  "end": 671.17,
+  "zh": "此时你就需要加上一个偏置值保证不能随便激发",
+  "en": "Thatisyouwantsomebiasforittobeinactive"
+ },
+ {
+  "start": 671.67,
+  "end": 676.67,
+  "zh": "而我们只需要在加权和之后加上一个负10之类的数",
+  "en": "Whatwe'lldothenisjustaddinsomeothernumberlike-10tothisweightedsum"
+ },
+ {
+  "start": 676.67,
+  "end": 680.18,
+  "zh": "再把它送进sigmoid压缩/映射函数即可",
+  "en": "before plugging it through the sigmoid squishification function"
+ },
+ {
+  "start": 680.68,
+  "end": 683.18,
+  "zh": "这个附加的数就叫做偏置",
+  "en": "That additional number is called thebias"
+ },
+ {
+  "start": 683.68,
+  "end": 688.69,
+  "zh": "总而言之权重告诉你这个第二层的神经元关注什么样的像素图案",
+  "en": "So theweightstell you what pixelpattern thisneuron in the second layer ispickingup on"
+ },
+ {
+  "start": 688.69,
+  "end": 692.69,
+  "zh": "偏置则告诉你加权和得有多大",
+  "en": "and thebiastellsyouhowhightheweightedsumneedstobe"
+ },
+ {
+  "start": 692.69,
+  "end": 695.69,
+  "zh": "才能让神经元的激发变得有意义",
+  "en": "before the neuron starts getting meaningfully active"
+ },
+ {
+  "start": 696.19,
+  "end": 698.2,
+  "zh": "我们这就解说完了其中一个神经元",
+  "en": "And thatisjustoneneuron"
+ },
+ {
+  "start": 698.2,
+  "end": 705.7,
+  "zh": "但这一层的每一个神经元都会和第一层全部的784个神经元相连接",
+  "en": "Every other neuron in this layer is going to be connected to all 784 pixels neurons from the first layer"
+ },
+ {
+  "start": 705.7,
+  "end": 711.21,
+  "zh": "每一个的784个接线上都带着一个权重",
+  "en": "andeachoneof those784connectionshasitsownweightassociatedwithit"
+ },
+ {
+  "start": 711.21,
+  "end": 711.71,
+  "zh": "",
+  "en": "18"
+ },
+ {
+  "start": 711.71,
+  "end": 716.21,
+  "zh": "而且每一个神经元都会在计算自己的加权和后加上自己的偏置",
+  "en": "Aisoeachonehassomebiassomeothernumberthatyouaddontotheweightedsum"
+ },
+ {
+  "start": 716.21,
+  "end": 718.22,
+  "zh": "再通过sigmoid压缩输出自己的结果",
+  "en": "beforesquishingitwith thesigmoid"
+ },
+ {
+  "start": 718.22,
+  "end": 719.72,
+  "zh": "一下子要考虑的就多起来了",
+  "en": "And that'salottothinkabout"
+ },
+ {
+  "start": 720.22,
+  "end": 722.72,
+  "zh": "这层隐含层的16个神经元",
+  "en": "With thishiddenlayer of 16neurons"
+ },
+ {
+  "start": 722.72,
+  "end": 728.73,
+  "zh": "就需要总计784×16个权重值和16个偏置值",
+  "en": "that'satotalof784x16weights alongwith16biases"
+ },
+ {
+  "start": 729.23,
+  "end": 732.73,
+  "zh": "而且这还是单单第一层和第二层之间的连接",
+  "en": "Andallof thatisjust the connectionsfrom thefirstlayerto the second"
+ },
+ {
+  "start": 732.73,
+  "end": 737.73,
+  "zh": "别的层之间的连接还有它们分别自带的权重和偏置",
+  "en": "The connectionsbetween theother layers alsohave abunchof weights and biasesassociated with them"
+ },
+ {
+  "start": 738.74,
+  "end": 744.24,
+  "zh": "一套下来整个网络一共会用上将近13000个权重加偏置",
+  "en": "Allsaidand done thisnetworkhasalmostexactly13,0o0totalweightsandbiases"
+ },
+ {
+  "start": 744.74,
+  "end": 747.74,
+  "zh": "相当于这个网络上有13000多个旋钮开关让你调整",
+  "en": "13,0o0knobsanddialsthatcanbetweakedandturned"
+ },
+ {
+  "start": 747.75,
+  "end": 750.75,
+  "zh": "从而带来不一样的结果",
+  "en": "tomake this network behave in different ways"
+ },
+ {
+  "start": 751.25,
+  "end": 753.25,
+  "zh": "所以当我们讨论机器如何学习的时候",
+  "en": "Sowhenwe talkaboutlearning"
+ },
+ {
+  "start": 753.25,
+  "end": 759.26,
+  "zh": "我们其实在讲电脑应该如何设置这一大坨的数字参数",
+  "en": "what thatsreferringtoisgettingthecomputertofindavalidsettingforallof thesemanymanynumbers"
+ },
+ {
+  "start": 759.26,
+  "end": 761.76,
+  "zh": "才能让它正确地解决问题",
+  "en": "sothatitll actuallysolvetheproblem athand"
+ },
+ {
+  "start": 762.76,
+  "end": 766.76,
+  "zh": "八 这里有个细思极恐的思想实验",
+  "en": "One thought experiment that is at once fun and kind of horrifying"
+ },
+ {
+  "start": 766.76,
+  "end": 772.27,
+  "zh": "想象一下你自己手动调整这些权重还有偏置参数",
+  "en": "istoimaginesittingdownandsettingallof theseweightsandbiasesbyhandpurposefullytweakingthenumbers"
+ },
+ {
+  "start": 772.27,
+  "end": 777.27,
+  "zh": "让第二层识别短边第三层识别图案",
+  "en": "sothatthesecond layerpicks uponedges,thethird layerpicksuponpatterns etc"
+ },
+ {
+  "start": 777.27,
+  "end": 782.28,
+  "zh": "比起把网络完全当做一个黑箱我个人觉得这么考虑更加令人满足",
+  "en": "Ipersonallyfind thissatisfyingratherthanjustreadingthenetworkasa totalblackbox"
+ },
+ {
+  "start": 782.28,
+  "end": 785.78,
+  "zh": "毕竟当网络的输出和期望出了偏差的时候",
+  "en": "becausewhen thenetworkdoesn'tperform thewayyou anticipate"
+ },
+ {
+  "start": 785.78,
+  "end": 790.29,
+  "zh": "如果你一定程度上了解了这些权重和偏置的意义",
+  "en": "ifyou'vebuiltupalittlebitofarelationshipwithwhatthoseweights andbiasesactuallymean"
+ },
+ {
+  "start": 790.79,
+  "end": 794.79,
+  "zh": "那么你再尝试对结构进行修正就有出发点了",
+  "en": "youhaveastartingplaceforexperimentingwithhowtochangethestructuretoimprove"
+ },
+ {
+  "start": 795.29,
+  "end": 798.3,
+  "zh": "或许你的神经网络能输出正确的结果但过程和你想象的不一样",
+  "en": "Orwhen thenetworkdoesworkbutnotforthereasonsyoumightexpect"
+ },
+ {
+  "start": 798.3,
+  "end": 798.8,
+  "zh": "八/八八",
+  "en": ""
+ },
+ {
+  "start": 798.8,
+  "end": 803.3,
+  "zh": "那么深挖权重和偏置的实际意义就可以有效挑战你的假设",
+  "en": "digging intowhat theweights andbiases aredoingisagoodwaytochallengeyour assumptions"
+ },
+ {
+  "start": 803.3,
+  "end": 806.3,
+  "zh": "进而探索出所有可能的解决方案",
+  "en": "andreallyexposethefullspaceofpossible solutions"
+ },
+ {
+  "start": 806.3,
+  "end": 806.8,
+  "zh": "八/八",
+  "en": ""
+ },
+ {
+  "start": 806.8,
+  "end": 811.31,
+  "zh": "顺便一提整个函数这么写下来是不是很难懂",
+  "en": "By theway,theactualfunctionhereis a little cumbersome towrite down don't you think"
+ },
+ {
+  "start": 811.31,
+  "end": 812.81,
+  "zh": "",
+  "en": "(0)"
+ },
+ {
+  "start": 812.81,
+  "end": 817.81,
+  "zh": "我这里就给大家展示个既能表示所有的连线看着又清爽的符号表达好了",
+  "en": "so let me show you a more notationally compact way that these connections arerepresented"
+ },
+ {
+  "start": 817.82,
+  "end": 820.82,
+  "zh": "你之后学习神经网络你就会一直见到这种符号",
+  "en": "This ishow you'd see it if you choose to read upmore about neural networks"
+ },
+ {
+  "start": 820.82,
+  "end": 821.32,
+  "zh": "",
+  "en": "(0) a"
+ },
+ {
+  "start": 821.32,
+  "end": 826.32,
+  "zh": "我们把某一层中所有的激活值统一成一列向量",
+  "en": "Organizealloftheactivationsfromonelayerintoacolumnasavector"
+ },
+ {
+  "start": 826.32,
+  "end": 827.32,
+  "zh": "",
+  "en": "(0) a"
+ },
+ {
+  "start": 827.32,
+  "end": 827.82,
+  "zh": "",
+  "en": "(0)"
+ },
+ {
+  "start": 827.83,
+  "end": 830.83,
+  "zh": "再把它和下一层间所有的权重放到一个矩阵中",
+  "en": "(O) Thenorganizealloftheweightsasamatrix"
+ },
+ {
+  "start": 830.83,
+  "end": 835.83,
+  "zh": "矩阵第n行就是这一层的所有神经元",
+  "en": "(O whereeachrowofthatmatrixcorrespondstotheconnectionsbetweenonelayer"
+ },
+ {
+  "start": 835.83,
+  "end": 838.34,
+  "zh": "和下一层第n个神经元间所有连线的权重",
+  "en": "andaparticularneuroninthenextlayer"
+ },
+ {
+  "start": 838.84,
+  "end": 844.34,
+  "zh": "这样权重矩阵和向量乘积的第n项",
+  "en": "Whatthatmeansisthattakingtheweightedsumof theactivationsinthefirstlayeraccordingtotheseweights"
+ },
+ {
+  "start": 844.34,
+  "end": 849.85,
+  "zh": "就是这一层所有的激活值和下一层第n个神经元间连线权重的加权和",
+  "en": "correspondstooneof thetermsinthematrixvectorproductofeverythingwehaveonthelefthere"
+ },
+ {
+  "start": 849.85,
+  "end": 850.35,
+  "zh": "",
+  "en": "(0)"
+ },
+ {
+  "start": 853.85,
+  "end": 858.86,
+  "zh": "顺带一句机器学习到头来和线性代数是不分家的",
+  "en": "By theway,somuchofmachinelearningjustcomesdowntohavingagoodgraspof linearalgebra"
+ },
+ {
+  "start": 858.86,
+  "end": 864.36,
+  "zh": "如果大家想更形象地理解矩阵和矩阵乘法的意义的话",
+  "en": "Soforanyof youwhowantanicevisual understandingformatrices andwhatmatrixvectormultiplicationmeans"
+ },
+ {
+  "start": 864.36,
+  "end": 867.36,
+  "zh": "不妨去看下我之前做的线代本质系列吧",
+  "en": "takealookattheseriesIdidonlinearalgebra"
+ },
+ {
+  "start": 867.36,
+  "end": 868.87,
+  "zh": "特别是第三章",
+  "en": "especially Chapter3"
+ },
+ {
+  "start": 869.37,
+  "end": 870.87,
+  "zh": "回到符号表达的话题",
+  "en": "Backto our expression"
+ },
+ {
+  "start": 870.87,
+  "end": 874.87,
+  "zh": "表达偏置值的时候我们并不会把一个个值都拎出来单独讨论",
+  "en": "insteadoftalkingaboutaddingthebiastoeachoneofthesevaluesindependently"
+ },
+ {
+  "start": 875.37,
+  "end": 878.88,
+  "zh": "相反我们会把它们都放到一个向量里",
+  "en": "werepresentitbyorganizing allthosebiasesintoavector"
+ },
+ {
+  "start": 878.88,
+  "end": 882.88,
+  "zh": "然后把它和之前的矩阵乘法的结果相加",
+  "en": "and addingtheentirevectortothepreviousmatrixvectorproduct"
+ },
+ {
+  "start": 883.38,
+  "end": 887.88,
+  "zh": "最后一步我们把整个表达式用一个sigmoid包起来",
+  "en": "Then asafinal stepIllwrapasigmoidaround theoutsidehere"
+ },
+ {
+  "start": 887.89,
+  "end": 889.89,
+  "zh": "所谓包起来就是指",
+  "en": "And what that's supposed to represent is that"
+ },
+ {
+  "start": 889.89,
+  "end": 895.39,
+  "zh": "对表达式结果向量中的每一项都取一次sigmoid",
+  "en": "youregoingtoapplythesigmoidfunctiontoeachspecificcomponentof theresultingvectorinside"
+ },
+ {
+  "start": 895.89,
+  "end": 900.9,
+  "zh": "现在只要我们一写下权重矩阵和相应向量的符号",
+  "en": "So once you write down this weight matrix and these vectors as their own symbols"
+ },
+ {
+  "start": 900.9,
+  "end": 905.4,
+  "zh": "神经网络各层之间激活值的转化",
+  "en": "you can communicatethefull transition of activationsfrom one layerto the next"
+ },
+ {
+  "start": 905.4,
+  "end": 907.9,
+  "zh": "就可以表达得清晰简洁明了了",
+  "en": "inanextremelytightandneatlittleexpression"
+ },
+ {
+  "start": 908.41,
+  "end": 912.41,
+  "zh": "这种表达也让我们写程序变得简便了许多",
+  "en": "And thismakestherelevantcodebothalotsimpler and alotfaster"
+ },
+ {
+  "start": 912.41,
+  "end": 916.41,
+  "zh": "因为很多库在矩阵乘法方面做了十足的优化（比如屏幕里用的numpy）",
+  "en": "sincemanylibrariesoptimizetheheckoutofmatrixmultiplication"
+ },
+ {
+  "start": 916.41,
+  "end": 917.91,
+  "zh": "",
+  "en": "(0)"
+ },
+ {
+  "start": 917.92,
+  "end": 921.92,
+  "zh": "还记得之前我要叫大家把神经元看作数字的容器吗",
+  "en": "RememberhowearlierIsaid theseneurons aresimplythings thatholdnumbers"
+ },
+ {
+  "start": 922.42,
+  "end": 926.92,
+  "zh": "实际上神经元中装着的值是取决于你的输入图像的",
+  "en": "Well of course the specificnumbers that theyhold depends on the image you feed in"
+ },
+ {
+  "start": 928.43,
+  "end": 931.93,
+  "zh": "所以我们把神经元看作一个函数才更加准确",
+  "en": "So it's actually more accurate to think of each neuron as a function"
+ },
+ {
+  "start": 931.93,
+  "end": 932.43,
+  "zh": "",
+  "en": "ling that holds"
+ },
+ {
+  "start": 932.43,
+  "end": 936.43,
+  "zh": "它输入的是上一层所有的神经元的输出",
+  "en": "hhing that holds Onethattakesin theoutputsof alltheneuronsin thepreviouslayer"
+ },
+ {
+  "start": 936.43,
+  "end": 938.94,
+  "zh": "而它的输出是一个0到1之间的值",
+  "en": "that holds number andspitsoutanumberbetweenzeroandone"
+ },
+ {
+  "start": 938.94,
+  "end": 939.44,
+  "zh": "",
+  "en": "hing that holds"
+ },
+ {
+  "start": 939.44,
+  "end": 941.94,
+  "zh": "其实整个神经网络就是一个函数anumber",
+  "en": "hing that holds Reallythe entire networkisjust a function"
+ },
+ {
+  "start": 941.94,
+  "end": 947.44,
+  "zh": "一个输入784个值输出10个值的函数",
+  "en": "that holds onethat takesin784numbers asan input andspitsouttennumbers asanoutput"
+ },
+ {
+  "start": 947.44,
+  "end": 947.94,
+  "zh": "",
+  "en": "hing that holds"
+ },
+ {
+  "start": 947.94,
+  "end": 949.95,
+  "zh": "不过这个函数极其的复杂",
+  "en": " that holds anumber It'san absurdly complicatedfunction"
+ },
+ {
+  "start": 949.95,
+  "end": 953.95,
+  "zh": "它用了13000个权重参数偏置参数number",
+  "en": "ing that holds one thatinvolves13,0o0parameters intheformsof theseweightsandbiases"
+ },
+ {
+  "start": 953.95,
+  "end": 955.45,
+  "zh": "来识别特殊图案",
+  "en": "that pickup on certain patterns"
+ },
+ {
+  "start": 955.45,
+  "end": 955.95,
+  "zh": "",
+  "en": "[!"
+ },
+ {
+  "start": 955.95,
+  "end": 960.96,
+  "zh": "又要循环不停地用到矩阵乘法和sigmoid映射运算",
+  "en": "andwhichinvolvesiteratingmanymatrixvectorproductsandthesigmoidsquishificationfunction"
+ },
+ {
+  "start": 960.96,
+  "end": 963.46,
+  "zh": "但它终究只是个函数而已",
+  "en": "that holds num But it'sjustafunction nonetheless"
+ },
+ {
+  "start": 963.46,
+  "end": 963.96,
+  "zh": "",
+  "en": "hing that holds"
+ },
+ {
+  "start": 963.96,
+  "end": 966.96,
+  "zh": "而它的复杂程度可以稍微让人安点心number",
+  "en": "hhing that holds And ina way it'skind of reassuring that it looks complicated"
+ },
+ {
+  "start": 966.96,
+  "end": 967.46,
+  "zh": "",
+  "en": "that holds"
+ },
+ {
+  "start": 967.46,
+  "end": 968.97,
+  "zh": "如果它没这么复杂的话",
+  "en": "Imean if itwere anysimpler"
+ },
+ {
+  "start": 968.97,
+  "end": 972.97,
+  "zh": "我们恐怕就不大能指望它数字识别能多准了",
+  "en": "whathopewouldwehavethatitcould takeonthechallengeofrecognizingdigits"
+ },
+ {
+  "start": 972.97,
+  "end": 973.47,
+  "zh": "八/八八",
+  "en": ""
+ },
+ {
+  "start": 973.47,
+  "end": 974.97,
+  "zh": "那么它是如何处理这项艰巨任务的",
+  "en": "Andhowdoesittakeon thatchallenge"
+ },
+ {
+  "start": 974.97,
+  "end": 979.98,
+  "zh": "神经网络是如何通过数据来获得合适的权重和偏置的",
+  "en": "howdoesthisnetworklearntheappropriateweightsandbiasesjustbylookingatdata"
+ },
+ {
+  "start": 980.48,
+  "end": 981.98,
+  "zh": "这就是下一集的内容了",
+  "en": "Ohthat'swhatIll showinthenextvideo"
+ },
+ {
+  "start": 982.48,
+  "end": 986.48,
+  "zh": "我们会继续探究这一种特殊的神经网络的运作方式",
+  "en": "AndIllalso diga littlemore intowhat thisparticularnetworkwe'reseeingisreally doing"
+ },
+ {
+  "start": 987.48,
+  "end": 992.99,
+  "zh": "虽说又到了提醒大家赶紧订阅来获得下一期新视频推送的时间",
+  "en": "Now isthe pointIsupposeIshouldsaysubscribe tostay notified about when that videoorany newvideos come out"
+ },
+ {
+  "start": 992.99,
+  "end": 993.49,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 993.49,
+  "end": 997.99,
+  "zh": "但大家伙基本上都没获得过YouTube的推送消息吧",
+  "en": "But realistically most of you don't actually receive notifications from YouTube, do you?"
+ },
+ {
+  "start": 997.99,
+  "end": 1000.0,
+  "zh": "也许我更该说大家赶紧订阅我的频道",
+  "en": "MaybemorehonestlyI should say subscribe"
+ },
+ {
+  "start": 1000.0,
+  "end": 1004.0,
+  "zh": "这样YouTube后端推荐算法用的神经网络",
+  "en": "sothattheneuralnetworksthatunderlieYouTube'srecommendationalgorithm"
+ },
+ {
+  "start": 1004.0,
+  "end": 1008.0,
+  "zh": "才会相信大家想看到这个频道的内容出现在推荐栏",
+  "en": "areprimed tobelievethatyouwanttoseecontentfromthischannelgetrecommended toyou"
+ },
+ {
+  "start": 1008.0,
+  "end": 1008.5,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 1008.51,
+  "end": 1010.51,
+  "zh": "总之我们不见不散",
+  "en": "Anyway stay posted for more"
+ },
+ {
+  "start": 1011.01,
+  "end": 1012.01,
+  "zh": "非常感谢所有在Patreon上资助我的人",
+  "en": "Thank you very much to everyone supporting these videos on Patreon"
+ },
+ {
+  "start": 1012.01,
+  "end": 1014.01,
+  "zh": "非常感谢所有在Patreon上资助我的人David G.Stork",
+  "en": "Xueqi Li Kathryn Schmiedicke YuJun Thank you very much to everyone supporting these videos on Patreon"
+ },
+ {
+  "start": 1014.01,
+  "end": 1017.51,
+  "zh": "这个夏天我稍微有点偏离了概率论系列的计划dG.Stork",
+  "en": "Xueqi Li Kathryn Schmiedicke YuJun I'vebeena little afloat toprogress in theprobability seriesthis summer"
+ },
+ {
+  "start": 1017.51,
+  "end": 1019.52,
+  "zh": "但做完这个系列我会回到计划上来",
+  "en": "but I'm jumpingbackintoit after thisproject"
+ },
+ {
+  "start": 1019.52,
+  "end": 1022.02,
+  "zh": "所以资助的大家可以随时在那获取更新caPasay",
+  "en": "CooperJones AchilleBrighton Ryan Dahl So patrons,you can look out for updates there"
+ },
+ {
+  "start": 1022.02,
+  "end": 1024.02,
+  "zh": "",
+  "en": "Cooper Jones Achille Brighton Ryan Dahl Ripta Pasay"
+ },
+ {
+  "start": 1024.02,
+  "end": 1026.02,
+  "zh": "节目的结尾我请到了Lisha Li",
+  "en": "To close things off,hereIhave with me Lisha Li"
+ },
+ {
+  "start": 1026.02,
+  "end": 1029.03,
+  "zh": "她在博士期间做了深度学习理论方面的研究",
+  "en": "who didherPhDwork on the theoretical sideofdeeplearning"
+ },
+ {
+  "start": 1029.03,
+  "end": 1032.53,
+  "zh": "而她现在在一家叫AmplifyPartners的风投公司工作",
+  "en": "andwho currentlyworksataventurecapitalfirmcalledAmplifyPartners"
+ },
+ {
+  "start": 1032.53,
+  "end": 1035.03,
+  "zh": "他们慷概地为本期视频提供了一部分资金资助",
+  "en": "whokindlyprovidedsomeofthefundingforthisvideo"
+ },
+ {
+  "start": 1035.03,
+  "end": 1035.53,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 1035.53,
+  "end": 1039.54,
+  "zh": "那么Lisha有个事情我想稍微提到一下就是这个sigmoid函数",
+  "en": "SoLisha,onethingI thinkwe should quicklybringup is thissigmoidfunction"
+ },
+ {
+  "start": 1039.54,
+  "end": 1041.54,
+  "zh": "以我的理解早期的网络都是用这个",
+  "en": "AsIunderstand it early networks used this"
+ },
+ {
+  "start": 1041.54,
+  "end": 1045.54,
+  "zh": "把加权和映射到0至1的区间内的",
+  "en": "tosquishtherelevantweightedsum intothatinterval betweenO and1"
+ },
+ {
+  "start": 1045.54,
+  "end": 1050.05,
+  "zh": "当年正是这么来模仿生物学上的神经元是否激发的来着",
+  "en": "youknowkindofmotivatedbythisbiologicalanalogyofneurons eitherbeinginactiveoractive"
+ },
+ {
+  "start": 1050.05,
+  "end": 1050.55,
+  "zh": "没错",
+  "en": "Exactly"
+ },
+ {
+  "start": 1050.55,
+  "end": 1054.55,
+  "zh": "但现在的神经网络基本上都不用sigmoid了",
+  "en": "Butrelativelyfewmodernnetworksactuallyusesigmoid anymore"
+ },
+ {
+  "start": 1054.55,
+  "end": 1056.05,
+  "zh": "就很过时",
+  "en": "That's kind of old school,right"
+ },
+ {
+  "start": 1056.05,
+  "end": 1059.56,
+  "zh": "没错没错ReLU应该更好训练",
+  "en": "yeahorratherReLUseemstobemucheasierto train"
+ },
+ {
+  "start": 1059.56,
+  "end": 1062.56,
+  "zh": "ReLU全称叫“线性整流函数“吧",
+  "en": "And ReLUreallystandsforRectified LinearUnit"
+ },
+ {
+  "start": 1062.56,
+  "end": 1064.56,
+  "zh": "是的这种函数就是返回",
+  "en": "Yes it's this kind of function"
+ },
+ {
+  "start": 1064.56,
+  "end": 1069.57,
+  "zh": "0和a的最大值其中a就是函数的输入",
+  "en": "whereyou're justtakinga max of O and a,whereaisgivenby"
+ },
+ {
+  "start": 1069.57,
+  "end": 1073.57,
+  "zh": "你在视频中解释神经元之所以会采用这种函数",
+  "en": "What you were explaining in thevideo andwhat thiswas sort of motivated from"
+ },
+ {
+  "start": 1073.57,
+  "end": 1081.58,
+  "zh": "我认为一部分是为了模仿生物学上的神经元什么时候会激发",
+  "en": "I thinkwaspartiallyby a biological analogy withhow neurons would either be activated or not"
+ },
+ {
+  "start": 1081.58,
+  "end": 1086.08,
+  "zh": "所以当超过一个國值的时候ReLU就和恒定函数一样",
+  "en": "Andsoif itpassesacertainthreshold itwouldbetheidentityfunction"
+ },
+ {
+  "start": 1086.08,
+  "end": 1089.59,
+  "zh": "而没过这个阀值那么就不激发输出0",
+  "en": "but if it didnot then itwould justnotbe activatedsobeO"
+ },
+ {
+  "start": 1089.59,
+  "end": 1091.09,
+  "zh": "可以当作是一种简化版",
+  "en": "So it'skind of a simplification"
+ },
+ {
+  "start": 1091.09,
+  "end": 1093.09,
+  "zh": "Sigmoid并没有让训练结果变得更好",
+  "en": "Using sigmoids didn't help training"
+ },
+ {
+  "start": 1093.09,
+  "end": 1095.59,
+  "zh": "或者某种程度上讲它很难训练",
+  "en": "or it wasvery difficult totrain at somepoint"
+ },
+ {
+  "start": 1095.59,
+  "end": 1098.09,
+  "zh": "后来有人就拿ReLU试了试",
+  "en": "And people just tried ReLU"
+ },
+ {
+  "start": 1098.09,
+  "end": 1105.1,
+  "zh": "结果发现在特别深的神经网络上效果特别的好",
+  "en": "and ithappened toworkverywellfortheseincrediblydeepneuralnetworks"
+ },
+ {
+  "start": 1105.1,
+  "end": 1106.1,
+  "zh": "非常感谢Lisha",
+  "en": "All right thank you Lisha"
+ },
+ {
+  "start": 1106.1,
+  "end": 1106.6,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 1106.6,
+  "end": 1111.61,
+  "zh": "AmplifyPartners是一家为早期技术创业公司设立的风险投资",
+  "en": "Forbackground,AmplifyPartnersinearly-stageVCinvests in technical founders"
+ },
+ {
+  "start": 1111.61,
+  "end": 1115.11,
+  "zh": "致力于资助下一代人工智能应用的开发",
+  "en": "building the next generation of companies focused on the applications of Al"
+ },
+ {
+  "start": 1115.61,
+  "end": 1119.12,
+  "zh": "如果你自己你认识有人想有朝一日创业",
+  "en": "Ifyou orsomeonethatyouknowhaseverthought aboutstartingacompanysomeday"
+ },
+ {
+  "start": 1119.12,
+  "end": 1121.12,
+  "zh": "或者你自己现在就在一家草创公司工作的话",
+  "en": "orifyou'reworkingon anearly-stageonerightnow"
+ },
+ {
+  "start": 1121.62,
+  "end": 1123.62,
+  "zh": "Amplify很乐意与你联系",
+  "en": "the Amplify folks would love to hearfrom you"
+ },
+ {
+  "start": 1123.62,
+  "end": 1129.13,
+  "zh": "他们为本期视频还专门设立了唯一指定邮箱",
+  "en": "They even set up a specific email for this video 3blue1brown@amplifypartners.com"
+ },
+ {
+  "start": 1129.13,
+  "end": 1131.13,
+  "zh": "欢迎大家前去咨询",
+  "en": "Sofeelfreetoreachout to them through that"
+ },
+ {
+  "start": 1133.63,
+  "end": 1136.63,
+  "zh": "二",
+  "en": ""
+ },
+ {
+  "start": 1138.13,
+  "end": 1139.14,
+  "zh": "I二",
+  "en": ""
+ }
+]

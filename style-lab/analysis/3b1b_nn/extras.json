@@ -1,0 +1,189 @@
+{
+ "speech_seconds": 1035.4,
+ "zh_chars_subtitles": 4942,
+ "zh_chars_per_min_subtitles": 286.4,
+ "en_words": 3427,
+ "en_words_per_min": 198.6,
+ "note": "zh rate = official zh subtitle chars / English voiced seconds",
+ "zh_chars_per_sec": 4.77,
+ "pauses_min_s": 1.0,
+ "pauses": [
+  {
+   "start": 105.92,
+   "end": 109.39,
+   "dur": 3.47,
+   "at": "01:45",
+   "before": "handwritten digits.",
+   "after": "This is a somewhat classic example for introducing the topic"
+  },
+  {
+   "start": 122.97,
+   "end": 124.81,
+   "dur": 1.84,
+   "at": "02:02",
+   "before": "re many many variants of neural networks and in recent years",
+   "after": "it on your own computer. There are many many variants of neu"
+  },
+  {
+   "start": 162.03,
+   "end": 163.31,
+   "dur": 1.28,
+   "at": "02:42",
+   "before": "have for it.",
+   "after": "As the name suggests, neural networks are inspired by the br"
+  },
+  {
+   "start": 182.23,
+   "end": 183.49,
+   "dur": 1.26,
+   "at": "03:02",
+   "before": "It's really not more than that.",
+   "after": "For example, the network starts with a bunch of neurons corr"
+  },
+  {
+   "start": 213.97,
+   "end": 216.31,
+   "dur": 2.34,
+   "at": "03:33",
+   "before": " each neuron is lit up when its activation is a high number.",
+   "after": "So all of these 784 neurons make up the first layer of our n"
+  },
+  {
+   "start": 221.69,
+   "end": 226.27,
+   "dur": 4.58,
+   "at": "03:41",
+   "before": "network.",
+   "after": "Now jumping over to the last layer, this has 10 neurons, eac"
+  },
+  {
+   "start": 329.35,
+   "end": 332.35,
+   "dur": 3.0,
+   "at": "05:29",
+   "before": "sense.",
+   "after": "And before jumping into the math for how one layer influence"
+  },
+  {
+   "start": 565.39,
+   "end": 567.45,
+   "dur": 2.06,
+   "at": "09:25",
+   "before": "according to these weights.",
+   "after": "I find it helpful to think of these weights as being organiz"
+  },
+  {
+   "start": 597.41,
+   "end": 598.73,
+   "dur": 1.32,
+   "at": "09:57",
+   "before": "we care about.",
+   "after": "And if you really wanted to pick up on whether there's an ed"
+  },
+  {
+   "start": 612.63,
+   "end": 614.33,
+   "dur": 1.7,
+   "at": "10:12",
+   "before": "are darker.",
+   "after": "When you compute a weighted sum like this, you might come ou"
+  },
+  {
+   "start": 646.43,
+   "end": 649.13,
+   "dur": 2.7,
+   "at": "10:46",
+   "before": "o one, and it just steadily increases around the input zero.",
+   "after": "So the activation of the neuron here is basically a measure "
+  },
+  {
+   "start": 656.11,
+   "end": 657.53,
+   "dur": 1.42,
+   "at": "10:56",
+   "before": "sum is.",
+   "after": "But maybe it's not that you want the neuron to light up when"
+  },
+  {
+   "start": 810.61,
+   "end": 812.51,
+   "dur": 1.9,
+   "at": "13:30",
+   "before": "think?",
+   "after": "So let me show you a more notationally compact way that thes"
+  },
+  {
+   "start": 825.99,
+   "end": 827.45,
+   "dur": 1.46,
+   "at": "13:45",
+   "before": "of the activations from one layer into a column as a vector.",
+   "after": "Then organize all of the weights as a matrix, where each row"
+  },
+  {
+   "start": 849.37,
+   "end": 853.82,
+   "dur": 4.45,
+   "at": "14:09",
+   "before": "of everything we have on the left here.",
+   "after": "By the way, so much of machine learning just comes down to h"
+  },
+  {
+   "start": 894.54,
+   "end": 895.64,
+   "dur": 1.1,
+   "at": "14:54",
+   "before": "component of the resulting vector inside.",
+   "after": "So once you write down this weight matrix and these vectors "
+  },
+  {
+   "start": 905.76,
+   "end": 907.58,
+   "dur": 1.82,
+   "at": "15:05",
+   "before": "on of activations from one layer to the next in an extremely",
+   "after": "This makes the relevant code both a lot simpler and a lot fa"
+  },
+  {
+   "start": 915.38,
+   "end": 917.46,
+   "dur": 2.08,
+   "at": "15:15",
+   "before": "the heck out of matrix multiplication.",
+   "after": "Remember how earlier I said these neurons are simply things "
+  },
+  {
+   "start": 926.36,
+   "end": 927.86,
+   "dur": 1.5,
+   "at": "15:26",
+   "before": "specific numbers they hold depends on the image you feed in.",
+   "after": "So it's actually more accurate to think of each neuron as a "
+  },
+  {
+   "start": 962.44,
+   "end": 963.44,
+   "dur": 1.0,
+   "at": "16:02",
+   "before": "function, but it's just a function nonetheless.",
+   "after": "And in a way, it's kind of reassuring that it looks complica"
+  },
+  {
+   "start": 986.06,
+   "end": 987.16,
+   "dur": 1.1,
+   "at": "16:26",
+   "before": "what this particular network we're seeing is really doing.",
+   "after": "Now is the point I suppose I should say subscribe to stay no"
+  },
+  {
+   "start": 1021.42,
+   "end": 1023.42,
+   "dur": 2.0,
+   "at": "17:01",
+   "before": " for updates there. To close things off here, I have with me",
+   "after": "project, so patrons, you can look out for updates there. To "
+  }
+ ],
+ "pauses_per_min": 1.27
+}
