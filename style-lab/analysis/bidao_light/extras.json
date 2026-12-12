@@ -1,0 +1,70 @@
+{
+ "speech_seconds": 631.1,
+ "zh_chars_subtitles": 3737,
+ "zh_chars_per_min_subtitles": 355.3,
+ "zh_chars_whisper": 3249,
+ "zh_chars_per_min_whisper": 308.9,
+ "zh_chars_per_min_subtitles_x0.87": 309.1,
+ "subtitle_over_whisper": 1.15,
+ "zh_chars_per_sec": 5.15,
+ "pauses_min_s": 1.0,
+ "pauses": [
+  {
+   "start": 56.21,
+   "end": 62.03,
+   "dur": 5.82,
+   "at": "00:56",
+   "before": "我们揭晓答案",
+   "after": "一瓶化妆品放在水里"
+  },
+  {
+   "start": 179.53,
+   "end": 189.82,
+   "dur": 10.29,
+   "at": "02:59",
+   "before": "只能把亚青这个化妆品巨胎看看真实的粗细了",
+   "after": "他看着这么粗"
+  },
+  {
+   "start": 210.5,
+   "end": 214.6,
+   "dur": 4.1,
+   "at": "03:30",
+   "before": "当我仔细看他的时候",
+   "after": "当我仔细看他的时候"
+  },
+  {
+   "start": 318.72,
+   "end": 338.99,
+   "dur": 20.27,
+   "at": "05:18",
+   "before": "诶 秀学道卷",
+   "after": "诶 秀学道卷"
+  },
+  {
+   "start": 342.69,
+   "end": 345.09,
+   "dur": 2.4,
+   "at": "05:42",
+   "before": "等会儿",
+   "after": "等会儿"
+  },
+  {
+   "start": 412.97,
+   "end": 415.11,
+   "dur": 2.14,
+   "at": "06:52",
+   "before": "今年诺奖应该怎么评分的",
+   "after": "现在大家觉得"
+  },
+  {
+   "start": 432.67,
+   "end": 444.25,
+   "dur": 11.58,
+   "at": "07:12",
+   "before": "那只能自己变成一束光进去看看了",
+   "after": "这是一个圆柱形瓶子"
+  }
+ ],
+ "pauses_per_min": 0.67
+}

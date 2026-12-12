@@ -1,0 +1,31 @@
+{
+ "id": "bidao_light",
+ "creator": "bidao",
+ "duration_s": 740.7,
+ "speech_ratio": 0.852,
+ "chars_per_min": 355.3,
+ "subtitle_lines": 376,
+ "shots": 189,
+ "cuts_per_min": 15.23,
+ "shot_len_median_s": 2.84,
+ "shot_len_mean_s": 3.92,
+ "shot_len_p90_s": 8.11,
+ "motion_mean": 20.2,
+ "motion_static_share": 0.066,
+ "motion_high_share": 0.399,
+ "screen_text_frames_share": 0.375,
+ "big_text_frames_share": 0.156,
+ "palette_top3": [
+  "#0B0A0E",
+  "#2E2427",
+  "#A4A3A8"
+ ],
+ "dark_share": 0.334,
+ "danmaku_total": 654,
+ "danmaku_cv": 0.367,
+ "danmaku_first_minute_share": 0.09,
+ "loudness_mean_db": -21.5,
+ "loudness_range_db": 8.9,
+ "keyframes": 96,
+ "contact_sheets": 8
+}
