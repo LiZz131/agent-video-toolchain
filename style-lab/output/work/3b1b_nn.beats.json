@@ -1,0 +1,174 @@
+[
+ {
+  "idx": 1,
+  "start": 0,
+  "end": 48,
+  "label": "钩子",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 2,
+  "start": 48,
+  "end": 66,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 3,
+  "start": 66,
+  "end": 109,
+  "label": "铺垫",
+  "secondary": "预告",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 4,
+  "start": 109,
+  "end": 163,
+  "label": "铺垫",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 5,
+  "start": 163,
+  "end": 221,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 6,
+  "start": 221,
+  "end": 272,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 7,
+  "start": 272,
+  "end": 332,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 8,
+  "start": 332,
+  "end": 349,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 9,
+  "start": 349,
+  "end": 400,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 10,
+  "start": 400,
+  "end": 472,
+  "label": "顿悟",
+  "reveal_at": [
+   458
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 11,
+  "start": 472,
+  "end": 500,
+  "label": "应用与升华",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 12,
+  "start": 500,
+  "end": 548,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 13,
+  "start": 548,
+  "end": 614,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 14,
+  "start": 614,
+  "end": 683,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 15,
+  "start": 683,
+  "end": 762,
+  "label": "顿悟",
+  "reveal_at": [
+   760
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 16,
+  "start": 762,
+  "end": 806,
+  "label": "应用与升华",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 17,
+  "start": 806,
+  "end": 915,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 18,
+  "start": 915,
+  "end": 973,
+  "label": "顿悟",
+  "reveal_at": [
+   960
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 19,
+  "start": 973,
+  "end": 987,
+  "label": "预告",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 20,
+  "start": 987,
+  "end": 1022,
+  "label": "行动号召",
+  "secondary": "拟人或段子",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 21,
+  "start": 1022,
+  "end": 1104,
+  "label": "严谨补丁",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 22,
+  "start": 1104,
+  "end": 1130,
+  "label": "行动号召",
+  "production_method": "still_graphic"
+ },
+ {
+  "idx": 23,
+  "start": 1130,
+  "end": 1152.9,
+  "label": "片尾",
+  "production_method": "programmatic_animation"
+ }
+]

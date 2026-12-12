@@ -1,0 +1,148 @@
+[
+ {
+  "idx": 1,
+  "start": 0,
+  "end": 3.5,
+  "label": "片头",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 2,
+  "start": 3.5,
+  "end": 59,
+  "label": "钩子",
+  "reveal_at": [
+   47
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 3,
+  "start": 59,
+  "end": 69.3,
+  "label": "铺垫",
+  "production_method": "still_graphic"
+ },
+ {
+  "idx": 4,
+  "start": 69.3,
+  "end": 91.9,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 5,
+  "start": 91.9,
+  "end": 154,
+  "label": "铺垫",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 6,
+  "start": 154,
+  "end": 227,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 7,
+  "start": 227,
+  "end": 365,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 8,
+  "start": 365,
+  "end": 405,
+  "label": "顿悟",
+  "reveal_at": [
+   385
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 9,
+  "start": 405,
+  "end": 415.8,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 10,
+  "start": 415.8,
+  "end": 460,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 11,
+  "start": 460,
+  "end": 527,
+  "label": "顿悟",
+  "reveal_at": [
+   500
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 12,
+  "start": 527,
+  "end": 574,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 13,
+  "start": 574,
+  "end": 674,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 14,
+  "start": 674,
+  "end": 716,
+  "label": "顿悟",
+  "reveal_at": [
+   704
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 15,
+  "start": 716,
+  "end": 783,
+  "label": "严谨补丁",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 16,
+  "start": 783,
+  "end": 843,
+  "label": "总结回顾",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 17,
+  "start": 843,
+  "end": 875,
+  "label": "应用与升华",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 18,
+  "start": 875,
+  "end": 896,
+  "label": "反转",
+  "secondary": "预告",
+  "production_method": "still_graphic"
+ },
+ {
+  "idx": 19,
+  "start": 896,
+  "end": 915.6,
+  "label": "片尾",
+  "production_method": "still_graphic"
+ }
+]

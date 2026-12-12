@@ -1,0 +1,23 @@
+@echo off
+rem TEMPLATE: copy to env.cmd and set AV to your checkout path. Add any API keys only in your local env.cmd (git-ignored).
+rem Route every cache / temp / model download to F: (C: is full). Call from other launchers.
+set "AV=F:\AI_Tools\Agent-Video"
+set "TMP=%AV%\tmp"
+set "TEMP=%AV%\tmp"
+set "UV_CACHE_DIR=%AV%\.cache\uv"
+set "UV_PYTHON_INSTALL_DIR=%AV%\runtime\uv-python"
+set "UV_PYTHON_BIN_DIR=%AV%\runtime\bin"
+set "UV_TOOL_DIR=%AV%\runtime\uv-tools"
+set "UV_TOOL_BIN_DIR=%AV%\runtime\bin"
+set "PIP_CACHE_DIR=%AV%\.cache\pip"
+set "HF_HOME=%AV%\.cache\huggingface"
+set "TORCH_HOME=%AV%\.cache\torch"
+set "PIPER_MODELS_DIR=%AV%\models\piper"
+set "npm_config_cache=%AV%\.cache\npm"
+set "PUPPETEER_CACHE_DIR=%AV%\.cache\puppeteer"
+set "electron_config_cache=%AV%\.cache\electron"
+set "COREPACK_HOME=%AV%\.cache\corepack"
+set "COREPACK_ENABLE_DOWNLOAD_PROMPT=0"
+set "DENO_DIR=%AV%\.cache\deno"
+set "PYTHONUTF8=1"
+set "PATH=%AV%\runtime\bin;%PATH%"

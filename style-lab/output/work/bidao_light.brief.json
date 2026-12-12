@@ -1,0 +1,443 @@
+{
+  "version": "1.0",
+  "source": {
+    "type": "local_file",
+    "url": "https://www.bilibili.com/video/BV1cyS3BdECH",
+    "local_path": "F:/AI_Tools/Agent-Video/style-lab/raw/bidao/bidao_light/bidao_light.mp4",
+    "title": "【毕导】光一直在欺骗你，而只有开塞露可以揭穿它",
+    "duration_seconds": 740.7,
+    "platform_metadata": {
+      "uploader": "毕导"
+    }
+  },
+  "content_analysis": {
+    "summary": "从'化妆品泡水变细才是真实用量'的网络争议出发：先用水面凹透镜证明博主错了，再锯开瓶子反转为博主对了；随后通过火腿肠、气球、指纹等实验发现'贴紧瓶壁'决定是否被放大，用光路图解释为少了一次折射，并用'放大倍率 = 折射率之比'定量验证；最后得出'水大致还原真实粗细、甘油（开塞露）可以完美还原'。",
+    "topics": [
+      "折射",
+      "凹透镜",
+      "圆柱壁透镜",
+      "折射率",
+      "斯涅尔定律"
+    ],
+    "key_claims": [
+      "水面相当于凹透镜，会让物体看着变细 [bidao_light 01:57]",
+      "化妆品瓶壁会把料体放大约 1.5 倍，博主的结论是对的 [bidao_light 03:21, 10:12]",
+      "物体是否紧贴瓶壁决定瓶壁会不会放大它 [bidao_light 08:27]",
+      "贴紧时的放大倍率等于折射率之比 [bidao_light 09:10]",
+      "泡在甘油（折射率 1.5）里可以完美还原真实粗细 [bidao_light 10:33]"
+    ],
+    "target_audience": "大众观众，尤其是消费者",
+    "tone": "entertaining",
+    "hook_technique": "消费者焦虑开场（'我们都被商家骗了？'）→ 家庭情景中看争议短视频 → 评论区两派并置 → 第 51 秒'哪个才是真实的？做出你的选择'，让观众投票 [bidao_light 00:01–00:55]",
+    "call_to_action": "引一句化学家的名言 + 三连 + 下期再见 [bidao_light 11:56–12:00]"
+  },
+  "structure_analysis": {
+    "total_scenes": 24,
+    "scenes": [
+      {
+        "scene_index": 1,
+        "start_time": 0,
+        "end_time": 22,
+        "description": "钩子：'我们都被商家骗了？'——家人分享的短视频（家庭情景）",
+        "visual_type": "b_roll",
+        "energy_level": "high",
+        "beat_label": "钩子",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 2,
+        "start_time": 22,
+        "end_time": 47,
+        "description": "铺垫：博主的说法、团队亲测、评论区两派对立（评论截图墙）",
+        "visual_type": "screen_recording",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "stock_clip",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 3,
+        "start_time": 47,
+        "end_time": 62,
+        "description": "悬念：哪个才是真实粗细？'做出你的选择'（观众投票）",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 4,
+        "start_time": 62,
+        "end_time": 110,
+        "description": "实验：第一章'水'——试管里的蜡烛不变，放进水里变细",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "on_screen_text": "第一章 水",
+        "beat_label": "实验",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 5,
+        "start_time": 110,
+        "end_time": 161,
+        "description": "推导+实验：水面是凹透镜；第一答案：空气里看到的才是真实的，'是斯涅尔在算计你'",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "beat_secondary": "实验",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 6,
+        "start_time": 161,
+        "end_time": 176,
+        "description": "悬念：进度条才 1/4 + 悬疑 BGM，'难道我分析错了？'（打破第四面墙）",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "on_screen_text": "02:49 / 12:21（进度条）",
+        "beat_label": "悬念",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 7,
+        "start_time": 176,
+        "end_time": 214,
+        "description": "反转：锯开化妆品管，里面很细——博主是对的",
+        "visual_type": "b_roll",
+        "energy_level": "peak",
+        "narration_text": "那位美妆博主是对的，我被这瓶子算计了呀",
+        "beat_label": "反转",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 8,
+        "start_time": 214,
+        "end_time": 255,
+        "description": "悬念：第二章——瓶子确实会放大，与前面的实验矛盾，邀请观众思考",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 9,
+        "start_time": 255,
+        "end_time": 299,
+        "description": "实验：厚壁假设——火腿肠放进石英管，竟然没变粗",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "实验",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 10,
+        "start_time": 299,
+        "end_time": 316,
+        "description": "悬念：进度条 40% + 充满希望的 BGM（第二次打破第四面墙）",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 11,
+        "start_time": 316,
+        "end_time": 338,
+        "description": "段子(过场)：第三章'火腿肠'，同事偷吃实验道具（无旁白音乐段）",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "段子(过场)",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 12,
+        "start_time": 338,
+        "end_time": 378,
+        "description": "实验：贴紧管壁的地方突然变粗——'薛定谔的肠'",
+        "visual_type": "b_roll",
+        "energy_level": "high",
+        "beat_label": "实验",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 13,
+        "start_time": 378,
+        "end_time": 416,
+        "description": "实验：马克笔、水与沙、气球与餐巾纸、指纹，贴紧的物体都'穿透'到外壁",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "实验",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 14,
+        "start_time": 416,
+        "end_time": 445,
+        "description": "悬念：贴紧的一瞬间改变了什么？变身成光进去看看（变身梗）",
+        "visual_type": "b_roll",
+        "energy_level": "high",
+        "beat_label": "悬念",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 15,
+        "start_time": 445,
+        "end_time": 481,
+        "description": "推导：光路图——两次折射后，像在物体附近",
+        "visual_type": "diagram",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 16,
+        "start_time": 481,
+        "end_time": 529,
+        "description": "顿悟：贴紧后空气层消失，两次折射变一次折射，光路突变",
+        "visual_type": "diagram",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 17,
+        "start_time": 529,
+        "end_time": 542,
+        "description": "严谨补丁：多薄算贴紧？没查到结论，猜测亚波长，欢迎指正",
+        "visual_type": "b_roll",
+        "energy_level": "low",
+        "beat_label": "严谨补丁",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 18,
+        "start_time": 542,
+        "end_time": 566,
+        "description": "推导：放大倍率 = 折射率之比；亚克力管实测 1.5 倍",
+        "visual_type": "diagram",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 19,
+        "start_time": 566,
+        "end_time": 602,
+        "description": "实验：水柱 1.33、油柱 1.47，预测得到验证",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "实验",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 20,
+        "start_time": 602,
+        "end_time": 643,
+        "description": "顿悟：回到问题——瓶子放大 1.5 倍、水缩小 1.33 倍，约等于真实粗细；博主正确；开塞露可完美还原",
+        "visual_type": "b_roll",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 21,
+        "start_time": 643,
+        "end_time": 657,
+        "description": "应用与升华：黄桃罐头、口服液",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "应用与升华",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 22,
+        "start_time": 657,
+        "end_time": 716,
+        "description": "应用与升华：不是商家骗你，是物理规律；团队幕后求证；'低垂的酸角'",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "应用与升华",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 23,
+        "start_time": 716,
+        "end_time": 720,
+        "description": "行动号召：引一句名言 + 三连",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "beat_label": "行动号召",
+        "production_method": "live_action",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 24,
+        "start_time": 720,
+        "end_time": 740.7,
+        "description": "片尾：BGM 列表 + 团队彩蛋",
+        "visual_type": "text_card",
+        "energy_level": "low",
+        "beat_label": "片尾",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      }
+    ],
+    "pacing_profile": {
+      "avg_scene_duration_seconds": 30.9,
+      "shortest_scene_seconds": 4,
+      "longest_scene_seconds": 59,
+      "cuts_per_minute": 15.23,
+      "pacing_style": "dynamic_social",
+      "shot_len_median_seconds": 2.84,
+      "motion_static_share": 0.066,
+      "motion_high_share": 0.399,
+      "note": "scene = 叙事节拍；三幕章节结构，反转段 31.6 次切/分，光路图段 1.7 次切/分"
+    }
+  },
+  "style_profile": {
+    "color_palette": {
+      "primary_colors": [
+        "#0B0A0E",
+        "#2E2427",
+        "#A4A3A8"
+      ],
+      "accent_colors": [
+        "#F2C230",
+        "#E8A0B4"
+      ],
+      "overall_mood": "深色书房与实验室 + 浅灰无缝背景的实验特写 + 深海军蓝光路图；黄色圈注；化妆品粉色是题材主色（强调色为目测近似值）"
+    },
+    "typography_observed": "章节字卡（细线、小字章号、大字章名）；黄色圆圈加箭头标注；字幕关键词标橙；光路图中文标注",
+    "transition_types": [
+      "硬切",
+      "章节字卡",
+      "漫画速度线",
+      "主讲人抠像叠在图上",
+      "音乐蒙太奇"
+    ],
+    "music_style": "持续 BGM（说话与空档的响度落差仅 3.9 dB），并以 BGM 作为叙事道具（'悬疑的 BGM''充满希望的 BGM'）",
+    "narration_style": {
+      "has_narration": true,
+      "speaker_count": 1,
+      "delivery_style": "第一人称研究者口吻：坦白不知道、邀请观众投票和指正；两次打破第四面墙；网络梗与抒情交替",
+      "zh_chars_per_minute_whisper": 308.9,
+      "zh_chars_per_minute_subtitles": 355.3
+    },
+    "subtitle_style": "底部白色中文 + 英文小字，关键词标橙",
+    "production_quality": "professional",
+    "closest_playbook": "flat-motion-graphics",
+    "playbook_delta": "同 blueberry 和 pizza：以实拍为主（实验演示 44% + 出镜讲解 36%），主色随题材，带来源标注的素材框。本片特有：章节字卡、进度条式 HUD、光路图子风格（深海军蓝底 + 主讲人抠像）、持续 BGM",
+    "visual_modes": {
+      "basis": "每 10 s 一帧网格（analysis/bidao_light/grid10），10 类，见 output/work/_tags.md",
+      "distinct": 8,
+      "per_minute_mean": 3.38,
+      "primary_switches_per_min": 3.65,
+      "frame_share": {
+        "demo_closeup": 0.44,
+        "hud": 0.027,
+        "meme": 0.04,
+        "program_anim": 0.173,
+        "skit_outdoor": 0.133,
+        "source_frame": 0.04,
+        "talking_head": 0.36,
+        "text_card": 0.093
+      }
+    }
+  },
+  "narration_transcript": {
+    "full_text": "见 analysis/bidao_light/subtitles.txt（不在简报中复制全文）",
+    "language": "zh",
+    "word_count": 3249
+  },
+  "replication_guidance": {
+    "suggested_pipeline": "hybrid（实拍对照实验 + 程序光路图 + 花字与章节卡）",
+    "suggested_playbook": "flat-motion-graphics（阶段 3 将生成定制风格包）",
+    "key_elements_to_replicate": [
+      "网络争议开场：双方观点并置，让观众投票 [bidao_light 00:01–00:55]",
+      "先给一个看似正确的答案，再用实物证据反转 [bidao_light 02:33→03:21]",
+      "用对照实验逐个排除假设，偶然发现关键变量 [bidao_light 04:15–06:56]",
+      "理论给出可量化的预测，再用实验验证（水柱 1.33 对油柱 1.47）[bidao_light 09:02–10:02]",
+      "坦白知识边界并邀请指正 [bidao_light 08:49]"
+    ],
+    "elements_requiring_custom_work": [
+      "对照实验必须实拍；光路图用 Manim 或 Remotion；AI 视频生成只用于空镜",
+      "章节字卡、黄色圈注、进度条 HUD 需要做成模板组件（适合做 OpenReel 模板）",
+      "网络争议素材（他人视频、评论截图）需要授权或改为自拍重现",
+      "中文旁白约 5.1 字/秒（whisper 口径）"
+    ],
+    "estimated_complexity": "complex",
+    "motion_required": true,
+    "creative_differentiation_seeds": [
+      "不复刻主讲人、家人或团队出镜；家庭情景可改为旁白讲述 + 手机录屏",
+      "争议来源换成自己题材里的真实争论，不使用他人视频",
+      "打破第四面墙的方式换掉'进度条 + BGM'，可改为章节进度条或别的元叙事",
+      "低俗谐音梗换成题材自带的幽默",
+      "特摄变身梗换成自己设计的'进入微观'转场"
+    ],
+    "playbook_customizations": {
+      "min_scene_hold_seconds": 1.0,
+      "max_scene_hold_seconds": 12,
+      "chapter_cards": true,
+      "render_path": "实拍 + Remotion / HyperFrames（章节卡、圈注、光路图）；video_selector 仅用于空镜"
+    }
+  },
+  "keyframes": [
+    {
+      "timestamp": 42,
+      "scene_index": 2,
+      "path": "analysis/bidao_light/frames/00042.jpg",
+      "description": "评论截图墙：两派观点并置"
+    },
+    {
+      "timestamp": 59,
+      "scene_index": 3,
+      "path": "analysis/bidao_light/frames/00059.jpg",
+      "description": "章节字卡'第一章 水'"
+    },
+    {
+      "timestamp": 170,
+      "scene_index": 6,
+      "path": "analysis/bidao_light/grid10/00170.jpg",
+      "description": "屏幕进度条 02:49/12:21"
+    },
+    {
+      "timestamp": 198,
+      "scene_index": 7,
+      "path": "analysis/bidao_light/frames/00198.jpg",
+      "description": "锯开化妆品管 + 漫画速度线"
+    },
+    {
+      "timestamp": 480,
+      "scene_index": 16,
+      "path": "analysis/bidao_light/grid10/00480.jpg",
+      "description": "光路图：两次折射与一次折射对比 + 主讲人抠像"
+    }
+  ]
+}

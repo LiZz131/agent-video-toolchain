@@ -1,0 +1,242 @@
+{
+  "version": "1.0",
+  "title": "为什么冰箱里的饮料会'过冷'，一拍就突然结冰",
+  "total_duration_seconds": 90,
+  "voice_performance": {
+    "performance_intent": "生活侦探式：从一瓶饮料出发，用证据一步步推翻'零度就结冰'",
+    "pacing_profile": "energetic",
+    "energy_curve": "开场反差抬高 → 证据段轻快 → 顿悟处加重 → 收尾抒情一句后轻快结束",
+    "pause_policy": "揭晓后不留白，≤0.3 s 接下一句或音效",
+    "sample_section_id": "s6"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "label": "钩子",
+      "start_seconds": 0,
+      "end_seconds": 8,
+      "text": "一瓶水在冰箱里冻到零下五度，竟然还是液体。你轻轻一拍，它几秒钟就冻成了冰沙。",
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "反差",
+        "emphasis_words": [
+          "零下五度",
+          "竟然",
+          "几秒钟"
+        ],
+        "pause_after_seconds": 0.2
+      },
+      "enhancement_cues": [
+        {
+          "type": "overlay",
+          "description": "花字'零下 5℃ 还是液体？'+ pop 音效",
+          "timestamp_seconds": 3
+        }
+      ],
+      "source_ref": "过冷水现象：Wikipedia 'Supercooling'（需在 research_brief 中替换为教材来源）"
+    },
+    {
+      "id": "s2",
+      "label": "质疑前提",
+      "start_seconds": 8,
+      "end_seconds": 13,
+      "text": "水不是零度就结冰吗？它凭什么不冻？",
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "质疑",
+        "emphasis_words": [
+          "零度就结冰"
+        ],
+        "pause_after_seconds": 0.2
+      }
+    },
+    {
+      "id": "s3",
+      "label": "实验",
+      "start_seconds": 13,
+      "end_seconds": 30,
+      "text": "先看证据。插进瓶里的温度计显示零下五度，水照样晃来晃去。再往里丢一小块冰，白色的冰竟然从那一点开始，像藤蔓一样爬满整瓶。它不是不想结冰，它是在等一个起点。",
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "轻快",
+        "emphasis_words": [
+          "等一个起点"
+        ],
+        "pause_after_seconds": 0.2
+      },
+      "enhancement_cues": [
+        {
+          "type": "broll",
+          "description": "温度计读数特写（图库）",
+          "timestamp_seconds": 15
+        },
+        {
+          "type": "broll",
+          "description": "投冰后结晶蔓延的延时素材（图库）",
+          "timestamp_seconds": 22
+        }
+      ],
+      "source_ref": "过冷水与成核：Wikipedia 'Supercooling' 条目；需在 research_brief 中替换为教材或论文来源"
+    },
+    {
+      "id": "s4",
+      "label": "悬念：替观众质疑",
+      "start_seconds": 30,
+      "end_seconds": 40,
+      "text": "有的同学可能会说：温度计坏了吧？那换一瓶自来水，同样冻两小时，它早就老老实实结冰了。",
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "调侃",
+        "emphasis_words": [
+          "温度计坏了吧"
+        ],
+        "pause_after_seconds": 0.2
+      },
+      "source_ref": "纯净水比含杂质的水更容易过冷（成核位点更少）：同上"
+    },
+    {
+      "id": "s5",
+      "label": "类比",
+      "start_seconds": 40,
+      "end_seconds": 51,
+      "text": "差别在于起点。雨滴要先抓住一粒灰尘，雪花要先有一颗小核，结冰也得有人先带头站好队。",
+      "delivery_cues": {
+        "pace": "conversational",
+        "energy": "轻快",
+        "emphasis_words": [
+          "先带头"
+        ],
+        "pause_after_seconds": 0.2
+      },
+      "source_ref": "雨滴凝结核、冰核：Wikipedia 'Cloud condensation nuclei' / 'Ice nucleus'"
+    },
+    {
+      "id": "s6",
+      "label": "顿悟",
+      "start_seconds": 51,
+      "end_seconds": 70,
+      "text": "水分子要变成冰，得先凑够一小团排成冰的格子。团太小就会被热运动拆散。纯净水里没有杂质帮忙，这一小团迟迟凑不齐。一种常见的解释是：你一拍，瓶里冒出的微小气泡成了起点，第一团站稳，整瓶竟然就跟着排好了队。",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "加重",
+        "emphasis_words": [
+          "一小团",
+          "起点",
+          "整瓶跟着排队"
+        ],
+        "pause_after_seconds": 0.3
+      },
+      "source_ref": "均相成核需克服临界核尺寸；机械扰动产生的空化气泡可触发成核：Wikipedia 'Nucleation'"
+    },
+    {
+      "id": "s7",
+      "label": "应用与升华",
+      "start_seconds": 70,
+      "end_seconds": 80,
+      "text": "冬天的冻雨也是这样：过冷的雨滴一碰到树枝，居然瞬间裹成冰壳。可反复用的按扣暖手袋，靠的也是这个起点原理。",
+      "delivery_cues": {
+        "pace": "brisk",
+        "energy": "轻快",
+        "emphasis_words": [
+          "冻雨",
+          "暖手袋"
+        ],
+        "pause_after_seconds": 0.2
+      },
+      "source_ref": "冻雨=过冷雨滴遇物冻结；醋酸钠暖手袋=过饱和溶液被金属片触发结晶（同为'等起点'现象，非严格同一机制）"
+    },
+    {
+      "id": "s8",
+      "label": "收尾",
+      "start_seconds": 80,
+      "end_seconds": 90,
+      "text": "原来让一整瓶水改变命运的，只是第一个站好的小团。今晚放一瓶塑料瓶装的纯净水进冷冻室，两小时后轻轻拿出来，拍一下试试。",
+      "delivery_cues": {
+        "pace": "conversational",
+        "energy": "抒情转轻快",
+        "emphasis_words": [
+          "第一个站好的小团",
+          "拍一下"
+        ],
+        "pause_after_seconds": 0.5
+      }
+    }
+  ],
+  "metadata": {
+    "style": "lab-detective",
+    "chars_per_second_target": 5.0,
+    "speech_ratio_target": 0.87,
+    "subject_colour": "#7FD3F7 冰蓝（取自题材）",
+    "sections": {
+      "s1": {
+        "beat_type": "statement",
+        "style_label": "钩子",
+        "hold_time_seconds": 2,
+        "evidence_type": "stock_photo",
+        "reveal": true,
+        "visual": "冰箱取出水瓶 → 拍瓶 → 瞬间结冰的图库素材；大号黄字黑边花字'零下 5℃ 还是液体？'",
+        "asset_source": "图库（Pexels/Pixabay 可商用），检索词 supercooled water bottle freeze"
+      },
+      "s2": {
+        "beat_type": "statement",
+        "style_label": "质疑前提",
+        "hold_time_seconds": 1.5,
+        "evidence_type": "cartoon",
+        "visual": "卡通温度计挠头；花字'零度就结冰？'",
+        "asset_source": "自有卡通角色"
+      },
+      "s3": {
+        "beat_type": "demonstration",
+        "style_label": "实验",
+        "hold_time_seconds": 2,
+        "evidence_type": "stock_photo",
+        "reveal": true,
+        "visual": "①温度计 -5℃ 特写（图库）②投冰后结晶蔓延延时（图库）；黄色圈注落点；揭晓 hit 音效",
+        "asset_source": "图库（可商用），温度计特写 + 结晶延时"
+      },
+      "s4": {
+        "beat_type": "comparison",
+        "style_label": "悬念",
+        "hold_time_seconds": 2,
+        "evidence_type": "diagram",
+        "visual": "左右对照图解：纯净水瓶（液体）vs 自来水瓶（已冻），杂质点用小黑点标出",
+        "asset_source": "程序图解（自制）"
+      },
+      "s5": {
+        "beat_type": "statement",
+        "style_label": "类比",
+        "hold_time_seconds": 1.5,
+        "evidence_type": "stock_photo",
+        "visual": "深色素材框连播：雨滴与尘埃、雪花核心显微图，左上角'素材来源于 X'（仅可授权素材）",
+        "asset_source": "图库 / 公有领域显微图，素材框左上角标注来源"
+      },
+      "s6": {
+        "beat_type": "conclusion",
+        "style_label": "顿悟",
+        "secondary": "拟人或段子",
+        "hold_time_seconds": 5,
+        "evidence_type": "diagram",
+        "reveal": true,
+        "visual": "深色网格理论面板：水分子小球试图排成六边形格子，太小的团被抖散；卡通水分子喊'你先站好！'；气泡出现后第一团站稳，晶格向外蔓延；回扣 s1 的水瓶",
+        "asset_source": "程序图解（自制）+ 自有卡通角色"
+      },
+      "s7": {
+        "beat_type": "conclusion",
+        "style_label": "应用与升华",
+        "hold_time_seconds": 2,
+        "evidence_type": "stock_photo",
+        "reveal": true,
+        "visual": "冻雨裹树枝图库素材；暖手袋按扣后结晶素材",
+        "asset_source": "图库（可商用）：freezing rain branch / reusable hand warmer"
+      },
+      "s8": {
+        "beat_type": "conclusion",
+        "style_label": "应用与升华+行动号召",
+        "hold_time_seconds": 2,
+        "evidence_type": "ai_ambient",
+        "visual": "夜晚冰箱冷光氛围空镜（AI 生成，仅氛围）；花字'今晚试一试'；安全提示小字'用塑料瓶，勿用玻璃瓶'",
+        "asset_source": "AI 生成（仅氛围空镜）"
+      }
+    }
+  }
+}

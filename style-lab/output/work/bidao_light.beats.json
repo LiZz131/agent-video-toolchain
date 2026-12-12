@@ -1,0 +1,204 @@
+[
+ {
+  "idx": 1,
+  "start": 0,
+  "end": 22,
+  "label": "钩子",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 2,
+  "start": 22,
+  "end": 47,
+  "label": "铺垫",
+  "production_method": "stock_clip"
+ },
+ {
+  "idx": 3,
+  "start": 47,
+  "end": 62,
+  "label": "悬念",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 4,
+  "start": 62,
+  "end": 110,
+  "label": "实验",
+  "reveal_at": [
+   100
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 5,
+  "start": 110,
+  "end": 161,
+  "label": "推导",
+  "secondary": "实验",
+  "reveal_at": [
+   155
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 6,
+  "start": 161,
+  "end": 176,
+  "label": "悬念",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 7,
+  "start": 176,
+  "end": 214,
+  "label": "反转",
+  "reveal_at": [
+   201
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 8,
+  "start": 214,
+  "end": 255,
+  "label": "悬念",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 9,
+  "start": 255,
+  "end": 299,
+  "label": "实验",
+  "reveal_at": [
+   296
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 10,
+  "start": 299,
+  "end": 316,
+  "label": "悬念",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 11,
+  "start": 316,
+  "end": 338,
+  "label": "段子(过场)",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 12,
+  "start": 338,
+  "end": 378,
+  "label": "实验",
+  "secondary": "拟人或段子",
+  "reveal_at": [
+   358
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 13,
+  "start": 378,
+  "end": 416,
+  "label": "实验",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 14,
+  "start": 416,
+  "end": 445,
+  "label": "悬念",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 15,
+  "start": 445,
+  "end": 481,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 16,
+  "start": 481,
+  "end": 529,
+  "label": "顿悟",
+  "reveal_at": [
+   508
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 17,
+  "start": 529,
+  "end": 542,
+  "label": "严谨补丁",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 18,
+  "start": 542,
+  "end": 566,
+  "label": "推导",
+  "reveal_at": [
+   565
+  ],
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 19,
+  "start": 566,
+  "end": 602,
+  "label": "实验",
+  "reveal_at": [
+   585
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 20,
+  "start": 602,
+  "end": 643,
+  "label": "顿悟",
+  "reveal_at": [
+   628
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 21,
+  "start": 643,
+  "end": 657,
+  "label": "应用与升华",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 22,
+  "start": 657,
+  "end": 716,
+  "label": "应用与升华",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 23,
+  "start": 716,
+  "end": 720,
+  "label": "行动号召",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 24,
+  "start": 720,
+  "end": 740.7,
+  "label": "片尾",
+  "production_method": "still_graphic"
+ }
+]

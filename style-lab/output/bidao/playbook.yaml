@@ -1,0 +1,145 @@
+identity:
+  name: lab-detective
+  category: motion-graphics
+  mood: curious, mischievous, hands-on
+  pace: fast
+  best_for: 从日常物品 / 生活争议切入的物理、化学、生物、数学科普（3-12 分钟），全自动：画外音 + 实物特写素材 + 程序图解 + 花字 + 卡通/梗图插段
+visual_language:
+  color_palette:
+    primary:
+    - '#2F6FD8'
+    - '#1A1A1A'
+    accent:
+    - '#FFD23F'
+    - '#FF8A00'
+    - '#0E1A2B'
+    background: '#F6F4EF'
+    text: '#1A1A1A'
+    muted: '#666666'
+  composition: 亮色实物特写为主，主体占画面中心或三分点；大号花字压在主体前或后；深色素材框 / 理论面板只在引用素材、原理图时出现，作为强调
+  texture: 真实素材质感；花字平涂+描边；理论面板深色网格底
+typography:
+  headings:
+    font: Noto Sans SC
+    weight: 900
+    tracking: '0'
+  body:
+    font: Noto Sans SC
+    weight: 500
+    line_height: 1.4
+  code:
+    font: Fira Code
+    weight: 400
+  stat_card:
+    font: Noto Sans SC
+    weight: 900
+    size_multiplier: 4.0
+  scale_system: perfect_fourth
+  weight_matrix:
+    title: 900
+    heading: 800
+    body: 500
+    caption: 400
+motion:
+  transitions:
+  - cut
+  - punch-in
+  - whip
+  - source-frame-in
+  - chapter-card
+  animation_style: 花字弹入带轻回弹；标注线快速绘出；反转处配速度线/震屏；卡通插段≤5 s
+  pacing_rules:
+    min_scene_hold_seconds: 1.0
+    max_scene_hold_seconds: 8
+    text_card_hold_seconds: 1.5
+    stat_card_hold_seconds: 2.0
+    transition_duration_seconds: 0.2
+  entrance: pop-in（0.8→1.08→1.0）或 hard cut
+  exit: hard cut
+audio:
+  voice_style: 单人画外音，口语、短句、反差处加重；约 5.0 字/秒（4.8-5.4）；不模仿任何真人主播的声音或口头禅
+  music_mood: 轻快节奏型 BGM 全程铺底；悬念段换悬疑垫乐，揭晓 / 段子处切换或抬起
+  music_volume: 0.18
+  sfx_style: 花字弹入 pop、揭晓 hit、段子处喜剧音效；每个揭晓至少一个音效点
+  ducking_threshold_db: -6
+  voice_variation_allowed: true
+  hero_moment_voice_shift: 揭晓句前半句压低、'竟然'处抬高并加重；揭晓后不留白，直接接梗或下一句
+  transition_voice_shift: 替观众提问（'有的同学可能会说……'）时换成质疑语气
+asset_generation:
+  image_prompt_prefix: 'bright macro product photo of everyday object, clean light
+    background, high detail, '
+  image_negative_prompt: dark moody, text, watermark, fake lab result, celebrity,
+    real person likeness
+  diagram_style: 深色网格面板上的亮色线条图解，中英双语小标题；结论处用黄色圈注或细白线标注
+  consistency_anchors:
+  - Bright, light-background close-ups of the everyday object in every evidence shot
+  - 'Hero captions: ultra-bold black-stroked yellow (#FFD23F) text'
+  - Theory / quoted material appears only inside a dark panel (#0E1A2B) with a source
+    label
+  - Each video picks one subject colour from the object itself (e.g. blueberry blue)
+    and reuses it
+  default_vignette: false
+overlays:
+  hero_title:
+    text: '#FFD23F'
+    border: '#000000'
+    accent: '#FF8A00'
+  section_title:
+    bg: '#FFFFFF'
+    text: '#1A1A1A'
+    accent: '#1A1A1A'
+  key_term:
+    bg: '#2F6FD8'
+    text: '#FFFFFF'
+    radius: 2
+  stat_card:
+    bg: '#0E1A2B'
+    border: '#FFD23F'
+    text: '#FFFFFF'
+    radius: 4
+  provider_chip:
+    bg: '#000000'
+    text: '#FFFFFF'
+    radius: 2
+  stat_reveal:
+    text: '#FFD23F'
+    highlight: '#FF8A00'
+quality_rules:
+- 核心问题在 60 秒内出现，并以一句反常识断言或质疑常识的问句开场（3/3）
+- 每 80-150 s 至少一个由证据推出的小揭晓（实测 80-146 s）
+- 切镜 10-20 次/分，镜头中位 2-4 s（实测 11.8-18.4 / 2.4-3.5）
+- 每分钟至少 3 种视觉模式；主模式每分钟切换 ≥3 次
+- 凡展示'结果'的镜头只用真实图库素材或程序图解；AI 生成画面只做空镜、氛围，不冒充实验结果
+- 引用素材一律进深色素材框并标注来源；只用可授权素材
+- 至少一次'替观众说出质疑'，至少一处伏笔回扣
+- 揭晓后 1 s 内接下一句或一个梗，不留静默
+- 收尾 = 生活应用 + 一句升华 + 行动号召
+chart_palette:
+- '#2F6FD8'
+- '#FFD23F'
+- '#FF8A00'
+- '#2BB673'
+- '#E5484D'
+color_rules:
+  harmony_type: complementary
+  contrast_validation: true
+  colorblind_safe: true
+taste_profile:
+  design_read: 大众向生活科学侦探：用日常物品勾起'等等，这不对吧'，再用一串眼见为实的证据和反差揭晓把定理翻译成生活常识；热闹、好笑、可信
+  visual_variance: 8
+  motion_intensity: 8
+  information_density: 4
+  palette_discipline: 亮色素材为底；题材主色 1 个 + 黄色花字 + 橙色关键词；深色只给素材框 / 理论面板
+  layout_variation: 场景族：实物特写+花字；深色理论面板；深色引用素材框；卡通/梗图插段；章节字卡
+  reference_strategy: 每支片先定题材主色与 1 张实物特写参考图；卡通插段角色先出 1 张定妆图
+  anti_patterns:
+  - 长时间单一画面（>8 s 无变化）
+  - 用 AI 生成画面冒充实验或测量结果
+  - 揭晓后留长静默
+  - 模仿任何真人主播的形象、人设、口头禅或声音
+  - 低俗梗作为主要笑点
+  - 引用素材不标来源
+  quality_gates:
+  - 前 60 秒能复述出'哪条常识被质疑了'
+  - 每个揭晓都有一个画面证据（素材或图解）
+  - 删掉所有段子后知识链仍完整

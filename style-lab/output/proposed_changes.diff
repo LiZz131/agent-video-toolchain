@@ -1,0 +1,113 @@
+# proposed_changes.diff — style-lab 阶段 4 修改建议（未应用）
+# 依据：style-lab/output/comparison.md §6、output/3b1b/style_profile.md §6
+# 应用方式（在 OpenMontage 目录）：git apply --check proposed_changes.diff && git apply proposed_changes.diff
+#   若非 git 仓库：patch -p1 < proposed_changes.diff
+--- a/skills/creative/storytelling.md	2026-11-12 20:46:58.415267900 -0600
++++ b/skills/creative/storytelling.md	2026-11-12 20:46:58.416267800 -0600
+@@ -88,14 +88,17 @@
+ | Type | Pattern | Best For |
+ |------|---------|----------|
+ | **Contrarian** | "Everything you've been told about X is wrong." | Veritasium-style science/myth-busting |
+-| **Outcome** | "By the end of this video, you'll understand X." | 3Blue1Brown-style math/concept |
++| **Outcome** | "By the end of this video, you'll understand X." | Math/concept — best used as the *second* line after a phenomenon or question, not as the opening line |
++| **Phenomenon-first** | Show a surprising result working, withhold the mechanism: "This number keeps appearing. Why?" | Math/physics with a demonstrable oddity (observed 2/3 in 3Blue1Brown samples) |
++| **Doubt-the-obvious** | "Is X really Y?" + a test the viewer can picture | Everyday science (observed 3/3 in a Chinese everyday-science creator; = misconception-first) |
+ | **Mystery** | "In 1987, something impossible happened..." | Kurzgesagt-style story-driven |
+ | **Stakes** | "This one mistake costs people X every year." | Practical/how-to content |
+ 
+ ## The 30-Second Rule
+ 
+-YouTube data shows **50% of viewer drop-off happens in the first 30 seconds**. The hook + tension
+-setup MUST be complete by second 30. Retention curves that survive the 30-second cliff typically
++YouTube data shows **50% of viewer drop-off happens in the first 30 seconds**. For short-form, the hook + tension
++setup MUST be complete by second 30. For long-form Bilibili/YouTube explainers, 6/6 analysed reference videos
++stated the core question within 67 s (only 2/6 within 30 s): allow up to 60 s, but never later than 15% of runtime. Retention curves that survive the 30-second cliff typically
+ retain 40-60% through the full video.
+ 
+ ## The "But-Therefore" Method
+@@ -133,9 +136,12 @@
+ 
+ 1. **The Question** — Pose a specific, concrete question
+ 2. **The Naive Attempt** — Show the obvious approach; let it partially work, then break
+-3. **The Key Insight** — Introduce ONE new idea. Pause visually for 2-3 seconds of silence.
++3. **The Key Insight** — Introduce ONE new idea. Hold the *visual* for 4-6 seconds; narration may continue
++   (in 3 reference videos speech ratio was 0.90-0.95 and only 3/13 insights were followed by a ≥1 s pause).
+ 4. **The Build** — Apply the insight step by step. Each step feels inevitable.
+-5. **The Generalization** — "Notice this pattern works beyond our specific example..."
++5. **The Rigor Patch** — Return to the approximation/assumption the build relied on and state its limits
++   (observed 3/3 in 3Blue1Brown samples).
++6. **The Generalization** — "Notice this pattern works beyond our specific example..."
+ 
+ **Progressive Revelation:** Never show the full picture at once. Build visuals layer by layer.
+ Each layer arrives exactly when the narration references it.
+@@ -158,11 +164,11 @@
+ 
+ | Rule | Value | Source |
+ |------|-------|--------|
+-| Narration speed | 150-160 wpm | Kurzgesagt standard (conversational is 170-190) |
++| Narration speed | 150-160 wpm (English, Kurzgesagt). Chinese scripts: use chars/sec per style — e.g. `math-phase-space` 4.4 (4.1-4.8), `lab-detective` 5.0 (4.8-5.4); calibrate after first TTS | Kurzgesagt standard; 3Blue1Brown measured 194-199 wpm |
+ | New visual element | Every 3-5 seconds | Kurzgesagt production rules |
+ | Concept density | Max 1 new concept per 30-45 seconds | Mayer's Segmenting Principle |
+ | Pattern interrupt | Every 45-90 seconds | YouTube retention data |
+-| Deliberate silence | 1-3 seconds after key insights | 3Blue1Brown technique |
++| Visual hold | 4-6 seconds after key insights (narration may continue); audio silence not required | style-lab measurement: silence after insights not supported (3/13), visual holds are (static share 0.39-0.68) |
+ | Palette cleanser | Every 45-60 seconds | Kurzgesagt production rules |
+ 
+ ## Mayer's Multimedia Learning Principles (Applied)
+@@ -183,7 +189,8 @@
+ 2. Structure sections using the Explainer Arc template
+ 3. Apply "but-therefore" connectors between sections
+ 4. Consider the misconception-first approach for science/technical topics
+-5. Set `narration_wpm: 155` in the script to calculate accurate timing
++5. Set `narration_wpm: 155` for English; for Chinese set `chars_per_second_target` from the chosen style skill
++   (word budget = target_seconds × chars/sec × speech_ratio)
+ 6. Plan visual changes every 3-5 seconds in the scene_plan
+-7. Mark "silence" beats in the script for key insights
++7. Mark visual-hold beats (`hold_time_seconds`) for key insights; add audio silence only where the style asks for it
+ 8. Validate: total concepts should not exceed the scaling table above
+--- a/skills/creative/manim-usage.md	2026-11-12 20:46:58.504902300 -0600
++++ b/skills/creative/manim-usage.md	2026-11-12 20:46:58.504902300 -0600
+@@ -55,7 +55,8 @@
+ - **One concept per scene** — build incrementally
+ - Show the simple version first, then `Transform` it into the complex version
+ - Never reveal more than **3-4 new visual elements** simultaneously
+-- Use `self.wait(1.5)` after every major reveal
++- Use `self.wait(1.5)` (or longer, 4-6 s for key insights) after every major reveal — this is a *visual* hold;
++  narration usually keeps going over it (reference videos: static share 0.39-0.68, speech ratio 0.90-0.95)
+ 
+ ### 2D vs 3D Decision
+ 
+@@ -75,7 +76,8 @@
+ 
+ | Semantic Role | Color | Manim Constant |
+ |--------------|-------|----------------|
+-| Variable being solved | Yellow | `YELLOW` |
++| Current focus / highlight box | Yellow | `YELLOW` (reference videos use yellow for focus 3/3, not specifically for unknowns) |
++| Variable being solved | pick one non-yellow hue per video and keep it | — |
+ | Matrix / operator | Red | `RED` |
+ | Eigenvector / result | Teal | `TEAL` |
+ | Known constant | Blue | `BLUE_C` |
+@@ -85,7 +87,8 @@
+ 
+ **Accessibility:** Avoid red-green only distinctions. Use brightness variation (`_A` through `_E` shades) alongside hue changes.
+ 
+-**Background:** Always use dark backgrounds (`BLACK` or `#1a1a2e`) for video output.
++**Background:** Always use dark backgrounds for video output — pure `BLACK` or a near-black neutral grey (`#101010`);
++reference videos never used the bluish `#1a1a2e`.
+ 
+ ## Applying to OpenMontage
+ 
+--- a/skills/pipelines/animation/script-director.md	2026-11-12 20:46:58.569432400 -0600
++++ b/skills/pipelines/animation/script-director.md	2026-11-12 20:46:58.570423900 -0600
+@@ -23,7 +23,10 @@
+ - **Title and hook** — the opening must deliver on this promise
+ - **Animation mode** — `manim`, `remotion`, `ai_video`, `diagram_stills`, or `mixed`. This constrains how you write.
+ - **Narrative structure** — `progressive_build`, `myth_busting`, `journey`, etc. Follow it.
+-- **Target duration** — word budget = target_seconds × 2.5 words/sec (at 150 WPM)
++- **Target duration** — English: word budget = target_seconds × 2.5 words/sec (at 150 WPM).
++  Chinese: char budget = target_seconds × chars_per_second × speech_ratio, taken from the style skill
++  (`style-math-phase-space`: 4.4 × 0.90; `style-lab-detective`: 5.0 × 0.87). These are derived from subtitles/
++  transcripts — calibrate against the first real TTS render.
+ - **Key points** — from `selected_concept.key_points`
+ - **Reuse strategy** — recurring motifs mean recurring script structures
+ 

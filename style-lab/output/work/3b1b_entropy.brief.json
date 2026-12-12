@@ -1,0 +1,600 @@
+{
+  "version": "1.0",
+  "source": {
+    "type": "local_file",
+    "url": "https://www.bilibili.com/video/BV1yVNU6xERx",
+    "local_path": "F:/AI_Tools/Agent-Video/style-lab/raw/3b1b/3b1b_entropy/3b1b_entropy.mp4",
+    "title": "【官方双语】压缩即智能：Part1，重新发明熵",
+    "duration_seconds": 1939.0,
+    "platform_metadata": {
+      "uploader": "3Blue1Brown 官方中文频道（英文原声 + 中英字幕）"
+    }
+  },
+  "content_analysis": {
+    "summary": "从'文本压缩的极限'出发，用月球机器人指令和三个学生的解法，重新发现前缀码、'完美压缩=随机噪声'、信息量 −log2 p 和熵 Σp(−log p)；再回顾香农用人脑猜字母估计英语熵的历史，兑现开头承诺：约 1 比特/字符。三部曲第一集，预告交叉熵与压缩算法。",
+    "topics": [
+      "信息论",
+      "前缀码",
+      "信息量 −log p",
+      "香农熵",
+      "语言模型与压缩"
+    ],
+    "key_claims": [
+      "码字占用空间比例等于概率，是信息论的奠基洞见 [3b1b_entropy 10:03]",
+      "完美压缩的输出与随机噪声不可区分 [3b1b_entropy 10:58]",
+      "完美压缩下消息的比特数 = −log2 p [3b1b_entropy 15:08]",
+      "熵是每符号最少比特数的下界 [3b1b_entropy 28:42]",
+      "香农估计英语约 1 比特/字符 [3b1b_entropy 30:23]"
+    ],
+    "target_audience": "对机器学习和信息论感兴趣、具备高中概率基础的观众",
+    "tone": "educational",
+    "hook_technique": "问题先行：第一句就问'文本压缩有没有根本极限'，接着给出 ASCII 8 位 → Huffman 约 4 位 → 神经方法约 1 位的数值阶梯，并承诺'最后公布估计值'（延迟兑现），再把信息论接到大模型交叉熵这个热点上 [3b1b_entropy 00:00–01:46]",
+    "call_to_action": "预告 Part 2；片尾招聘页 3b1b.co/talent（赞助性质）[3b1b_entropy 30:55–31:55]"
+  },
+  "structure_analysis": {
+    "total_scenes": 37,
+    "scenes": [
+      {
+        "scene_index": 1,
+        "start_time": 0,
+        "end_time": 30,
+        "description": "钩子：ASCII 8 位→约 4 位→更聪明的方法，'极限在哪？'（极限仪表盘 HUD）",
+        "visual_type": "animation",
+        "energy_level": "high",
+        "on_screen_text": "ASCII → 8.0 bits/ch；Limit?",
+        "beat_label": "钩子",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 2,
+        "start_time": 30,
+        "end_time": 46,
+        "description": "悬念：承诺最后公布估计值，强调'怎么回答'比答案有趣",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 3,
+        "start_time": 46,
+        "end_time": 106,
+        "description": "铺垫：香农 1940 年代 → 大模型交叉熵 → 预测与压缩等价",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 4,
+        "start_time": 106,
+        "end_time": 142,
+        "description": "质疑前提：'压缩即智能'难以严格评判，退为稳妥表述",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "质疑前提",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 5,
+        "start_time": 142,
+        "end_time": 197,
+        "description": "铺垫+预告：三部曲路线图，'好定义是洞见的残留'",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "beat_secondary": "预告",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 6,
+        "start_time": 197,
+        "end_time": 252,
+        "description": "铺垫：月球机器人 4 个指令，概率 1/2、1/4、1/8、1/8",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 7,
+        "start_time": 252,
+        "end_time": 277,
+        "description": "悬念：热身谜题——最省的编码？三个学生",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 8,
+        "start_time": 277,
+        "end_time": 302,
+        "description": "推导：直接型学生每条 2 比特（拟人学生）",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "beat_secondary": "拟人或段子",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 9,
+        "start_time": 302,
+        "end_time": 402,
+        "description": "推导：聪明型学生变长编码，平均 1.75 比特",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 10,
+        "start_time": 402,
+        "end_time": 475,
+        "description": "推导：站在机器人视角逐位解码",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 11,
+        "start_time": 475,
+        "end_time": 520,
+        "description": "推导：码字不能是其他码字的前缀",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 12,
+        "start_time": 520,
+        "end_time": 603,
+        "description": "推导：二进制树示意图，码字占用空间",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 13,
+        "start_time": 603,
+        "end_time": 647,
+        "description": "顿悟：占用比例等于概率——信息论的奠基洞见",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 14,
+        "start_time": 647,
+        "end_time": 718,
+        "description": "推导：理论型学生——完美压缩等于随机噪声",
+        "visual_type": "animation",
+        "energy_level": "high",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 15,
+        "start_time": 718,
+        "end_time": 770,
+        "description": "悬念：为什么随机噪声不可压缩？转到整条消息层面",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 16,
+        "start_time": 770,
+        "end_time": 805,
+        "description": "推导：2^n 条等可能消息",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 17,
+        "start_time": 805,
+        "end_time": 885,
+        "description": "推导：层级图论证 + '压地毯鼓包'类比",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "beat_secondary": "类比",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 18,
+        "start_time": 885,
+        "end_time": 931,
+        "description": "顿悟：推出 −log2 p，'信息论最基本的公式'",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "narration_text": "this negative log expression is the fundamental formula for all of information theory",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 19,
+        "start_time": 931,
+        "end_time": 977,
+        "description": "铺垫：−log p 的读法（对半切几次）",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 20,
+        "start_time": 977,
+        "end_time": 1039,
+        "description": "推导：香农定义信息量，饼图加信息柱",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 21,
+        "start_time": 1039,
+        "end_time": 1075,
+        "description": "严谨补丁：完美压缩并非总能实现，信息量是平均意义上的下界",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "严谨补丁",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 22,
+        "start_time": 1075,
+        "end_time": 1163,
+        "description": "铺垫：本地小 GPT 的逐字母概率，语言依赖上下文",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 23,
+        "start_time": 1163,
+        "end_time": 1247,
+        "description": "推导+预告：链式法则 → 信息量可加；预告第三部的算法",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "beat_secondary": "预告",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 24,
+        "start_time": 1247,
+        "end_time": 1283,
+        "description": "悬念：'语言的真实概率'是什么？",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 25,
+        "start_time": 1283,
+        "end_time": 1344,
+        "description": "铺垫（历史）：n-gram 统计及其局限",
+        "visual_type": "other",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 26,
+        "start_time": 1344,
+        "end_time": 1397,
+        "description": "铺垫（历史）：香农让妻子猜下一个字母（剪纸照片动画）",
+        "visual_type": "other",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "beat_secondary": "拟人或段子",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 27,
+        "start_time": 1397,
+        "end_time": 1459,
+        "description": "推导：1950 年论文统计猜测次数，人脑作为黑箱语言模型",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 28,
+        "start_time": 1459,
+        "end_time": 1507,
+        "description": "应用与升华：从审问黑箱到设计黑箱，还有 3 个关键式子",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "应用与升华",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 29,
+        "start_time": 1507,
+        "end_time": 1570,
+        "description": "推导：熵 = 每个符号的平均信息量",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 30,
+        "start_time": 1570,
+        "end_time": 1625,
+        "description": "顿悟：H = Σp(−log p)，矩形面积可视化",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 31,
+        "start_time": 1625,
+        "end_time": 1662,
+        "description": "拟人或段子：冯·诺依曼命名'熵'的轶事（可能是杜撰）",
+        "visual_type": "other",
+        "energy_level": "medium",
+        "beat_label": "拟人或段子",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 32,
+        "start_time": 1662,
+        "end_time": 1729,
+        "description": "推导：拖动分布看熵的变化，熵 = 最少比特数",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 33,
+        "start_time": 1729,
+        "end_time": 1770,
+        "description": "总结回顾：以上就是无噪声编码定理",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "总结回顾",
+        "production_method": "programmatic_animation",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 34,
+        "start_time": 1770,
+        "end_time": 1855,
+        "description": "顿悟：熵率 → 香农估计英语约 1 比特/字符（兑现开头承诺）",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "on_screen_text": "Bits Per Character ≈ 1.0",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 35,
+        "start_time": 1855,
+        "end_time": 1871,
+        "description": "预告：Part 2 讲交叉熵、蒸馏、gzip",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "预告",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 36,
+        "start_time": 1871,
+        "end_time": 1915,
+        "description": "行动号召：招聘页 3b1b.co/talent + 团队访谈片段",
+        "visual_type": "talking_head",
+        "energy_level": "medium",
+        "beat_label": "行动号召",
+        "production_method": "stock_clip",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 37,
+        "start_time": 1915,
+        "end_time": 1939,
+        "description": "片尾：支持者名单",
+        "visual_type": "text_card",
+        "energy_level": "low",
+        "beat_label": "片尾",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      }
+    ],
+    "pacing_profile": {
+      "avg_scene_duration_seconds": 52.4,
+      "shortest_scene_seconds": 16,
+      "longest_scene_seconds": 100,
+      "cuts_per_minute": 1.98,
+      "pacing_style": "steady_educational",
+      "shot_len_median_seconds": 12.87,
+      "motion_static_share": 0.393,
+      "motion_high_share": 0.061,
+      "note": "scene = 叙事节拍"
+    }
+  },
+  "style_profile": {
+    "color_palette": {
+      "primary_colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "accent_colors": [
+        "#2AA198",
+        "#E8C547",
+        "#E0507A",
+        "#7FD34E"
+      ],
+      "overall_mood": "黑底 + 码字语义色（橙红/粉/洋红/蓝绿）+ 黄色信息量柱；历史段改为深灰底 + 黑白照片。强调色为目测近似值"
+    },
+    "typography_observed": "衬线体标题与公式（同 pi）；语言模型逐字母展示用等宽字格",
+    "transition_types": [
+      "连续变形",
+      "画面内平移",
+      "历史段剪纸式出场",
+      "硬切（少）"
+    ],
+    "music_style": "极轻背景音；母带整体比 pi 响约 10 dB；词间空档比说话低 13.6 dB（非持续 BGM，见 audio_gaps.json）",
+    "narration_style": {
+      "has_narration": true,
+      "speaker_count": 1,
+      "delivery_style": "单人旁白，'我对你说'口吻，频繁预判观众疑问并穿插个人看法；说话占比 0.952，旁白极紧凑",
+      "words_per_minute": 193.5,
+      "zh_chars_per_minute_subtitles": 250.0
+    },
+    "subtitle_style": "（译者）中文大字在上、英文小字在下",
+    "production_quality": "professional",
+    "closest_playbook": "minimalist-diagram",
+    "playbook_delta": "同 3b1b_pi：应为黑底、多语义强调色、衬线公式字体、连续变形转场、长镜头保持。新增差异：(1) 有历史叙事段，需要一套'深灰底 + 黑白照片剪纸动画'的子风格；(2) 有持续出现的数据可视化母题（逐字母概率条 + 饼图），需要图表组件；(3) 旁白密度更高（说话占比 0.95）",
+    "visual_modes": {
+      "basis": "每 10 s 一帧网格（analysis/3b1b_entropy/grid10），10 类，见 output/work/_tags.md",
+      "distinct": 7,
+      "per_minute_mean": 1.82,
+      "primary_switches_per_min": 0.71,
+      "frame_share": {
+        "cartoon": 0.103,
+        "hud": 0.036,
+        "photo_still": 0.227,
+        "program_anim": 0.825,
+        "source_frame": 0.005,
+        "talking_head": 0.005,
+        "text_card": 0.026
+      }
+    }
+  },
+  "narration_transcript": {
+    "full_text": "见 analysis/3b1b_entropy/transcript.txt（不在简报中复制全文）",
+    "language": "en",
+    "word_count": 5953
+  },
+  "replication_guidance": {
+    "suggested_pipeline": "animation",
+    "suggested_playbook": "minimalist-diagram（阶段 3 将生成定制风格包）",
+    "key_elements_to_replicate": [
+      "问题先行 + 数值阶梯 + '最后揭晓'的延迟兑现 [3b1b_entropy 00:00–00:40, 30:23]",
+      "用三个代表不同思路的角色（直接型 / 聪明型 / 理论型）把推导拆成递进的三步 [3b1b_entropy 04:28–11:13]",
+      "'重新发现定义'的叙事：先问极限，让公式显得必然，最后才给名字 [3b1b_entropy 02:37, 15:26]",
+      "build_then_hold：码字条和二进制树逐块搭建、停住讲（共 8 拍）",
+      "贯穿全片的可视化母题：概率条 + 信息柱 + 面积 [3b1b_entropy 18:00–28:50]"
+    ],
+    "elements_requiring_custom_work": [
+      "全部图解用 Manim（math_animate）或 Remotion 代码实现，不走 AI 视频生成；motion_type=static_image 的段落为 programmatic_animation 的保持帧（hold_pattern=build_then_hold）",
+      "历史段用公有领域或已授权的照片做剪纸平移动画（still_graphic + 程序运镜）",
+      "逐字母概率需要真实的语言模型输出数据来驱动图表",
+      "中文旁白按约 4.2 字/秒撰写；32 分钟体量需拆成系列"
+    ],
+    "estimated_complexity": "complex",
+    "motion_required": true,
+    "creative_differentiation_seeds": [
+      "不使用 π 角色和机器人形象；'三种思路'用中性的图标或文字标签代表",
+      "题材换成新的'极限'问题（例如排序的下界、采样定理），保留'先问极限再发现定义'的骨架",
+      "历史段可换成中文语境下的人物或资料，避免照搬香农夫妇的故事",
+      "配色换掉蓝绿 / 洋红体系，自定码字语义色",
+      "去掉赞助招聘段"
+    ],
+    "playbook_customizations": {
+      "background": "#000000",
+      "history_sub_style": {
+        "background": "#1A1A1A",
+        "imagery": "黑白照片剪纸"
+      },
+      "max_scene_hold_seconds": 60,
+      "render_path": "math_animate (Manim) / Remotion；禁止 video_selector"
+    }
+  },
+  "keyframes": [
+    {
+      "timestamp": 15,
+      "scene_index": 1,
+      "path": "analysis/3b1b_entropy/frames/00015.jpg",
+      "description": "ASCII 码表 8.0 bits/ch"
+    },
+    {
+      "timestamp": 82,
+      "scene_index": 3,
+      "path": "analysis/3b1b_entropy/frames/00082.jpg",
+      "description": "Prediction ↔ Compression 双圆"
+    },
+    {
+      "timestamp": 594,
+      "scene_index": 13,
+      "path": "analysis/3b1b_entropy/frames/00594.jpg",
+      "description": "二进制树与码字占用比例"
+    },
+    {
+      "timestamp": 1110,
+      "scene_index": 22,
+      "path": "analysis/3b1b_entropy/frames/01110.jpg",
+      "description": "逐字母概率饼图与信息柱"
+    },
+    {
+      "timestamp": 1350,
+      "scene_index": 26,
+      "path": "analysis/3b1b_entropy/grid10/01350.jpg",
+      "description": "香农夫妇猜字母的剪纸照片动画"
+    },
+    {
+      "timestamp": 1830,
+      "scene_index": 34,
+      "path": "analysis/3b1b_entropy/grid10/01830.jpg",
+      "description": "Bits Per Character ≈ 1.0"
+    }
+  ]
+}

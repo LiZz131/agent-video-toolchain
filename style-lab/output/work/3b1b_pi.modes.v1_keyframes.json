@@ -1,0 +1,38 @@
+{
+ "vocab": {
+  "live_action": "实拍（人、实验、街景）",
+  "program_anim": "程序动画 / 矢量图解（Manim、动态图形、示意图）",
+  "cartoon": "卡通角色或手绘形象",
+  "source_frame": "引用素材框（论文、网页、他人视频、新闻截图）",
+  "text_card": "字卡 / 标题卡 / 表格 / 以大字为主体的画面",
+  "hud": "持续性叠加读数或信息栏（计数器、角标、进度条）",
+  "photo_still": "照片或静态图片",
+  "meme": "表情包、梗图、影视截帧"
+ },
+ "ranges": [
+  [0, 1, ["text_card"]],
+  [18, 48, ["program_anim", "hud"]],
+  [62, 68, ["source_frame"]],
+  [80, 80, ["program_anim"]],
+  [84, 84, ["text_card", "program_anim"]],
+  [106, 181, ["program_anim"]],
+  [195, 195, ["program_anim", "cartoon"]],
+  [212, 358, ["program_anim"]],
+  [372, 372, ["program_anim", "cartoon", "text_card"]],
+  [391, 406, ["program_anim", "hud"]],
+  [430, 565, ["program_anim"]],
+  [579, 579, ["cartoon", "program_anim"]],
+  [596, 596, ["program_anim"]],
+  [611, 693, ["text_card"]],
+  [708, 708, ["program_anim", "hud"]],
+  [725, 725, ["program_anim", "cartoon"]],
+  [747, 778, ["program_anim"]],
+  [802, 843, ["text_card"]],
+  [849, 849, ["text_card", "program_anim"]],
+  [869, 869, ["program_anim", "hud"]],
+  [878, 878, ["text_card", "program_anim"]],
+  [887, 887, ["source_frame"]],
+  [893, 893, ["cartoon", "program_anim"]],
+  [905, 905, ["text_card"]]
+ ]
+}

@@ -1,0 +1,437 @@
+{
+  "version": "1.0",
+  "source": {
+    "type": "local_file",
+    "url": "https://www.bilibili.com/video/BV1bx411M7Zx",
+    "local_path": "F:/AI_Tools/Agent-Video/style-lab/raw/3b1b/3b1b_nn/3b1b_nn.mp4",
+    "title": "【官方双语】深度学习之神经网络的结构 Part 1 ver 2.0",
+    "duration_seconds": 1152.9,
+    "platform_metadata": {
+      "uploader": "3Blue1Brown 官方中文频道（英文原声 + 中英字幕）"
+    }
+  },
+  "content_analysis": {
+    "summary": "以手写数字识别为例，从'神经元是装一个数字的东西'出发，逐层介绍网络结构，提出'边 → 部件 → 数字'的分层期望，引入权重、sigmoid、偏置，最后把网络归结为一个有约 13,000 个参数的函数，并用矩阵记号表达。片尾由嘉宾补充 ReLU。",
+    "topics": [
+      "神经网络结构",
+      "激活值",
+      "权重与偏置",
+      "sigmoid / ReLU",
+      "矩阵记号"
+    ],
+    "key_claims": [
+      "分层结构的期望：边 → 部件 → 数字 [3b1b_nn 07:15–07:38]",
+      "网络约有 13,002 个权重和偏置，学习就是找到它们 [3b1b_nn 12:20–12:40]",
+      "整个网络只是一个 784 → 10 的函数 [3b1b_nn 15:38]",
+      "现代网络多用 ReLU 而非 sigmoid [3b1b_nn 17:28]"
+    ],
+    "target_audience": "零基础、对机器学习好奇的观众（弹幕中大量学生认领课程作业）",
+    "tone": "educational",
+    "hook_technique": "现象先行：'This is a 3.' 四个词开场，展示潦草的 28×28 数字，请观众惊叹大脑能轻松认出；再换位成'你来写程序'，把任务从简单变成令人生畏 [3b1b_nn 00:04–01:06]",
+    "call_to_action": "预告下一集讲学习；订阅梗；赞助方口播 [3b1b_nn 16:13–18:50]"
+  },
+  "structure_analysis": {
+    "total_scenes": 23,
+    "scenes": [
+      {
+        "scene_index": 1,
+        "start_time": 0,
+        "end_time": 48,
+        "description": "钩子：'这是一个 3'——潦草低分辨率数字，大脑却轻松认出；请观众惊叹",
+        "visual_type": "animation",
+        "energy_level": "high",
+        "narration_text": "This is a 3.",
+        "beat_label": "钩子",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 2,
+        "start_time": 48,
+        "end_time": 66,
+        "description": "悬念：换成'你来写程序'，任务从简单变成困难",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 3,
+        "start_time": 66,
+        "end_time": 109,
+        "description": "铺垫+预告：当作数学而非流行词；本集讲结构、下集讲学习",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "beat_secondary": "预告",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 4,
+        "start_time": 109,
+        "end_time": 163,
+        "description": "铺垫：经典例子与最朴素版本，预告它的不足",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 5,
+        "start_time": 163,
+        "end_time": 221,
+        "description": "推导：神经元 = 装 0–1 数字的东西；784 个输入，激活值",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 6,
+        "start_time": 221,
+        "end_time": 272,
+        "description": "推导：输出层 10 个，隐藏层 2×16（坦白是随意选的）",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 7,
+        "start_time": 272,
+        "end_time": 332,
+        "description": "推导：一层激活决定下一层；训练好的网络演示",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 8,
+        "start_time": 332,
+        "end_time": 349,
+        "description": "悬念：为什么分层结构有望表现智能？",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 9,
+        "start_time": 349,
+        "end_time": 400,
+        "description": "推导：数字 = 部件组合（圈 + 竖线）",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 10,
+        "start_time": 400,
+        "end_time": 472,
+        "description": "顿悟：边 → 部件 → 数字的分层期望",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 11,
+        "start_time": 472,
+        "end_time": 500,
+        "description": "应用与升华：边缘检测与语音的分层抽象",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "应用与升华",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 12,
+        "start_time": 500,
+        "end_time": 548,
+        "description": "悬念：你来设计——需要什么参数？",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 13,
+        "start_time": 548,
+        "end_time": 614,
+        "description": "推导：权重、加权和、绿正红负的权重网格、负权重检测边",
+        "visual_type": "animation",
+        "energy_level": "high",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 14,
+        "start_time": 614,
+        "end_time": 683,
+        "description": "推导：sigmoid 压缩到 0–1，偏置作为激活门槛",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 15,
+        "start_time": 683,
+        "end_time": 762,
+        "description": "顿悟：约 13,002 个参数，'学习'就是找到这组数",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "on_screen_text": "13,002；Learning → Finding the right weights and biases",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 16,
+        "start_time": 762,
+        "end_time": 806,
+        "description": "应用与升华：手调权重的思想实验，不把网络当黑箱",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "应用与升华",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 17,
+        "start_time": 806,
+        "end_time": 915,
+        "description": "推导：矩阵-向量记号、偏置向量、逐元素 sigmoid",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 18,
+        "start_time": 915,
+        "end_time": 973,
+        "description": "顿悟：神经元是函数，整个网络是一个复杂函数（划掉旧定义）",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "beat_label": "顿悟",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 19,
+        "start_time": 973,
+        "end_time": 987,
+        "description": "预告：下一集讲学习",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "beat_label": "预告",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 20,
+        "start_time": 987,
+        "end_time": 1022,
+        "description": "行动号召+段子：订阅梗",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "行动号召",
+        "beat_secondary": "拟人或段子",
+        "production_method": "programmatic_animation",
+        "motion_type": "animated_still"
+      },
+      {
+        "scene_index": 21,
+        "start_time": 1022,
+        "end_time": 1104,
+        "description": "严谨补丁：嘉宾补充——现代网络多用 ReLU",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "严谨补丁",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 22,
+        "start_time": 1104,
+        "end_time": 1130,
+        "description": "行动号召：赞助方口播",
+        "visual_type": "other",
+        "energy_level": "low",
+        "beat_label": "行动号召",
+        "production_method": "still_graphic",
+        "motion_type": "motion_clip"
+      },
+      {
+        "scene_index": 23,
+        "start_time": 1130,
+        "end_time": 1152.9,
+        "description": "片尾：结束卡",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "beat_label": "片尾",
+        "production_method": "programmatic_animation",
+        "motion_type": "static_image",
+        "hold_pattern": "build_then_hold"
+      }
+    ],
+    "pacing_profile": {
+      "avg_scene_duration_seconds": 50.1,
+      "shortest_scene_seconds": 14,
+      "longest_scene_seconds": 109,
+      "cuts_per_minute": 1.2,
+      "pacing_style": "slow_contemplative",
+      "shot_len_median_seconds": 32.65,
+      "motion_static_share": 0.681,
+      "motion_high_share": 0.025,
+      "note": "scene = 叙事节拍；17/23 拍为 build_then_hold"
+    }
+  },
+  "style_profile": {
+    "color_palette": {
+      "primary_colors": [
+        "#101010",
+        "#FFFFFF"
+      ],
+      "accent_colors": [
+        "#E0E060",
+        "#58C4DD",
+        "#83C167",
+        "#FC6255"
+      ],
+      "overall_mood": "近黑深灰底；黄 = 焦点框，蓝 = 神经元，绿 / 红 = 正 / 负权重。强调色为目测近似值"
+    },
+    "typography_observed": "衬线体标题与公式；画面内有官方中文频道加的中英双语标注（译者层）",
+    "transition_types": [
+      "连续变形",
+      "逐层点亮",
+      "划掉重写",
+      "推近"
+    ],
+    "music_style": "几乎无配乐（词间空档比说话低 20 dB）",
+    "narration_style": {
+      "has_narration": true,
+      "speaker_count": 1,
+      "delivery_style": "单人旁白，'我对你说'加'你来设计'；坦白式的个人立场与造词幽默；片尾有嘉宾对话",
+      "words_per_minute": 198.6,
+      "zh_chars_per_minute_subtitles": 286.4
+    },
+    "subtitle_style": "（译者）中文大字在上、英文小字在下",
+    "production_quality": "professional",
+    "closest_playbook": "minimalist-diagram",
+    "playbook_delta": "同 pi：深色底、多语义色、衬线字体、连续变形、长镜头（本片中位 32.7 s）。本片特有：pace 应为 slow，max_scene_hold 可达 120 s；网络图 + 样例方框的双区版式；画面内双语标注",
+    "visual_modes": {
+      "basis": "每 10 s 一帧网格（analysis/3b1b_nn/grid10），10 类，见 output/work/_tags.md",
+      "distinct": 5,
+      "per_minute_mean": 1.9,
+      "primary_switches_per_min": 0.99,
+      "frame_share": {
+        "cartoon": 0.302,
+        "photo_still": 0.017,
+        "program_anim": 0.931,
+        "source_frame": 0.026,
+        "text_card": 0.026
+      }
+    }
+  },
+  "narration_transcript": {
+    "full_text": "见 analysis/3b1b_nn/transcript.txt（不在简报中复制全文）",
+    "language": "en",
+    "word_count": 3427
+  },
+  "replication_guidance": {
+    "suggested_pipeline": "animation",
+    "suggested_playbook": "minimalist-diagram（阶段 3 将生成定制风格包）",
+    "key_elements_to_replicate": [
+      "四个词的现象开场 + 请观众惊叹 + 换位成'你来做'，制造难度 [3b1b_nn 00:04–01:06]",
+      "定义先朴素、后修正，并在画面上划掉旧定义 [3b1b_nn 02:52, 15:30]",
+      "'你来设计'：先问需要哪些旋钮，再给出权重和偏置 [3b1b_nn 08:51]",
+      "最具体的一步要讲透：负权重检测边，这里引出了全片弹幕最高峰 [3b1b_nn 10:10]",
+      "坦白随意的选择，以及造词式幽默"
+    ],
+    "elements_requiring_custom_work": [
+      "网络图、逐层点亮、权重网格全部用 Manim 或 Remotion 代码实现，不走 AI 视频生成；17 拍为 build_then_hold（programmatic_animation 的保持帧）",
+      "需要真实训练好的小网络数据来驱动激活动画",
+      "中文旁白约 4.2–4.8 字/秒",
+      "嘉宾对话段需要真实专家录音，否则改成旁白"
+    ],
+    "estimated_complexity": "complex",
+    "motion_required": true,
+    "creative_differentiation_seeds": [
+      "不用 π 角色；'替观众惊叹 / 提问'改用文字气泡或旁白",
+      "例子换成新任务（例如识别简单手势或音符），不用 MNIST 的 3",
+      "颜色换掉绿正红负的组合（色盲不友好），例如改为蓝 / 橙",
+      "去掉赞助段与订阅梗，换成和本题材相关的收尾",
+      "片尾补充可由旁白完成，不必请嘉宾"
+    ],
+    "playbook_customizations": {
+      "background": "#101010",
+      "pace": "slow",
+      "max_scene_hold_seconds": 120,
+      "render_path": "math_animate (Manim) / Remotion；禁止 video_selector"
+    }
+  },
+  "keyframes": [
+    {
+      "timestamp": 15,
+      "scene_index": 1,
+      "path": "analysis/3b1b_nn/frames/00015.jpg",
+      "description": "思考泡 3 → 3，How?!"
+    },
+    {
+      "timestamp": 383,
+      "scene_index": 9,
+      "path": "analysis/3b1b_nn/frames/00383.jpg",
+      "description": "倒数第二层的上圈神经元"
+    },
+    {
+      "timestamp": 600,
+      "scene_index": 13,
+      "path": "analysis/3b1b_nn/grid10/00600.jpg",
+      "description": "绿正红负的权重网格检测边"
+    },
+    {
+      "timestamp": 757,
+      "scene_index": 15,
+      "path": "analysis/3b1b_nn/frames/00757.jpg",
+      "description": "13,002 个参数，学习 = 找到正确的权重和偏置"
+    },
+    {
+      "timestamp": 940,
+      "scene_index": 18,
+      "path": "analysis/3b1b_nn/grid10/00940.jpg",
+      "description": "划掉'装数字'，改为'函数'"
+    }
+  ]
+}

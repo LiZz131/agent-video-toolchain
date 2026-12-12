@@ -1,0 +1,178 @@
+[
+ {
+  "idx": 1,
+  "start": 0,
+  "end": 20,
+  "label": "钩子",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 2,
+  "start": 20,
+  "end": 46,
+  "label": "悬念",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 3,
+  "start": 46,
+  "end": 94,
+  "label": "实验",
+  "reveal_at": [
+   83
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 4,
+  "start": 94,
+  "end": 148,
+  "label": "质疑前提",
+  "secondary": "实验",
+  "reveal_at": [
+   138
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 5,
+  "start": 148,
+  "end": 159,
+  "label": "悬念",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 6,
+  "start": 159,
+  "end": 187,
+  "label": "铺垫",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 7,
+  "start": 187,
+  "end": 221,
+  "label": "悬念",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 8,
+  "start": 221,
+  "end": 242,
+  "label": "推导",
+  "secondary": "拟人或段子",
+  "reveal_at": [
+   232
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 9,
+  "start": 242,
+  "end": 276,
+  "label": "推导",
+  "secondary": "拟人或段子",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 10,
+  "start": 276,
+  "end": 309,
+  "label": "铺垫",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 11,
+  "start": 309,
+  "end": 345,
+  "label": "顿悟",
+  "reveal_at": [
+   341
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 12,
+  "start": 345,
+  "end": 375,
+  "label": "推导",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 13,
+  "start": 375,
+  "end": 393,
+  "label": "推导",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 14,
+  "start": 393,
+  "end": 467,
+  "label": "预告",
+  "production_method": "programmatic_animation"
+ },
+ {
+  "idx": 15,
+  "start": 467,
+  "end": 507,
+  "label": "应用与升华",
+  "secondary": "拟人或段子",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 16,
+  "start": 507,
+  "end": 540,
+  "label": "应用与升华",
+  "production_method": "still_graphic"
+ },
+ {
+  "idx": 17,
+  "start": 540,
+  "end": 598,
+  "label": "顿悟",
+  "secondary": "拟人或段子",
+  "reveal_at": [
+   593
+  ],
+  "production_method": "live_action"
+ },
+ {
+  "idx": 18,
+  "start": 598,
+  "end": 629,
+  "label": "严谨补丁",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 19,
+  "start": 629,
+  "end": 663,
+  "label": "应用与升华",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 20,
+  "start": 663,
+  "end": 711,
+  "label": "应用与升华",
+  "production_method": "stock_clip"
+ },
+ {
+  "idx": 21,
+  "start": 711,
+  "end": 728,
+  "label": "行动号召",
+  "production_method": "live_action"
+ },
+ {
+  "idx": 22,
+  "start": 728,
+  "end": 734.7,
+  "label": "片尾",
+  "production_method": "still_graphic"
+ }
+]

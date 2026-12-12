@@ -1,0 +1,23 @@
+# secrets / env: never public
+.env
+.env.*
+*.env
+env.sh
+env.cmd
+**/.env*
+
+# big or third-party content
+OpenMontage/
+openreel-video/
+runtime/
+.cache/
+models/
+appdata/
+tmp/
+notes/
+potential-topic/
+node_modules/
+.venv/
+
+# style-lab: third-party downloads, transcripts, big analysis
+style-lab/raw/

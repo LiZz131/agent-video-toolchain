@@ -1,0 +1,424 @@
+{
+  "version": "1.0",
+  "source": {
+    "type": "local_file",
+    "url": "https://www.bilibili.com/video/BV1bt41147H5",
+    "local_path": "F:/AI_Tools/Agent-Video/style-lab/raw/3b1b/3b1b_pi/3b1b_pi.mp4",
+    "title": "【官方双语】为什么方块碰撞能够用来计算π？",
+    "duration_seconds": 915.6,
+    "resolution": "748x480（本地下载版本）",
+    "platform_metadata": {
+      "uploader": "3Blue1Brown 官方中文频道（英文原声 + 中英字幕）"
+    }
+  },
+  "content_analysis": {
+    "summary": "用速度相空间解释两方块弹性碰撞次数为何等于 π 的前几位：能量守恒是圆，动量守恒是平行直线，每次碰撞在圆上走过等长的 2θ 弧，碰撞次数等于 Nθ<π 的最大整数。片尾把结论升华为'相空间把动力学变成几何'，并预告光学视角的另一种解法。",
+    "topics": [
+      "相空间",
+      "能量与动量守恒",
+      "圆周角定理",
+      "小角近似 arctan x≈x",
+      "π"
+    ],
+    "key_claims": [
+      "重标度坐标 x=√m1·v1, y=√m2·v2 后能量守恒是一个圆 [3b1b_pi 03:09]",
+      "所有碰撞对应的弧长都相等，等于 2θ [3b1b_pi 08:01]",
+      "碰撞次数 = 满足 N·θ<π 的最大整数 N [3b1b_pi 08:59]",
+      "质量比为 100 的幂时 θ≈√(m2/m1)，所以次数是 π 的数字 [3b1b_pi 11:14]"
+    ],
+    "target_audience": "高中物理/数学基础的好奇观众，弹幕显示大量高中生与竞赛生",
+    "tone": "educational",
+    "hook_technique": "系列承接 + 现象先行：不解释，先演示 1 kg 对 100^n kg 的碰撞，计数器停在 3,141，再升级到万亿倍 3,141,592；60 秒后才抛出'为什么'，75 秒处给出'你学到的是相空间'的价值承诺 [3b1b_pi 00:03–01:30]",
+    "call_to_action": "预告下一期（光在两面镜子间反射的视角），片尾 Patreon 鸣谢；无口播点赞/订阅请求 [3b1b_pi 14:35–15:16]"
+  },
+  "structure_analysis": {
+    "total_scenes": 19,
+    "scenes": [
+      {
+        "scene_index": 1,
+        "start_time": 0,
+        "end_time": 3.5,
+        "description": "片头：频道 logo 动画",
+        "visual_type": "animation",
+        "energy_level": "low",
+        "motion_type": "motion_clip",
+        "beat_label": "片头",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 2,
+        "start_time": 3.5,
+        "end_time": 59,
+        "description": "钩子/揭晓：回顾谜题，演示三次碰撞，计数器 HUD 停在 3,141，再升级到万亿倍",
+        "narration_text": "Last video I left you with a puzzle.",
+        "visual_type": "animation",
+        "shot_language": {
+          "shot_size": "WS",
+          "camera_movement": "locked-off"
+        },
+        "dominant_colors": [
+          "#000000",
+          "#20A0C0",
+          "#FFFFFF"
+        ],
+        "on_screen_text": "# Collisions: 3,141",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "钩子",
+        "evidence": "[3b1b_pi 00:03–00:58]",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 3,
+        "start_time": 59,
+        "end_time": 69.3,
+        "description": "社区回应蒙太奇：观众解答、论文、模拟程序截图，每秒一切",
+        "visual_type": "screen_recording",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "铺垫",
+        "evidence": "[3b1b_pi 01:02–01:08]",
+        "production_method": "still_graphic"
+      },
+      {
+        "scene_index": 4,
+        "start_time": 69.3,
+        "end_time": 91.9,
+        "description": "悬念 + 价值承诺：两连问'为什么'，预告这是一节相空间课",
+        "narration_text": "So why does this happen?",
+        "visual_type": "diagram",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "悬念",
+        "evidence": "[3b1b_pi 01:07–01:30]",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 5,
+        "start_time": 91.9,
+        "end_time": 154,
+        "description": "铺垫：写出能量守恒与动量守恒，公式各项上方实时标数值，下方方块模拟联动",
+        "visual_type": "diagram",
+        "on_screen_text": "Conservation of energy / momentum",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "铺垫",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 6,
+        "start_time": 154,
+        "end_time": 227,
+        "description": "推导：在 v1-v2 平面画出椭圆，再重标度为圆（拟人角色'Hunt for π'）",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "motion_type": "static_image",
+        "beat_label": "推导",
+        "evidence": "[3b1b_pi 02:34–03:47]",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 7,
+        "start_time": 227,
+        "end_time": 365,
+        "description": "推导：动量直线、碰撞即沿直线跳点、墙反弹即关于 x 轴翻转、终点区",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "motion_type": "animated_still",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 8,
+        "start_time": 365,
+        "end_time": 405,
+        "description": "顿悟（方法层）：命名'相图'，动力学问题变几何问题",
+        "narration_text": "What's powerful here is that it turns questions about dynamics into questions about geometry.",
+        "visual_type": "animation",
+        "energy_level": "peak",
+        "motion_type": "motion_clip",
+        "beat_label": "顿悟",
+        "evidence": "[3b1b_pi 06:07–06:41]",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 9,
+        "start_time": 405,
+        "end_time": 415.8,
+        "description": "悬念：'但我们的问题还在'——为什么偏偏是 π",
+        "visual_type": "animation",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "悬念",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 10,
+        "start_time": 415.8,
+        "end_time": 460,
+        "description": "推导：观察弧长似乎相等，引入圆周角定理",
+        "visual_type": "diagram",
+        "energy_level": "medium",
+        "motion_type": "static_image",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 11,
+        "start_time": 460,
+        "end_time": 527,
+        "description": "顿悟：所有弧长都是 2θ",
+        "narration_text": "And now maybe you see it.",
+        "visual_type": "diagram",
+        "energy_level": "peak",
+        "motion_type": "static_image",
+        "beat_label": "顿悟",
+        "evidence": "[3b1b_pi 08:01]",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 12,
+        "start_time": 527,
+        "end_time": 574,
+        "description": "推导（问题重述）：碰撞次数 = 2θ 累加不超过 2π 的最大次数；θ=0.01 时为 314",
+        "visual_type": "diagram",
+        "on_screen_text": "Max number of times? N·θ<π",
+        "energy_level": "medium",
+        "motion_type": "animated_still",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 13,
+        "start_time": 574,
+        "end_time": 674,
+        "description": "推导：求 θ=arctan(√(m2/m1))，表格逐行列出各质量比",
+        "visual_type": "chart",
+        "on_screen_text": "Mass ratio | θ formula | θ value",
+        "energy_level": "medium",
+        "motion_type": "static_image",
+        "beat_label": "推导",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 14,
+        "start_time": 674,
+        "end_time": 716,
+        "description": "顿悟（主揭晓）：质量比百万 → 3141，回扣开场",
+        "visual_type": "diagram",
+        "energy_level": "peak",
+        "motion_type": "animated_still",
+        "beat_label": "顿悟",
+        "evidence": "[3b1b_pi 11:38–11:51]",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 15,
+        "start_time": 716,
+        "end_time": 783,
+        "description": "严谨补丁：单位圆上 tanθ≈θ 的直观解释 + 泰勒误差",
+        "visual_type": "diagram",
+        "energy_level": "low",
+        "motion_type": "static_image",
+        "beat_label": "严谨补丁",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 16,
+        "start_time": 783,
+        "end_time": 843,
+        "description": "总结回顾：'To sum up' 框图复述推理链",
+        "visual_type": "text_card",
+        "on_screen_text": "To sum up: Energy → circle, Momentum → line",
+        "energy_level": "low",
+        "motion_type": "static_image",
+        "beat_label": "总结回顾",
+        "production_method": "programmatic_animation",
+        "hold_pattern": "build_then_hold"
+      },
+      {
+        "scene_index": 17,
+        "start_time": 843,
+        "end_time": 875,
+        "description": "应用与升华：相空间用于微分方程、混沌；Dynamics → Geometry",
+        "visual_type": "diagram",
+        "on_screen_text": "Dynamics → Geometry",
+        "energy_level": "medium",
+        "motion_type": "animated_still",
+        "beat_label": "应用与升华",
+        "production_method": "programmatic_animation"
+      },
+      {
+        "scene_index": 18,
+        "start_time": 875,
+        "end_time": 896,
+        "description": "反转/预告：'满足了就不该满足'，Galperin 论文截图，预告光学解法",
+        "narration_text": "And if this solution leaves you feeling satisfied, it shouldn't.",
+        "visual_type": "other",
+        "energy_level": "medium",
+        "motion_type": "static_image",
+        "beat_label": "反转",
+        "beat_secondary": "预告",
+        "production_method": "still_graphic"
+      },
+      {
+        "scene_index": 19,
+        "start_time": 896,
+        "end_time": 915.6,
+        "description": "片尾：Patreon 鸣谢与频道链接",
+        "visual_type": "text_card",
+        "energy_level": "low",
+        "motion_type": "motion_clip",
+        "beat_label": "片尾",
+        "production_method": "still_graphic"
+      }
+    ],
+    "pacing_profile": {
+      "avg_scene_duration_seconds": 48.2,
+      "shortest_scene_seconds": 3.5,
+      "longest_scene_seconds": 138,
+      "cuts_per_minute": 1.9,
+      "pacing_style": "steady_educational",
+      "shot_len_median_seconds": 12.75,
+      "motion_static_share": 0.577,
+      "motion_high_share": 0.032,
+      "note": "scene = 叙事节拍；cuts_per_minute 来自 PySceneDetect，其中 8 次集中在 01:02–01:09 的蒙太奇"
+    }
+  },
+  "style_profile": {
+    "color_palette": {
+      "primary_colors": [
+        "#000000",
+        "#FFFFFF"
+      ],
+      "accent_colors": [
+        "#E0E060",
+        "#20A0C0",
+        "#E06040"
+      ],
+      "overall_mood": "（强调色为关键帧高饱和像素量化统计值）纯黑背景上的少量语义色：黄=焦点/当前对象，青蓝=大方块与 m1 项，红=速度数值与箭头，绿=终点区；暗色占比 0.861"
+    },
+    "typography_observed": "画面内所有文字为 LaTeX 衬线体（Computer Modern 风格），含标题；大字帧仅 11%。中英双语字幕为译者添加，不计入原作风格",
+    "transition_types": [
+      "连续变形 (transform/morph)",
+      "缩小进画中画框",
+      "淡入",
+      "蒙太奇段硬切"
+    ],
+    "music_style": "极轻的背景配乐，解说主导（响度均值 -28.5 dB，起伏 7.7 dB；未做分离验证）",
+    "narration_style": {
+      "has_narration": true,
+      "speaker_count": 1,
+      "delivery_style": "单人旁白，'我们一起推'的口吻，常揣测观众想法并用 right? 确认；说话占比 0.895，揭晓后偶有 2–5 s 停顿",
+      "words_per_minute": 196.0,
+      "zh_chars_per_minute_subtitles": 247.0
+    },
+    "subtitle_style": "（译者）中文大号粗体白字在上、英文小字在下，底部居中",
+    "production_quality": "professional",
+    "closest_playbook": "minimalist-diagram",
+    "playbook_delta": "保留 minimalist-diagram 的'deliberate 节奏、渐进揭示、单焦点'；差异：背景应为纯黑而非 #FAFAFA；强调色是 3–4 个有语义的颜色（黄/青蓝/红/绿）而非单一红色；字体为 LaTeX 衬线而非 IBM Plex Sans；转场以连续变形为主而非 fade/dissolve；单镜头保持可长达 60–160 s（minimalist-diagram 上限 15 s）；常驻'物理模拟带 + 抽象图'双视图版式",
+    "visual_modes": {
+      "basis": "每 10 s 一帧网格（analysis/3b1b_pi/grid10），10 类，见 output/work/_tags.md",
+      "distinct": 5,
+      "per_minute_mean": 2.06,
+      "primary_switches_per_min": 0.98,
+      "frame_share": {
+        "cartoon": 0.054,
+        "hud": 0.163,
+        "program_anim": 0.859,
+        "source_frame": 0.011,
+        "text_card": 0.228
+      }
+    }
+  },
+  "narration_transcript": {
+    "full_text": "见 analysis/3b1b_pi/transcript.txt（不在简报中复制全文）",
+    "language": "en",
+    "word_count": 2677
+  },
+  "replication_guidance": {
+    "suggested_pipeline": "animation",
+    "suggested_playbook": "minimalist-diagram（阶段 3 将生成定制风格包）",
+    "key_elements_to_replicate": [
+      "现象先行的钩子：先用程序动画演示一个'不可能的数字'，60 秒内不解释原因 [3b1b_pi 00:18–00:58]",
+      "常驻双视图：下方是具体物理过程，上方是抽象图，二者同步变化 [3b1b_pi 01:46–05:58]",
+      "'画一步、停住讲'的节奏：推导段 60–80% 的秒数画面静止，镜头连续变形而不切 [节拍 #6–#13]",
+      "把问题等价改写成更简单的问题，先代具体数值（θ=0.01→314）再一般化 [3b1b_pi 08:59–09:34]",
+      "结尾三件套：总结框图 → 升华为通用方法 → '你不该满足'式预告 [3b1b_pi 13:03–14:56]"
+    ],
+    "elements_requiring_custom_work": [
+      "全部动画需用 Manim（math_animate）或 Remotion 代码实现：相图、跳点轨迹、方块碰撞物理模拟、计数器 HUD；**不走 AI 视频生成，也不走静图推拉**。motion_type 中的 static_image 指程序动画的保持帧，不是静态图片",
+      "物理模拟需要精确计算（碰撞序列），不能用示意动画糊过",
+      "公式项上方的实时数值花括号标注需要自定义组件",
+      "中文版：旁白需按约 4.1 字/秒（247 字/分）重新撰写，而不是直译英文"
+    ],
+    "estimated_complexity": "complex",
+    "motion_required": true,
+    "creative_differentiation_seeds": [
+      "不使用 π 角色或任何 3b1b 角色形象；如需'替观众提问'的功能，用中性的文字气泡或旁白提问代替",
+      "配色换掉 3b1b 的青蓝/棕组合，自定一套语义色（但保留'颜色有固定语义'的原则）",
+      "钩子的'不可能现象'换成新题材自己的数字或现象，不用碰撞求 π",
+      "去掉'上期视频'式系列承接，改为独立开场",
+      "字体可换成适合中文的衬线/等宽组合，而非 Computer Modern"
+    ],
+    "playbook_customizations": {
+      "background": "#000000",
+      "semantic_accents": {
+        "focus": "黄",
+        "object_A": "青蓝",
+        "velocity_or_quantity": "红",
+        "target_region": "绿"
+      },
+      "max_scene_hold_seconds": 60,
+      "transitions": [
+        "transform",
+        "zoom-into-inset",
+        "fade"
+      ],
+      "render_path": "math_animate (Manim) / Remotion；禁止 video_selector"
+    }
+  },
+  "keyframes": [
+    {
+      "timestamp": 48,
+      "scene_index": 2,
+      "path": "analysis/3b1b_pi/frames/00048.jpg",
+      "description": "计数器停在 3,141，1 kg 对 100^3 kg"
+    },
+    {
+      "timestamp": 64,
+      "scene_index": 3,
+      "path": "analysis/3b1b_pi/frames/00064.jpg",
+      "description": "社区解答截图（引用素材框）"
+    },
+    {
+      "timestamp": 136,
+      "scene_index": 5,
+      "path": "analysis/3b1b_pi/frames/00136.jpg",
+      "description": "动量守恒公式上方花括号标实时数值，下方方块联动"
+    },
+    {
+      "timestamp": 358,
+      "scene_index": 7,
+      "path": "analysis/3b1b_pi/frames/00358.jpg",
+      "description": "相图：黄圆内的跳点轨迹 + 绿色终点区 + 底部物理带"
+    },
+    {
+      "timestamp": 678,
+      "scene_index": 13,
+      "path": "analysis/3b1b_pi/frames/00678.jpg",
+      "description": "θ 表格，黄框高亮百万倍那一行"
+    },
+    {
+      "timestamp": 802,
+      "scene_index": 16,
+      "path": "analysis/3b1b_pi/frames/00802.jpg",
+      "description": "To sum up 框图：Energy→圆，Momentum→直线"
+    }
+  ]
+}

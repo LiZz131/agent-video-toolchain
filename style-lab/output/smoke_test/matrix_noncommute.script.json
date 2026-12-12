@@ -1,0 +1,192 @@
+{
+  "version": "1.0",
+  "title": "为什么矩阵乘法不满足交换律",
+  "total_duration_seconds": 90,
+  "voice_performance": {
+    "performance_intent": "耐心的引导式推导：带观众自己发现'顺序'才是关键",
+    "pacing_profile": "technical",
+    "energy_curve": "开场好奇 → 推导平稳 → 顿悟处放慢降调 → 结尾轻扬抛出问题",
+    "pause_policy": "顿悟句后停 0.5–1 s；其余靠画面保持，旁白不刻意留白",
+    "sample_section_id": "s5"
+  },
+  "sections": [
+    {
+      "id": "s1",
+      "label": "钩子",
+      "start_seconds": 0,
+      "end_seconds": 6,
+      "text": "同一个正方形，做同样两个动作，只是换了个顺序，结果却不一样。",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "好奇",
+        "emphasis_words": [
+          "换了个顺序"
+        ],
+        "pause_after_seconds": 0.3
+      }
+    },
+    {
+      "id": "s2",
+      "label": "悬念",
+      "start_seconds": 6,
+      "end_seconds": 13,
+      "text": "三乘五等于五乘三，可两个矩阵相乘，交换一下顺序答案就变了。为什么？",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "提问",
+        "emphasis_words": [
+          "为什么"
+        ],
+        "pause_after_seconds": 0.4
+      }
+    },
+    {
+      "id": "s3",
+      "label": "推导：朴素尝试",
+      "start_seconds": 13,
+      "end_seconds": 28,
+      "text": "最自然的想法是：矩阵就是一张数表，表里都是普通数字，数字能交换，矩阵也该能。我们拿两个具体的矩阵算一下，先乘后乘，左下角一个是二，一个是一。朴素想法在这里失效了。",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "平稳",
+        "emphasis_words": [
+          "失效了"
+        ],
+        "pause_after_seconds": 0.3
+      }
+    },
+    {
+      "id": "s4",
+      "label": "推导：关键视角",
+      "start_seconds": 28,
+      "end_seconds": 47,
+      "text": "但如果你不把矩阵看成数表，而是看成对整个平面的一个动作呢？一个矩阵把平面旋转九十度，另一个把它横向拉长两倍。这时候，两个矩阵相乘，就是先做一个动作，再做另一个；写成 AB 时，先做的是右边的 B。",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "引导",
+        "emphasis_words": [
+          "一个动作",
+          "先做",
+          "再做"
+        ],
+        "pause_after_seconds": 0.3
+      }
+    },
+    {
+      "id": "s5",
+      "label": "顿悟",
+      "start_seconds": 47,
+      "end_seconds": 68,
+      "text": "现在你也许已经看出来了。先转再拉，正方形被拉成一个横着的长方形；先拉再转，它变成竖着的长方形。乘法的顺序，就是动作的顺序。动作的顺序不能随便换，乘法自然也不能。",
+      "delivery_cues": {
+        "pace": "slow",
+        "energy": "沉稳",
+        "emphasis_words": [
+          "动作的顺序"
+        ],
+        "pause_before_seconds": 0.3,
+        "pause_after_seconds": 0.8
+      }
+    },
+    {
+      "id": "s6",
+      "label": "严谨补丁",
+      "start_seconds": 68,
+      "end_seconds": 79,
+      "text": "当然，也有可以交换的时候：两次平面旋转、同样倍数的缩放，还有什么都不做的单位矩阵。可交换是特例，不是规律。",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "平稳",
+        "emphasis_words": [
+          "特例"
+        ],
+        "pause_after_seconds": 0.3
+      }
+    },
+    {
+      "id": "s7",
+      "label": "推广与开放问题",
+      "start_seconds": 79,
+      "end_seconds": 90,
+      "text": "这种看法到处都有用：图形学里的每一次旋转缩放都是这样叠起来的。那么，三维空间里的两次旋转，还能交换吗？",
+      "delivery_cues": {
+        "pace": "measured",
+        "energy": "轻扬",
+        "emphasis_words": [
+          "三维空间"
+        ],
+        "pause_after_seconds": 0.5
+      }
+    }
+  ],
+  "metadata": {
+    "style": "math-phase-space",
+    "chars_per_second_target": 4.4,
+    "speech_ratio_target": 0.9,
+    "semantic_colors": {
+      "focus": "#F0E442 黄 + 黄框",
+      "matrix_A_旋转": "#56B4E9",
+      "matrix_B_拉伸": "#E69F00",
+      "结果区域": "#009E73"
+    },
+    "sections": {
+      "s1": {
+        "beat_type": "statement",
+        "style_label": "钩子",
+        "hold_time_seconds": 3,
+        "animation_mode": "manim",
+        "visual": "左右两个相同的正方形各自变形，落成一横一竖两个长方形；只演示，不标注原因",
+        "focus": "两个结果长方形"
+      },
+      "s2": {
+        "beat_type": "statement",
+        "style_label": "悬念",
+        "hold_time_seconds": 2,
+        "animation_mode": "manim",
+        "visual": "字卡：3×5 = 5×3 写出后，下方 AB ≠ BA 写出，问号闪烁",
+        "focus": "≠ 号"
+      },
+      "s3": {
+        "beat_type": "demonstration",
+        "style_label": "推导",
+        "hold_time_seconds": 4,
+        "animation_mode": "manim",
+        "visual": "A=[[0,-1],[1,0]]（旋转 90°，蓝），B=[[2,0],[0,1]]（横向拉伸，橙）；逐项计算 AB=[[0,-1],[2,0]] 与 BA=[[0,-2],[1,0]]，并排保持",
+        "focus": "左下角的 2 和 1",
+        "numeric_check": "AB 左下 = 1·2+0·0 = 2；BA 左下 = 0·0+1·1 = 1（已核算）"
+      },
+      "s4": {
+        "beat_type": "transformation",
+        "style_label": "推导",
+        "hold_time_seconds": 5,
+        "animation_mode": "manim",
+        "visual": "数表 transform 成平面网格；矩阵 A（蓝）让网格旋转 90°，矩阵 B（橙）让网格横向拉伸；双区：左边矩阵符号，右边网格",
+        "focus": "正在变形的网格"
+      },
+      "s5": {
+        "beat_type": "conclusion",
+        "style_label": "顿悟",
+        "hold_time_seconds": 6,
+        "animation_mode": "manim",
+        "visual": "上下两行动画同步：先蓝后橙 vs 先橙后蓝，终态并排保持；写出 '乘法顺序 = 动作顺序'",
+        "focus": "两个终态长方形"
+      },
+      "s6": {
+        "beat_type": "conclusion",
+        "style_label": "严谨补丁",
+        "hold_time_seconds": 4,
+        "animation_mode": "manim",
+        "visual": "三个可交换的小例子依次出现：两次旋转、等比缩放、单位矩阵，各自打勾",
+        "focus": "'特例' 二字"
+      },
+      "s7": {
+        "beat_type": "conclusion",
+        "style_label": "推广",
+        "hold_time_seconds": 3,
+        "animation_mode": "manim",
+        "visual": "一个三维立方体绕两根不同轴各转一次，画面停在问号",
+        "focus": "立方体"
+      }
+    }
+  }
+}

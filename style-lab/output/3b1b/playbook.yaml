@@ -1,0 +1,135 @@
+identity:
+  name: math-phase-space
+  category: minimalist
+  mood: focused, patient, quietly delighted
+  pace: deliberate
+  best_for: 一条推理链为核心的数学 / 物理 / CS 概念（证明、算法、'为什么某公式成立'），8 分钟以上中长视频；全部画面可由 Manim / Remotion
+    代码生成
+visual_language:
+  color_palette:
+    primary:
+    - '#F5F5F0'
+    - '#BDBDBD'
+    accent:
+    - '#F0E442'
+    - '#56B4E9'
+    - '#E69F00'
+    - '#009E73'
+    background: '#000000'
+    text: '#F5F5F0'
+    muted: '#8C8C8C'
+  composition: 居中主图 + 大量留白；常驻双区：一区放抽象图（公式 / 坐标 / 网络），一区放具体例子（实物模型 / 数值样例），两区同步变化
+  texture: 纯黑平涂，无纹理，无渐变；线条细而清晰
+typography:
+  headings:
+    font: Noto Serif SC
+    weight: 600
+    tracking: '0'
+  body:
+    font: Noto Sans SC
+    weight: 400
+    line_height: 1.7
+  code:
+    font: JetBrains Mono
+    weight: 400
+  stat_card:
+    font: Noto Serif SC
+    weight: 600
+    size_multiplier: 2.0
+  scale_system: minor_third
+  weight_matrix:
+    title: 600
+    heading: 600
+    body: 400
+    caption: 300
+motion:
+  transitions:
+  - transform
+  - zoom-into-inset
+  - fade
+  animation_style: build_then_hold：逐个元素绘入 / 变形（smooth，无回弹），每步搭完后画面保持、旁白继续讲；用连续变形代替硬切
+  pacing_rules:
+    min_scene_hold_seconds: 4.0
+    max_scene_hold_seconds: 90
+    text_card_hold_seconds: 5.0
+    stat_card_hold_seconds: 5.0
+    transition_duration_seconds: 1.2
+  entrance: draw-in（路径绘制）或 write（公式逐字写出）
+  exit: fade-out 或 transform 成下一步
+audio:
+  voice_style: 单人旁白，平静、清晰、略带好奇；'我们一起推'与'我对你说'交替，语速约 4.4 字/秒（4.1-4.8）
+  music_mood: 几乎无配乐；如需，仅用极轻钢琴 / 环境垫底，段落转折处可短暂抬起
+  music_volume: 0.04
+  sfx_style: 无或极少；不为每个动画配音效
+  ducking_threshold_db: -2
+  voice_variation_allowed: true
+  hero_moment_voice_shift: 顿悟句稍慢、降调，句末留 0.5-1 s；画面保持 ≥4 s（旁白可继续）
+  transition_voice_shift: '''但是……''重新挂起问题时语气上扬，短停后再进入下一段'
+asset_generation:
+  image_prompt_prefix: 'minimal mathematical diagram, pure black background, thin
+    bright lines, '
+  image_negative_prompt: photorealistic, busy, gradient, texture, cartoon mascot,
+    3d render
+  diagram_style: 黑底细线；每个视频先定一张语义色表，黄色只留给当前焦点
+  consistency_anchors:
+  - Pure black (#000000) background in every derivation scene
+  - Yellow (#F0E442) is reserved for the current focus / highlight box
+  - Each colour keeps one meaning for the whole video
+  - Abstract diagram and concrete example share the frame and move together
+overlays:
+  stat_card:
+    bg: '#000000'
+    border: '#F0E442'
+    text: '#F5F5F0'
+    radius: 0
+    shadow: none
+  key_term:
+    bg: '#000000'
+    text: '#F0E442'
+    radius: 0
+  section_title:
+    bg: '#000000'
+    text: '#F5F5F0'
+    accent: '#F0E442'
+  code_block:
+    bg: '#111111'
+    text: '#D9D9D9'
+    highlight: '#F0E442'
+quality_rules:
+- 开场 60 秒内出现核心问题句，且不揭示机制（3/3）
+- 推导 + 顿悟 ≥ 55% 叙事时长（实测 58-64%）
+- 每个推导步骤 build 后画面保持 ≥4 s；不用硬切推进推导
+- 切镜 ≤ 3 次/分（实测 1.2-2.0）；画面静止秒占比 ≥ 0.35
+- 黄色只用于当前焦点；同一颜色全片只有一个含义
+- 主结论后有一段严谨补丁（近似条件 / 适用边界 / 现代修正）
+- 结尾把方法推广到至少一个其他领域，并给出一个开放问题或续集预告
+- 屏幕文字只放标签、公式、关键词，不复述整句旁白
+chart_palette:
+- '#F0E442'
+- '#56B4E9'
+- '#E69F00'
+- '#009E73'
+- '#BDBDBD'
+color_rules:
+  harmony_type: triadic
+  contrast_validation: true
+  colorblind_safe: true
+taste_profile:
+  design_read: 中长篇推导型解释：让观众在黑底上'亲手'重走一遍推理，安静、耐心、可信；每个画面只服务当前一步，留出读图时间
+  visual_variance: 3
+  motion_intensity: 2
+  information_density: 6
+  palette_discipline: 黑底 + 4 个语义强调色；黄=焦点；不用渐变、不用装饰色
+  layout_variation: 两种场景族：抽象图+具体例子的双区帧（主力）；居中字卡/表格（总结、对照）
+  reference_strategy: 无需 AI 参考图；先画出第一帧的双区布局草图，确认语义色表后再批量写动画
+  anti_patterns:
+  - 为了'节奏感'而硬切或加转场特效
+  - 一次把整张图全部画出
+  - 顿悟后立刻跳下一个话题，不给画面保持
+  - 生活类比堆砌（原作每片 0-1 个）
+  - 使用原作的角色形象或频道配色
+  - AI 视频生成的画面替代可计算的图解
+  quality_gates:
+  - 关掉声音只看画面，能看出推理的顺序
+  - 随机抽一帧，黄色标出的东西就是此刻旁白在讲的东西
+  - 前 60 秒能说出核心问题，但说不出答案

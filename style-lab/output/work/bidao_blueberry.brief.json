@@ -1,0 +1,431 @@
+{
+  "version": "1.0",
+  "source": {
+    "type": "local_file",
+    "url": "https://www.bilibili.com/video/BV1mT421Y7mE",
+    "local_path": "F:/AI_Tools/Agent-Video/style-lab/raw/bidao/bidao_blueberry/bidao_blueberry.mp4",
+    "title": "【毕导】打个赌，你说不出第二种蓝色的水果！为什么蓝莓是蓝色的？",
+    "duration_seconds": 640.5,
+    "resolution": "852x480（本地下载版本）",
+    "platform_metadata": {
+      "uploader": "毕导"
+    }
+  },
+  "content_analysis": {
+    "summary": "用家庭小实验逐步证伪'蓝莓里有蓝色物质'：果肉果汁果皮都不蓝，磨掉果蜡后果皮是黑的，果蜡本身无色；再借高校电镜看到果蜡是纳米空心管，结合 2024 年论文说明蓝莓的蓝与天空同为散射结构色。后半段追问为何不长蓝色素、为何要变蓝，落到'吸引能看到紫外的鸟'。",
+    "topics": [
+      "结构色",
+      "瑞利散射",
+      "果蜡纳米结构",
+      "蓝色素的化学难度",
+      "鸟类四色视觉"
+    ],
+    "key_claims": [
+      "蓝莓果肉、果汁、果皮内壁都不含蓝色物质 [bidao_blueberry 00:27–00:51]",
+      "磨掉果蜡后蓝莓皮是黑色，果蜡本身无色 [bidao_blueberry 01:22, 02:17]",
+      "果蜡是直径两三百纳米的空心纳米管，散射蓝紫光 [bidao_blueberry 05:31–05:52, 06:51]",
+      "蓝色素化学结构复杂，生物更常用结构色变蓝 [bidao_blueberry 07:29–08:14]",
+      "果蜡也散射紫外，在鸟眼中更醒目 [bidao_blueberry 09:14–09:26]"
+    ],
+    "target_audience": "对日常现象好奇的大众观众，弹幕显示学生居多",
+    "tone": "entertaining",
+    "hook_technique": "荒诞开口（'发明蓝莓的人是天才'）+ 观众小测验（说出蓝色水果）→ 16 秒质疑前提'蓝莓真的是蓝色的吗' → 40 秒内三连动手证伪 → 55 秒抛出核心问题 [bidao_blueberry 00:00–00:55]",
+    "call_to_action": "让观众把梗带回生活（吃蓝莓时在朋友额头蹭一下）+ 口播三连 + 下期再见 [bidao_blueberry 10:08–10:24]"
+  },
+  "structure_analysis": {
+    "total_scenes": 20,
+    "scenes": [
+      {
+        "scene_index": 1,
+        "start_time": 0,
+        "end_time": 16,
+        "description": "钩子：荒诞开口 + 观众小测验（蓝色水果几乎只有一种）",
+        "visual_type": "b_roll",
+        "shot_language": {
+          "shot_size": "ECU",
+          "camera_movement": "slow push"
+        },
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "钩子",
+        "evidence": "[bidao_blueberry 00:00–00:15]",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 2,
+        "start_time": 16,
+        "end_time": 22,
+        "description": "质疑前提：'蓝莓真的是蓝色的吗'，大号花字",
+        "narration_text": "蓝莓真的是蓝色的吗",
+        "visual_type": "talking_head",
+        "on_screen_text": "蓝莓",
+        "dominant_colors": [
+          "#4466A3",
+          "#FFFFFF"
+        ],
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "质疑前提",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 3,
+        "start_time": 22,
+        "end_time": 58,
+        "description": "实验/揭晓：切果肉、榨汁、撕皮均为紫红，文献确认只有红紫花青素 → 核心问题",
+        "visual_type": "b_roll",
+        "shot_language": {
+          "shot_size": "CU",
+          "camera_movement": "handheld"
+        },
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "实验",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 4,
+        "start_time": 58,
+        "end_time": 74,
+        "description": "铺垫：难洗的白霜是果蜡，像荷叶一样疏水（字幕内嵌文献）",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "铺垫",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 5,
+        "start_time": 74,
+        "end_time": 92,
+        "description": "实验/揭晓：砂纸磨掉果蜡，蓝莓变黑莓",
+        "narration_text": "蓝莓直接变成了黑莓",
+        "visual_type": "b_roll",
+        "energy_level": "peak",
+        "motion_type": "motion_clip",
+        "beat_label": "实验",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 6,
+        "start_time": 92,
+        "end_time": 139,
+        "description": "实验+段子：用脸上的油溶果蜡、假广告'广告位招租'、氯仿复验 → 果蜡无色",
+        "visual_type": "b_roll",
+        "on_screen_text": "广告位招租",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "实验",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 7,
+        "start_time": 139,
+        "end_time": 151,
+        "description": "悬念：黑果皮 + 无色果蜡 = 蓝？",
+        "visual_type": "talking_head",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "悬念",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 8,
+        "start_time": 151,
+        "end_time": 220,
+        "description": "类比：色素色 vs 结构色，肥皂泡、闪蝶、笠螺、知更鸟、天空的引用素材连播",
+        "visual_type": "stock_footage",
+        "on_screen_text": "来源于X（每段标注）",
+        "dominant_colors": [
+          "#06090E"
+        ],
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "类比",
+        "production_method": "stock_clip"
+      },
+      {
+        "scene_index": 9,
+        "start_time": 220,
+        "end_time": 243,
+        "description": "悬念/假设：果蜡可能有纳米结构 → '只能去那里了'",
+        "visual_type": "talking_head",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "悬念",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 10,
+        "start_time": 243,
+        "end_time": 286,
+        "description": "段子/过场：26.7 s 无旁白的慢动作音乐蒙太奇，抵达高校实验室",
+        "visual_type": "b_roll",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "段子(过场)",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 11,
+        "start_time": 286,
+        "end_time": 316,
+        "description": "实验：介绍扫描电镜，制样三步（步骤标签）",
+        "visual_type": "b_roll",
+        "on_screen_text": "步骤一/二/三",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "实验",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 12,
+        "start_time": 316,
+        "end_time": 362,
+        "description": "揭晓：逐级放大到 20000 倍，果蜡是空心纳米管（'纳米通心粉'）",
+        "visual_type": "other",
+        "on_screen_text": "放大1000倍 / 放大20000倍",
+        "energy_level": "peak",
+        "motion_type": "motion_clip",
+        "beat_label": "实验",
+        "evidence": "[bidao_blueberry 05:18–05:52]",
+        "production_method": "still_graphic"
+      },
+      {
+        "scene_index": 13,
+        "start_time": 362,
+        "end_time": 382,
+        "description": "段子/观众竞猜：四种果皮电镜图猜猜看，枇杷更精细",
+        "visual_type": "other",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "拟人或段子",
+        "production_method": "still_graphic"
+      },
+      {
+        "scene_index": 14,
+        "start_time": 382,
+        "end_time": 435,
+        "description": "顿悟：预回应质疑 → 2024 年论文背书 → 蓝莓的蓝与天空同理（回扣 03:24）",
+        "narration_text": "蓝莓是蓝色，竟然和天空是蓝色遵循着同样的散射原理",
+        "visual_type": "b_roll",
+        "energy_level": "peak",
+        "motion_type": "motion_clip",
+        "beat_label": "顿悟",
+        "evidence": "[bidao_blueberry 06:29–07:03]",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 15,
+        "start_time": 435,
+        "end_time": 443,
+        "description": "应用与升华：化学成分组装物理结构，'完美的理综高考题'",
+        "visual_type": "talking_head",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "应用与升华",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 16,
+        "start_time": 443,
+        "end_time": 528,
+        "description": "推导+拟人：蓝色素难合成（谐音梗）、蓝花不足十分之一；蓝莓'选修物理'（卡通）",
+        "visual_type": "animation",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "推导",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 17,
+        "start_time": 528,
+        "end_time": 578,
+        "description": "拟人/揭晓：采访蓝莓；鸟有四色视觉，看得见紫外，蓝莓在鸟眼中发光",
+        "visual_type": "b_roll",
+        "energy_level": "high",
+        "motion_type": "motion_clip",
+        "beat_label": "推导",
+        "beat_secondary": "拟人或段子",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 18,
+        "start_time": 578,
+        "end_time": 608,
+        "description": "应用与升华：蓝莓'卷赢了'，物竞天择，回扣'也吸引了屏幕前的你'",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "应用与升华",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 19,
+        "start_time": 608,
+        "end_time": 624,
+        "description": "行动号召：生活化梗 + 三连",
+        "visual_type": "b_roll",
+        "energy_level": "medium",
+        "motion_type": "motion_clip",
+        "beat_label": "行动号召",
+        "production_method": "live_action"
+      },
+      {
+        "scene_index": 20,
+        "start_time": 624,
+        "end_time": 640.5,
+        "description": "片尾：鸣谢、参考文献卡、生活化彩蛋",
+        "visual_type": "text_card",
+        "on_screen_text": "【参考资料】",
+        "energy_level": "low",
+        "motion_type": "motion_clip",
+        "beat_label": "片尾",
+        "production_method": "still_graphic"
+      }
+    ],
+    "pacing_profile": {
+      "avg_scene_duration_seconds": 32.0,
+      "shortest_scene_seconds": 6,
+      "longest_scene_seconds": 85,
+      "cuts_per_minute": 18.36,
+      "pacing_style": "dynamic_social",
+      "shot_len_median_seconds": 2.37,
+      "motion_static_share": 0.03,
+      "motion_high_share": 0.482,
+      "note": "scene = 叙事节拍；节拍内切镜 3.8–28 次/分，素材连播与实验段最快"
+    }
+  },
+  "style_profile": {
+    "color_palette": {
+      "primary_colors": [
+        "#C8D0D4",
+        "#EEF1F0",
+        "#06090E"
+      ],
+      "accent_colors": [
+        "#4466A3",
+        "#E08A2C"
+      ],
+      "overall_mood": "明亮的实拍为主（暗色占比 0.295），主色跟随题材（蓝莓蓝）；引用素材框用深海军蓝动态底纹；字幕关键词橙色高亮（橙色为目测值）"
+    },
+    "typography_observed": "花字为超粗黑体加描边/阴影，颜色随语义（蓝色'蓝莓''结构色'、白字黑边'广告位招租'）；人物身份小花字标签；蓝底白字步骤标签；字幕白色粗体中文 + 英文小字 + 括号内嵌文献",
+    "transition_types": [
+      "硬切",
+      "引用素材框模板切入",
+      "慢动作音乐蒙太奇",
+      "逐级放大切换"
+    ],
+    "music_style": "节奏型配乐与音效丰富，段子和过场处音乐抬起（响度 -20.9 dB，起伏 9.9 dB）",
+    "narration_style": {
+      "has_narration": true,
+      "speaker_count": 1,
+      "delivery_style": "单人主讲兼实验执行者，第一人称口语，短句快节奏；揭晓后不留白，紧接段子；多次'有的同学要问了'预设反对者",
+      "zh_chars_per_minute_whisper": 322.4,
+      "zh_chars_per_minute_subtitles": 381.6
+    },
+    "subtitle_style": "底部居中白色粗体中文 + 英文小字；关键词橙色高亮；文献以括号内嵌在字幕中",
+    "production_quality": "professional",
+    "closest_playbook": "flat-motion-graphics",
+    "playbook_delta": "共同点：pace fast、off-center 动态构图、强调色出挑。差异：(1) 以实拍和引用素材为主，动态图形只占约 4% 的关键帧，flat-motion-graphics 默认全动画；(2) 背景是明亮的实拍环境，不是 #0F172A 暗底，暗底只用于引用素材框模板；(3) 主色跟随题材变化，不用固定的紫/粉；(4) 切镜 18 次/分，镜头中位 2.4 s，需要 min_scene_hold 约 1 s，比 1.5–2 s 更短；(5) 有'引用素材框 + 来源标注''字幕内嵌文献''参考文献卡'这类可信度组件；(6) 音频要求音效丰富、段子处音乐抬起",
+    "visual_modes": {
+      "basis": "每 10 s 一帧网格（analysis/bidao_blueberry/grid10），10 类，见 output/work/_tags.md",
+      "distinct": 9,
+      "per_minute_mean": 3.73,
+      "primary_switches_per_min": 3.75,
+      "frame_share": {
+        "cartoon": 0.047,
+        "demo_closeup": 0.203,
+        "meme": 0.062,
+        "photo_still": 0.047,
+        "program_anim": 0.047,
+        "skit_outdoor": 0.125,
+        "source_frame": 0.25,
+        "talking_head": 0.281,
+        "text_card": 0.078
+      }
+    }
+  },
+  "narration_transcript": {
+    "full_text": "见 analysis/bidao_blueberry/subtitles.txt（不在简报中复制全文）",
+    "language": "zh",
+    "word_count": 2945
+  },
+  "replication_guidance": {
+    "suggested_pipeline": "hybrid（实拍实验 + 引用素材 + 动态图形花字）",
+    "suggested_playbook": "flat-motion-graphics（阶段 3 将生成定制风格包）",
+    "key_elements_to_replicate": [
+      "常识证伪链：'X 真的是 X 吗' → 3 个 10 秒内能完成的动手小实验 → 文献背书 → 核心问题，1 分钟内完成 [bidao_blueberry 00:16–00:55]",
+      "每 1–2 分钟一个由实验或证据推出的小揭晓，用'竟然'标记反差 [bidao_blueberry 00:52, 01:22, 02:17, 05:31, 07:03, 09:29]",
+      "引用素材框模板：统一边框 + '来源于X' + 动态底纹，用于连播多个类比案例 [bidao_blueberry 02:41–03:35]",
+      "主问题回答完之后再追问两个'为什么'（为什么不用色素？为什么要变蓝？），用拟人化和生活化的比喻收束 [bidao_blueberry 07:23–09:57]",
+      "可信度组件：字幕内嵌文献、论文截图、片尾参考文献卡 [bidao_blueberry 01:03, 06:43, 10:29]"
+    ],
+    "elements_requiring_custom_work": [
+      "动手实验必须实拍（或用可授权素材），不能用 AI 视频生成伪造实验结果；AI 视频生成只适合空镜或补充画面",
+      "引用素材需要授权或替换为可商用素材；'来源于X'标注组件需要做成 Remotion/HyperFrames 模板",
+      "花字系统（超粗黑体、语义色、描边）和关键词高亮字幕需要定制，可落地为 OpenReel 模板",
+      "高校设备（电镜）这类'出外景'的证据环节需要线下资源；没有的话可以用论文图片加授权图片替代",
+      "中文旁白按约 5.0–5.4 字/秒撰写（whisper 口径）"
+    ],
+    "estimated_complexity": "complex",
+    "motion_required": true,
+    "creative_differentiation_seeds": [
+      "不使用主讲人人设、口头禅（'Amazing'等）或其声音；如需出镜，用自己的主讲人或纯画外音加手部特写",
+      "幽默换成题材自带的梗，不照搬谐音梗或网络流行语清单",
+      "引用素材框换一套自己的视觉模板（颜色、边框、标注位置都不同）",
+      "考试或学校类比只在受众是学生时使用，换成观众熟悉的其他生活框架",
+      "'出外景借设备'的环节换成别的证据获取方式（自制简易装置、采访专家、公开数据集）"
+    ],
+    "playbook_customizations": {
+      "min_scene_hold_seconds": 1.0,
+      "max_scene_hold_seconds": 10,
+      "transitions": [
+        "cut",
+        "source-frame-in",
+        "slow-mo montage"
+      ],
+      "render_path": "实拍素材 + Remotion/HyperFrames 叠加花字与素材框；video_selector 仅用于空镜"
+    }
+  },
+  "keyframes": [
+    {
+      "timestamp": 18,
+      "scene_index": 2,
+      "path": "analysis/bidao_blueberry/frames/00018.jpg",
+      "description": "质疑前提：大号蓝色花字'蓝莓'与主讲人合成"
+    },
+    {
+      "timestamp": 82,
+      "scene_index": 5,
+      "path": "analysis/bidao_blueberry/frames/00082.jpg",
+      "description": "磨掉果蜡后的黑色蓝莓特写"
+    },
+    {
+      "timestamp": 126,
+      "scene_index": 6,
+      "path": "analysis/bidao_blueberry/frames/00126.jpg",
+      "description": "假广告梗'广告位招租'"
+    },
+    {
+      "timestamp": 179,
+      "scene_index": 8,
+      "path": "analysis/bidao_blueberry/frames/00179.jpg",
+      "description": "引用素材框模板：闪蝶 + '来源于X'"
+    },
+    {
+      "timestamp": 331,
+      "scene_index": 12,
+      "path": "analysis/bidao_blueberry/frames/00331.jpg",
+      "description": "电镜 20000 倍：空心纳米管，蓝色勾线 + 橙色关键词"
+    },
+    {
+      "timestamp": 520,
+      "scene_index": 16,
+      "path": "analysis/bidao_blueberry/frames/00520.jpg",
+      "description": "拟人卡通：化学莓 vs 物理莓"
+    }
+  ]
+}
