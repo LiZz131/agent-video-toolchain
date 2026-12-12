@@ -1,0 +1,1389 @@
+{
+ "frames": [
+  {
+   "t": 0.94,
+   "at": "00:00",
+   "items": []
+  },
+  {
+   "t": 18.55,
+   "at": "00:18",
+   "items": [
+    {
+     "text": "蓝",
+     "h_rel": 0.615,
+     "x_rel": 0.14,
+     "y_rel": 0.02
+    },
+    {
+     "text": "莓",
+     "h_rel": 0.588,
+     "x_rel": 0.41,
+     "y_rel": 0.02
+    }
+   ]
+  },
+  {
+   "t": 25.12,
+   "at": "00:25",
+   "items": []
+  },
+  {
+   "t": 30.59,
+   "at": "00:30",
+   "items": []
+  },
+  {
+   "t": 33.39,
+   "at": "00:33",
+   "items": []
+  },
+  {
+   "t": 36.6,
+   "at": "00:36",
+   "items": []
+  },
+  {
+   "t": 40.19,
+   "at": "00:40",
+   "items": []
+  },
+  {
+   "t": 43.47,
+   "at": "00:43",
+   "items": []
+  },
+  {
+   "t": 50.3,
+   "at": "00:50",
+   "items": [
+    {
+     "text": "OH",
+     "h_rel": 0.025,
+     "x_rel": 0.65,
+     "y_rel": 0.21
+    },
+    {
+     "text": "OH",
+     "h_rel": 0.017,
+     "x_rel": 0.72,
+     "y_rel": 0.48
+    }
+   ]
+  },
+  {
+   "t": 58.5,
+   "at": "00:58",
+   "items": []
+  },
+  {
+   "t": 63.15,
+   "at": "01:03",
+   "items": []
+  },
+  {
+   "t": 67.41,
+   "at": "01:07",
+   "items": []
+  },
+  {
+   "t": 71.98,
+   "at": "01:11",
+   "items": []
+  },
+  {
+   "t": 78.81,
+   "at": "01:18",
+   "items": []
+  },
+  {
+   "t": 82.5,
+   "at": "01:22",
+   "items": [
+    {
+     "text": "蓝莓",
+     "h_rel": 0.219,
+     "x_rel": 0.55,
+     "y_rel": 0.16
+    }
+   ]
+  },
+  {
+   "t": 93.95,
+   "at": "01:33",
+   "items": []
+  },
+  {
+   "t": 103.4,
+   "at": "01:43",
+   "items": []
+  },
+  {
+   "t": 108.19,
+   "at": "01:48",
+   "items": []
+  },
+  {
+   "t": 118.45,
+   "at": "01:58",
+   "items": [
+    {
+     "text": "我",
+     "h_rel": 0.071,
+     "x_rel": 0.12,
+     "y_rel": 0.07
+    },
+    {
+     "text": "佳慧",
+     "h_rel": 0.079,
+     "x_rel": 0.28,
+     "y_rel": 0.06
+    },
+    {
+     "text": "亚清",
+     "h_rel": 0.079,
+     "x_rel": 0.46,
+     "y_rel": 0.06
+    },
+    {
+     "text": "通通",
+     "h_rel": 0.073,
+     "x_rel": 0.65,
+     "y_rel": 0.07
+    },
+    {
+     "text": "布桑",
+     "h_rel": 0.079,
+     "x_rel": 0.83,
+     "y_rel": 0.06
+    }
+   ]
+  },
+  {
+   "t": 126.35,
+   "at": "02:06",
+   "items": [
+    {
+     "text": "广告位招租",
+     "h_rel": 0.306,
+     "x_rel": 0.12,
+     "y_rel": 0.32
+    }
+   ]
+  },
+  {
+   "t": 129.83,
+   "at": "02:09",
+   "items": []
+  },
+  {
+   "t": 133.38,
+   "at": "02:13",
+   "items": []
+  },
+  {
+   "t": 139.13,
+   "at": "02:19",
+   "items": []
+  },
+  {
+   "t": 149.32,
+   "at": "02:29",
+   "items": []
+  },
+  {
+   "t": 161.04,
+   "at": "02:41",
+   "items": [
+    {
+     "text": "*素材来源于FishyScience",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 166.12,
+   "at": "02:46",
+   "items": [
+    {
+     "text": "素材来源于SimonBaldin",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 171.0,
+   "at": "02:51",
+   "items": [
+    {
+     "text": "*素材来源于UpandAtom",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 174.35,
+   "at": "02:54",
+   "items": [
+    {
+     "text": "*素材来源于BryanRolfe",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 176.22,
+   "at": "02:56",
+   "items": [
+    {
+     "text": "*素材来源于BeSmart",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 179.05,
+   "at": "02:59",
+   "items": [
+    {
+     "text": "*素材来源于DisenioenlaNaturaleza",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 182.72,
+   "at": "03:02",
+   "items": [
+    {
+     "text": "*素材来源于NatGeoWILD",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 189.0,
+   "at": "03:09",
+   "items": [
+    {
+     "text": "*素材来源于DeepLook",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 193.63,
+   "at": "03:13",
+   "items": [
+    {
+     "text": "*素材来源于TheoVickers|MarineWildlifePhotography",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 197.22,
+   "at": "03:17",
+   "items": [
+    {
+     "text": "*素材来源于崩坏：星穹铁道",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 199.4,
+   "at": "03:19",
+   "items": [
+    {
+     "text": "*素材来源于Birdchick",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 203.67,
+   "at": "03:23",
+   "items": [
+    {
+     "text": "*素材来源于rogeruzun",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 210.88,
+   "at": "03:30",
+   "items": [
+    {
+     "text": "*素材来源于TheScienceAsylum",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 215.05,
+   "at": "03:35",
+   "items": [
+    {
+     "text": "*素材来源于BeSmart",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 224.42,
+   "at": "03:44",
+   "items": []
+  },
+  {
+   "t": 238.74,
+   "at": "03:58",
+   "items": []
+  },
+  {
+   "t": 247.69,
+   "at": "04:07",
+   "items": []
+  },
+  {
+   "t": 251.24,
+   "at": "04:11",
+   "items": [
+    {
+     "text": "Hair",
+     "h_rel": 0.056,
+     "x_rel": 0.12,
+     "y_rel": 0.69
+    },
+    {
+     "text": "rerpup",
+     "h_rel": 0.067,
+     "x_rel": 0.1,
+     "y_rel": 0.72
+    }
+   ]
+  },
+  {
+   "t": 261.2,
+   "at": "04:21",
+   "items": []
+  },
+  {
+   "t": 265.09,
+   "at": "04:25",
+   "items": [
+    {
+     "text": "ir",
+     "h_rel": 0.04,
+     "x_rel": 0.14,
+     "y_rel": 0.53
+    },
+    {
+     "text": "ouppy",
+     "h_rel": 0.067,
+     "x_rel": 0.13,
+     "y_rel": 0.56
+    }
+   ]
+  },
+  {
+   "t": 269.07,
+   "at": "04:29",
+   "items": [
+    {
+     "text": "西湖大学",
+     "h_rel": 0.254,
+     "x_rel": 0.21,
+     "y_rel": 0.3
+    },
+    {
+     "text": "WESTLAKE UNIVERSITY",
+     "h_rel": 0.094,
+     "x_rel": 0.22,
+     "y_rel": 0.72
+    }
+   ]
+  },
+  {
+   "t": 273.34,
+   "at": "04:33",
+   "items": []
+  },
+  {
+   "t": 277.04,
+   "at": "04:37",
+   "items": []
+  },
+  {
+   "t": 280.85,
+   "at": "04:40",
+   "items": [
+    {
+     "text": "（跪老师好认真呐）",
+     "h_rel": 0.067,
+     "x_rel": 0.38,
+     "y_rel": 0.8
+    }
+   ]
+  },
+  {
+   "t": 286.25,
+   "at": "04:46",
+   "items": [
+    {
+     "text": "爆菜",
+     "h_rel": 0.104,
+     "x_rel": 0.65,
+     "y_rel": 0.22
+    }
+   ]
+  },
+  {
+   "t": 291.28,
+   "at": "04:51",
+   "items": [
+    {
+     "text": "Gemini2",
+     "h_rel": 0.075,
+     "x_rel": 0.31,
+     "y_rel": 0.21
+    }
+   ]
+  },
+  {
+   "t": 295.93,
+   "at": "04:55",
+   "items": []
+  },
+  {
+   "t": 298.16,
+   "at": "04:58",
+   "items": []
+  },
+  {
+   "t": 303.28,
+   "at": "05:03",
+   "items": [
+    {
+     "text": "步骤一",
+     "h_rel": 0.067,
+     "x_rel": 0.18,
+     "y_rel": 0.57
+    }
+   ]
+  },
+  {
+   "t": 307.35,
+   "at": "05:07",
+   "items": [
+    {
+     "text": "U",
+     "h_rel": 0.044,
+     "x_rel": 0.58,
+     "y_rel": 0.68
+    }
+   ]
+  },
+  {
+   "t": 311.4,
+   "at": "05:11",
+   "items": [
+    {
+     "text": "步骤二",
+     "h_rel": 0.067,
+     "x_rel": 0.18,
+     "y_rel": 0.56
+    },
+    {
+     "text": "喷金",
+     "h_rel": 0.142,
+     "x_rel": 0.18,
+     "y_rel": 0.68
+    }
+   ]
+  },
+  {
+   "t": 314.72,
+   "at": "05:14",
+   "items": [
+    {
+     "text": "步骤三",
+     "h_rel": 0.06,
+     "x_rel": 0.19,
+     "y_rel": 0.56
+    },
+    {
+     "text": "看电镜",
+     "h_rel": 0.117,
+     "x_rel": 0.2,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 324.05,
+   "at": "05:24",
+   "items": [
+    {
+     "text": "放大1000倍",
+     "h_rel": 0.056,
+     "x_rel": 0.02,
+     "y_rel": 0.59
+    }
+   ]
+  },
+  {
+   "t": 331.59,
+   "at": "05:31",
+   "items": [
+    {
+     "text": "放大20000倍",
+     "h_rel": 0.056,
+     "x_rel": 0.02,
+     "y_rel": 0.59
+    }
+   ]
+  },
+  {
+   "t": 336.45,
+   "at": "05:36",
+   "items": []
+  },
+  {
+   "t": 343.87,
+   "at": "05:43",
+   "items": [
+    {
+     "text": "没见过世面的",
+     "h_rel": 0.071,
+     "x_rel": 0.24,
+     "y_rel": 0.02
+    },
+    {
+     "text": "科研菜鸡",
+     "h_rel": 0.071,
+     "x_rel": 0.28,
+     "y_rel": 0.1
+    },
+    {
+     "text": "久经沙场的",
+     "h_rel": 0.077,
+     "x_rel": 0.74,
+     "y_rel": 0.11
+    },
+    {
+     "text": "电镜大佬",
+     "h_rel": 0.077,
+     "x_rel": 0.76,
+     "y_rel": 0.19
+    }
+   ]
+  },
+  {
+   "t": 352.03,
+   "at": "05:52",
+   "items": [
+    {
+     "text": "ZEISS",
+     "h_rel": 0.035,
+     "x_rel": 0.13,
+     "y_rel": 0.77
+    },
+    {
+     "text": "EHT = 3.00 kV",
+     "h_rel": 0.035,
+     "x_rel": 0.2,
+     "y_rel": 0.75
+    },
+    {
+     "text": "Signal A=SE2",
+     "h_rel": 0.046,
+     "x_rel": 0.33,
+     "y_rel": 0.75
+    },
+    {
+     "text": "Date:23May 2024",
+     "h_rel": 0.035,
+     "x_rel": 0.47,
+     "y_rel": 0.75
+    },
+    {
+     "text": "200nmMicroscopyCoreFacility",
+     "h_rel": 0.048,
+     "x_rel": 0.65,
+     "y_rel": 0.75
+    },
+    {
+     "text": "WD=3.2mm",
+     "h_rel": 0.04,
+     "x_rel": 0.19,
+     "y_rel": 0.79
+    },
+    {
+     "text": "Mag=20.00K×Image Pixel Size = 1.396nm",
+     "h_rel": 0.044,
+     "x_rel": 0.32,
+     "y_rel": 0.79
+    },
+    {
+     "text": "Westlake University",
+     "h_rel": 0.04,
+     "x_rel": 0.71,
+     "y_rel": 0.79
+    }
+   ]
+  },
+  {
+   "t": 361.26,
+   "at": "06:01",
+   "items": []
+  },
+  {
+   "t": 368.9,
+   "at": "06:08",
+   "items": [
+    {
+     "text": "01",
+     "h_rel": 0.085,
+     "x_rel": 0.05,
+     "y_rel": 0.06
+    }
+   ]
+  },
+  {
+   "t": 377.02,
+   "at": "06:17",
+   "items": []
+  },
+  {
+   "t": 382.47,
+   "at": "06:22",
+   "items": []
+  },
+  {
+   "t": 385.13,
+   "at": "06:25",
+   "items": []
+  },
+  {
+   "t": 389.85,
+   "at": "06:29",
+   "items": []
+  },
+  {
+   "t": 394.3,
+   "at": "06:34",
+   "items": []
+  },
+  {
+   "t": 403.72,
+   "at": "06:43",
+   "items": [
+    {
+     "text": "SCIENCEADVANCES/RESEARCHARTICLE",
+     "h_rel": 0.035,
+     "x_rel": 0.13,
+     "y_rel": 0.11
+    },
+    {
+     "text": "OPTICS",
+     "h_rel": 0.035,
+     "x_rel": 0.12,
+     "y_rel": 0.18
+    },
+    {
+     "text": "Copyright",
+     "h_rel": 0.029,
+     "x_rel": 0.91,
+     "y_rel": 0.21
+    },
+    {
+     "text": "果蜡的自组装无序结构色",
+     "h_rel": 0.085,
+     "x_rel": 0.22,
+     "y_rel": 0.25
+    },
+    {
+     "text": "Authors,son",
+     "h_rel": 0.029,
+     "x_rel": 0.91,
+     "y_rel": 0.24
+    },
+    {
+     "text": "reserved;ex",
+     "h_rel": 0.021,
+     "x_rel": 0.91,
+     "y_rel": 0.27
+    },
+    {
+     "text": "license",
+     "h_rel": 0.021,
+     "x_rel": 0.91,
+     "y_rel": 0.3
+    },
+    {
+     "text": "RoxMiddleton2,SverreAarsethTunstad’，AndreKnapp²,SandraWinters4SusanMcCallum，",
+     "h_rel": 0.092,
+     "x_rel": 0.09,
+     "y_rel": 0.34
+    },
+    {
+     "text": "HeatherWhitney'*",
+     "h_rel": 0.05,
+     "x_rel": 0.09,
+     "y_rel": 0.38
+    },
+    {
+     "text": "Science.No",
+     "h_rel": 0.033,
+     "x_rel": 0.9,
+     "y_rel": 0.39
+    },
+    {
+     "text": "许多食果动物依靠视觉觅食，它们的眼睛对蓝色非常敏感。这可能是拥有蓝色色素的水果",
+     "h_rel": 0.098,
+     "x_rel": 0.12,
+     "y_rel": 0.43
+    },
+    {
+     "text": "original U.S.",
+     "h_rel": 0.027,
+     "x_rel": 0.9,
+     "y_rel": 0.42
+    },
+    {
+     "text": "令人吃惊地少的原因。然而，即使不含蓝色色素，有些水果依然是蓝色的。我们对蓝莓、李子",
+     "h_rel": 0.115,
+     "x_rel": 0.08,
+     "y_rel": 0.46
+    },
+    {
+     "text": "Government",
+     "h_rel": 0.031,
+     "x_rel": 0.9,
+     "y_rel": 0.45
+    },
+    {
+     "text": "Distributed ",
+     "h_rel": 0.033,
+     "x_rel": 0.9,
+     "y_rel": 0.48
+    },
+    {
+     "text": "和杜松果等带有果蜡的深色水果进行了研究，发现它们的外观由结构色产生，果蜡中随机排列",
+     "h_rel": 0.121,
+     "x_rel": 0.08,
+     "y_rel": 0.5
+    },
+    {
+     "text": "Creative Com",
+     "h_rel": 0.037,
+     "x_rel": 0.9,
+     "y_rel": 0.51
+    },
+    {
+     "text": "的非球形散射体强烈反射了蓝色到紫外色光。我们在实验室中通过重结晶果蜡重现了结构色，",
+     "h_rel": 0.125,
+     "x_rel": 0.07,
+     "y_rel": 0.55
+    },
+    {
+     "text": "Attribution",
+     "h_rel": 0.042,
+     "x_rel": 0.9,
+     "y_rel": 0.54
+    },
+    {
+     "text": "使其自组装产生了蓝色的外观。我们也证明了，拥有结构色包括蓝色的水果，并不局限在具有",
+     "h_rel": 0.135,
+     "x_rel": 0.07,
+     "y_rel": 0.59
+    },
+    {
+     "text": "4.0 (CC BY).",
+     "h_rel": 0.042,
+     "x_rel": 0.89,
+     "y_rel": 0.58
+    },
+    {
+     "text": "蓝色皮下结构或色素的水果内。此外，尽管许多亲缘关系相隔较远的植物果蜡形态各异，但它",
+     "h_rel": 0.144,
+     "x_rel": 0.06,
+     "y_rel": 0.63
+    },
+    {
+     "text": "们广泛地演化出了趋同的光学特性。这些果蜡在未来的生物工程中有很高的应用潜力，能够成",
+     "h_rel": 0.148,
+     "x_rel": 0.05,
+     "y_rel": 0.67
+    },
+    {
+     "text": "为可持续、生物兼容、自组装、自清洁和自修复的光学生物材料。",
+     "h_rel": 0.125,
+     "x_rel": 0.05,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 422.67,
+   "at": "07:02",
+   "items": []
+  },
+  {
+   "t": 438.0,
+   "at": "07:18",
+   "items": [
+    {
+     "text": "Ama",
+     "h_rel": 0.248,
+     "x_rel": 0.77,
+     "y_rel": 0.08
+    },
+    {
+     "text": "zing",
+     "h_rel": 0.192,
+     "x_rel": 0.78,
+     "y_rel": 0.3
+    }
+   ]
+  },
+  {
+   "t": 446.0,
+   "at": "07:26",
+   "items": [
+    {
+     "text": "Ama",
+     "h_rel": 0.24,
+     "x_rel": 0.75,
+     "y_rel": 0.09
+    },
+    {
+     "text": "zing",
+     "h_rel": 0.185,
+     "x_rel": 0.76,
+     "y_rel": 0.3
+    }
+   ]
+  },
+  {
+   "t": 454.79,
+   "at": "07:34",
+   "items": [
+    {
+     "text": "Ama",
+     "h_rel": 0.24,
+     "x_rel": 0.75,
+     "y_rel": 0.09
+    },
+    {
+     "text": "zing",
+     "h_rel": 0.185,
+     "x_rel": 0.76,
+     "y_rel": 0.3
+    }
+   ]
+  },
+  {
+   "t": 457.85,
+   "at": "07:37",
+   "items": [
+    {
+     "text": "*素材来源于NationalGeographic",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 463.17,
+   "at": "07:43",
+   "items": [
+    {
+     "text": "臭梧桐的蓝色果实",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.3
+    },
+    {
+     "text": "蓝色的放线菌素",
+     "h_rel": 0.065,
+     "x_rel": 0.32,
+     "y_rel": 0.3
+    },
+    {
+     "text": "蓝藻",
+     "h_rel": 0.069,
+     "x_rel": 0.58,
+     "y_rel": 0.31
+    },
+    {
+     "text": "蓝色染料",
+     "h_rel": 0.069,
+     "x_rel": 0.78,
+     "y_rel": 0.31
+    },
+    {
+     "text": "OH",
+     "h_rel": 0.017,
+     "x_rel": 0.34,
+     "y_rel": 0.51
+    },
+    {
+     "text": "H CH,",
+     "h_rel": 0.048,
+     "x_rel": 0.39,
+     "y_rel": 0.53
+    },
+    {
+     "text": "HC",
+     "h_rel": 0.023,
+     "x_rel": 0.52,
+     "y_rel": 0.58
+    },
+    {
+     "text": "HyC",
+     "h_rel": 0.017,
+     "x_rel": 0.54,
+     "y_rel": 0.56
+    },
+    {
+     "text": "CHHsC",
+     "h_rel": 0.023,
+     "x_rel": 0.65,
+     "y_rel": 0.58
+    },
+    {
+     "text": "Trichotomine，臭梧桐碱",
+     "h_rel": 0.046,
+     "x_rel": 0.1,
+     "y_rel": 0.71
+    },
+    {
+     "text": "Actinorhodin，放线菌素",
+     "h_rel": 0.046,
+     "x_rel": 0.32,
+     "y_rel": 0.71
+    },
+    {
+     "text": "Phycocyanobilin，藻蓝胆素",
+     "h_rel": 0.048,
+     "x_rel": 0.53,
+     "y_rel": 0.71
+    },
+    {
+     "text": "DirectBlue86,直接蓝86",
+     "h_rel": 0.046,
+     "x_rel": 0.77,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 472.63,
+   "at": "07:52",
+   "items": [
+    {
+     "text": "*素材来源于eLapse",
+     "h_rel": 0.048,
+     "x_rel": 0.12,
+     "y_rel": 0.03
+    }
+   ]
+  },
+  {
+   "t": 486.24,
+   "at": "08:06",
+   "items": [
+    {
+     "text": "M",
+     "h_rel": 0.019,
+     "x_rel": 0.15,
+     "y_rel": 0.31
+    },
+    {
+     "text": "无",
+     "h_rel": 0.019,
+     "x_rel": 0.21,
+     "y_rel": 0.3
+    },
+    {
+     "text": "O",
+     "h_rel": 0.042,
+     "x_rel": 0.21,
+     "y_rel": 0.62
+    },
+    {
+     "text": "瘦脸",
+     "h_rel": 0.025,
+     "x_rel": 0.21,
+     "y_rel": 0.66
+    },
+    {
+     "text": "97",
+     "h_rel": 0.025,
+     "x_rel": 0.27,
+     "y_rel": 0.67
+    }
+   ]
+  },
+  {
+   "t": 491.7,
+   "at": "08:11",
+   "items": [
+    {
+     "text": "*素材来源于NationalGeographic",
+     "h_rel": 0.046,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 495.67,
+   "at": "08:15",
+   "items": [
+    {
+     "text": "吉色",
+     "h_rel": 0.521,
+     "x_rel": 0.25,
+     "y_rel": 0.07
+    }
+   ]
+  },
+  {
+   "t": 514.93,
+   "at": "08:34",
+   "items": [
+    {
+     "text": "你想变蓝吗？",
+     "h_rel": 0.21,
+     "x_rel": 0.17,
+     "y_rel": 0.28
+    },
+    {
+     "text": "[YES][ OK",
+     "h_rel": 0.156,
+     "x_rel": 0.17,
+     "y_rel": 0.57
+    }
+   ]
+  },
+  {
+   "t": 520.88,
+   "at": "08:40",
+   "items": []
+  },
+  {
+   "t": 525.45,
+   "at": "08:45",
+   "items": []
+  },
+  {
+   "t": 535.77,
+   "at": "08:55",
+   "items": []
+  },
+  {
+   "t": 546.57,
+   "at": "09:06",
+   "items": [
+    {
+     "text": "*素材来源于BEAMAZED",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    },
+    {
+     "text": "LONGWAVELENGTHSIL)",
+     "h_rel": 0.035,
+     "x_rel": 0.31,
+     "y_rel": 0.2
+    },
+    {
+     "text": "564-580NM",
+     "h_rel": 0.035,
+     "x_rel": 0.34,
+     "y_rel": 0.23
+    },
+    {
+     "text": "MEDIUMWAVELENGTHSCL)",
+     "h_rel": 0.035,
+     "x_rel": 0.31,
+     "y_rel": 0.36
+    },
+    {
+     "text": "CONES",
+     "h_rel": 0.085,
+     "x_rel": 0.48,
+     "y_rel": 0.35
+    },
+    {
+     "text": "534-545NM",
+     "h_rel": 0.035,
+     "x_rel": 0.35,
+     "y_rel": 0.38
+    },
+    {
+     "text": "SHORTWAVELENGTHSCL)",
+     "h_rel": 0.035,
+     "x_rel": 0.31,
+     "y_rel": 0.53
+    },
+    {
+     "text": "420-440NM",
+     "h_rel": 0.035,
+     "x_rel": 0.35,
+     "y_rel": 0.55
+    },
+    {
+     "text": "UVC",
+     "h_rel": 0.037,
+     "x_rel": 0.33,
+     "y_rel": 0.71
+    },
+    {
+     "text": "UVBUVA",
+     "h_rel": 0.042,
+     "x_rel": 0.37,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 552.1,
+   "at": "09:12",
+   "items": [
+    {
+     "text": "*素材来源于mybirdbudd",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 558.16,
+   "at": "09:18",
+   "items": [
+    {
+     "text": "*素材来源于IFASVideo",
+     "h_rel": 0.042,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    }
+   ]
+  },
+  {
+   "t": 562.87,
+   "at": "09:22",
+   "items": []
+  },
+  {
+   "t": 570.57,
+   "at": "09:30",
+   "items": []
+  },
+  {
+   "t": 580.3,
+   "at": "09:40",
+   "items": [
+    {
+     "text": "Ama",
+     "h_rel": 0.24,
+     "x_rel": 0.75,
+     "y_rel": 0.09
+    },
+    {
+     "text": "zing",
+     "h_rel": 0.185,
+     "x_rel": 0.76,
+     "y_rel": 0.3
+    }
+   ]
+  },
+  {
+   "t": 587.34,
+   "at": "09:47",
+   "items": []
+  },
+  {
+   "t": 591.59,
+   "at": "09:51",
+   "items": []
+  },
+  {
+   "t": 595.13,
+   "at": "09:55",
+   "items": []
+  },
+  {
+   "t": 598.76,
+   "at": "09:58",
+   "items": []
+  },
+  {
+   "t": 612.15,
+   "at": "10:12",
+   "items": []
+  },
+  {
+   "t": 629.37,
+   "at": "10:29",
+   "items": [
+    {
+     "text": "【参考资料】",
+     "h_rel": 0.071,
+     "x_rel": 0.08,
+     "y_rel": 0.05
+    },
+    {
+     "text": "11.Midetn,inottmstrng,Mgwa,JacucciG.yrududallrychid,onejer,Glve,BJnghue,J,ignolini",
+     "h_rel": 0.037,
+     "x_rel": 0.08,
+     "y_rel": 0.14
+    },
+    {
+     "text": "2020.ViburnumtinusFruitsUseLipidstoProduceMetallicBlueStructuralColorCurrentBiology30,38043810.2.https://doi.org/10.1016/j.cub.2020.7.005",
+     "h_rel": 0.037,
+     "x_rel": 0.08,
+     "y_rel": 0.17
+    },
+    {
+     "text": "12.MidltnunstadAa,wintersS.allum,hityelfssmbledsrdredstutralolfrfruitwaxbm",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.22
+    },
+    {
+     "text": "ScienceAdvances10,eadk4219.https://doi.org/10.1126/sciadv.adk4219",
+     "h_rel": 0.035,
+     "x_rel": 0.08,
+     "y_rel": 0.25
+    },
+    {
+     "text": "13.Newsome,AG.CulverC.A,VanBreemen,R.B,2014.Nature'sPalette:TheSearchforNaturalBlueColorants.JAgric.FoodChem.62,6498-6511.",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.29
+    },
+    {
+     "text": "https://doi.org/10.1021/jf501419q",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.33
+    },
+    {
+     "text": "14.Newsome,AG,MurphyB.T,vanBreemen,RB.203.solatinandCharacterizationofNaturalBluePigmentsfromnderexploredSourcesn：",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.37
+    },
+    {
+     "text": "PhysicalMethodsinFoodAnalysisACSSymposiumSeries.mericanChemicalSocietypp105-125.https://doiorg/10021/bk-2013-138.c008",
+     "h_rel": 0.04,
+     "x_rel": 0.08,
+     "y_rel": 0.4
+    },
+    {
+     "text": "15.SantosM.C.dosBicas,.L2021.NaturalbluepigmentsandbikaverinMicrobiologicalesearch244126653https://doiorg/10.1016/jmicres.2020.126653",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.45
+    },
+    {
+     "text": "16.SaranatanFrster,D.hHF,chre.GJa,,ufesne,ER,Prum..tuctrendticalfuctinfamus",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.48
+    },
+    {
+     "text": "photonicnanostructuresfrom avianfeatherbarbs:a comparative smallangleX-rayscattering (SAxS)analysis of230bird species.Journal of The",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.52
+    },
+    {
+     "text": "Royal SocietyInterface9,2563-2580.https://doi.org/10.1098/rsif.2012.0191",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.56
+    },
+    {
+     "text": "17.hiauakiatrtureftblfimne3679:ir/33",
+     "h_rel": 0.04,
+     "x_rel": 0.08,
+     "y_rel": 0.6
+    },
+    {
+     "text": "18.YangGuoiuMetalStructureandfunctionofbluberryanthocyanins:eviewof recentadvancesouralfFunctinalFoods0228:0864.",
+     "h_rel": 0.037,
+     "x_rel": 0.08,
+     "y_rel": 0.63
+    },
+    {
+     "text": "https://doi.org/10.1016/jff.2021,104864",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.68
+    },
+    {
+     "text": "19.UmbersD.013.ntheerception,productionandfunctionofbluecolouratoninanimals.joumalofoology9,2942",
+     "h_rel": 0.04,
+     "x_rel": 0.08,
+     "y_rel": 0.71
+    },
+    {
+     "text": "https://doi.org/10.1111/jzo.12001",
+     "h_rel": 0.033,
+     "x_rel": 0.08,
+     "y_rel": 0.75
+    },
+    {
+     "text": "20.anastlrisstttiinnststetll",
+     "h_rel": 0.04,
+     "x_rel": 0.08,
+     "y_rel": 0.79
+    }
+   ]
+  },
+  {
+   "t": 639.0,
+   "at": "10:39",
+   "items": []
+  }
+ ],
+ "frames_with_text_share": 0.521,
+ "big_text_frames_share": 0.125,
+ "median_text_h_rel": 0.046
+}
