@@ -1,0 +1,125 @@
+{
+ "speech_seconds": 819.3,
+ "zh_chars_subtitles": 3373,
+ "zh_chars_per_min_subtitles": 247.0,
+ "en_words": 2677,
+ "en_words_per_min": 196.0,
+ "note": "zh rate = official zh subtitle chars / English voiced seconds",
+ "zh_chars_per_sec": 4.12,
+ "pauses_min_s": 1.0,
+ "pauses": [
+  {
+   "start": 68.83,
+   "end": 70.11,
+   "dur": 1.28,
+   "at": "01:08",
+   "before": "e. So why does this happen? Why should pi show up in such an",
+   "after": "which is awesome. So why does this happen? Why should pi sho"
+  },
+  {
+   "start": 127.71,
+   "end": 129.47,
+   "dur": 1.76,
+   "at": "02:07",
+   "before": "d around, the value of this expression must remain constant.",
+   "after": "The total momentum of the two blocks is m1 times v1 plus m2 "
+  },
+  {
+   "start": 319.51,
+   "end": 322.37,
+   "dur": 2.86,
+   "at": "05:19",
+   "before": "negative to positive, right?",
+   "after": "So in this diagram, that corresponds to reflecting about the"
+  },
+  {
+   "start": 365.03,
+   "end": 367.63,
+   "dur": 2.6,
+   "at": "06:05",
+   "before": "process we keep bouncing until we land in that region.",
+   "after": "What we've drawn here is called a phase diagram, which is a "
+  },
+  {
+   "start": 401.79,
+   "end": 405.9,
+   "dur": 4.11,
+   "at": "06:41",
+   "before": "long these lines, alternating between vertical and diagonal.",
+   "after": "But our question remains, why is it that when that mass rati"
+  },
+  {
+   "start": 414.1,
+   "end": 415.26,
+   "dur": 1.16,
+   "at": "06:54",
+   "before": "number of steps shows the digits of pi?",
+   "after": "Well, if you stare at this picture, maybe, just maybe, you'd"
+  },
+  {
+   "start": 458.92,
+   "end": 460.24,
+   "dur": 1.32,
+   "at": "07:38",
+   "before": "lovely little fact will be true.",
+   "after": "So now look back at our phase space, and focus specifically "
+  },
+  {
+   "start": 501.36,
+   "end": 503.7,
+   "dur": 2.34,
+   "at": "08:21",
+   "before": " of these arc lengths must also be 2 theta. So for each hop,",
+   "after": "the same reasoning means that all of these arc lengths must "
+  },
+  {
+   "start": 572.06,
+   "end": 574.97,
+   "dur": 2.91,
+   "at": "09:32",
+   "before": "r diagram was 0.01, then the blocks would collide 314 times.",
+   "after": "So now you know what we need to do, let's go ahead and actua"
+  },
+  {
+   "start": 592.91,
+   "end": 594.11,
+   "dur": 1.2,
+   "at": "09:52",
+   "before": "root of m1 over m2, which in this example is negative 10.",
+   "after": "That would mean that the tangent of this angle theta, opposi"
+  },
+  {
+   "start": 608.47,
+   "end": 611.08,
+   "dur": 2.61,
+   "at": "10:08",
+   "before": "So theta is going to be the arctan of 1 tenth.",
+   "after": "Speaking more generally, it'll be the inverse tangent of the"
+  },
+  {
+   "start": 711.28,
+   "end": 716.17,
+   "dur": 4.89,
+   "at": "11:51",
+   "before": "e mass ratio is a million, the number of collisions is 3141.",
+   "after": "And you might notice that all of this relies on the hope tha"
+  },
+  {
+   "start": 728.41,
+   "end": 729.45,
+   "dur": 1.04,
+   "at": "12:08",
+   "before": "tangent of a small value is approximately that value itself.",
+   "after": "Intuitively, there's a really nice reason this is true."
+  },
+  {
+   "start": 782.67,
+   "end": 784.6,
+   "dur": 1.93,
+   "at": "13:02",
+   "before": " be as big as an integer. So let's zoom out and sum up. When",
+   "after": "chance to accumulate high enough to be as big as an integer."
+  }
+ ],
+ "pauses_per_min": 1.03
+}

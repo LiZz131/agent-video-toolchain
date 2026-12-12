@@ -1,0 +1,4296 @@
+{
+ "frames": [
+  {
+   "t": 1.75,
+   "at": "00:01",
+   "items": [
+    {
+     "text": "翻译小于零NeoLee",
+     "h_rel": 0.073,
+     "x_rel": 0.02,
+     "y_rel": 0.01
+    },
+    {
+     "text": "校对ZSC",
+     "h_rel": 0.065,
+     "x_rel": 0.44,
+     "y_rel": 0.02
+    },
+    {
+     "text": "时间轴",
+     "h_rel": 0.058,
+     "x_rel": 0.67,
+     "y_rel": 0.02
+    },
+    {
+     "text": "Solara570",
+     "h_rel": 0.056,
+     "x_rel": 0.78,
+     "y_rel": 0.02
+    },
+    {
+     "text": "3Blue",
+     "h_rel": 0.125,
+     "x_rel": 0.01,
+     "y_rel": 0.58
+    },
+    {
+     "text": "1Brown",
+     "h_rel": 0.133,
+     "x_rel": 0.46,
+     "y_rel": 0.58
+    }
+   ]
+  },
+  {
+   "t": 18.5,
+   "at": "00:18",
+   "items": [
+    {
+     "text": "#Collisions:0",
+     "h_rel": 0.069,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "64kg",
+     "h_rel": 0.065,
+     "x_rel": 0.46,
+     "y_rel": 0.43
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.06,
+     "x_rel": 0.29,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 32.89,
+   "at": "00:32",
+   "items": [
+    {
+     "text": "#Collisions:0",
+     "h_rel": 0.069,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "1003kg",
+     "h_rel": 0.077,
+     "x_rel": 0.41,
+     "y_rel": 0.31
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.062,
+     "x_rel": 0.29,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 33.5,
+   "at": "00:33",
+   "items": [
+    {
+     "text": "# Collisions: 1",
+     "h_rel": 0.062,
+     "x_rel": 0.67,
+     "y_rel": 0.05
+    },
+    {
+     "text": "1003kg",
+     "h_rel": 0.079,
+     "x_rel": 0.37,
+     "y_rel": 0.31
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.062,
+     "x_rel": 0.25,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 48.5,
+   "at": "00:48",
+   "items": [
+    {
+     "text": "# Collisions: 3,141",
+     "h_rel": 0.071,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "1,000,",
+     "h_rel": 0.058,
+     "x_rel": 0.9,
+     "y_rel": 0.22
+    },
+    {
+     "text": "100",
+     "h_rel": 0.048,
+     "x_rel": 0.95,
+     "y_rel": 0.33
+    }
+   ]
+  },
+  {
+   "t": 62.77,
+   "at": "01:02",
+   "items": [
+    {
+     "text": "Pazar, Ocak 20, 2019 En g",
+     "h_rel": 0.021,
+     "x_rel": 0.14,
+     "y_rel": 0.01
+    },
+    {
+     "text": "@》",
+     "h_rel": 0.029,
+     "x_rel": 0.73,
+     "y_rel": 0.01
+    },
+    {
+     "text": "BiLim Ne GuzeL Lan!",
+     "h_rel": 0.102,
+     "x_rel": 0.29,
+     "y_rel": 0.06
+    },
+    {
+     "text": "BETA",
+     "h_rel": 0.037,
+     "x_rel": 0.64,
+     "y_rel": 0.15
+    },
+    {
+     "text": "DOGAL·SOSYAL·POP",
+     "h_rel": 0.04,
+     "x_rel": 0.14,
+     "y_rel": 0.21
+    },
+    {
+     "text": "KIM LAN BUNLAR7SSS",
+     "h_rel": 0.035,
+     "x_rel": 0.73,
+     "y_rel": 0.22
+    },
+    {
+     "text": "BouncingCubes andTt(3Blue1Brown)",
+     "h_rel": 0.042,
+     "x_rel": 0.25,
+     "y_rel": 0.75
+    }
+   ]
+  },
+  {
+   "t": 63.77,
+   "at": "01:03",
+   "items": [
+    {
+     "text": "pahdekensvy",
+     "h_rel": 0.042,
+     "x_rel": 0.14,
+     "y_rel": 0.1
+    },
+    {
+     "text": "STEM",
+     "h_rel": 0.219,
+     "x_rel": 0.36,
+     "y_rel": 0.2
+    },
+    {
+     "text": "N",
+     "h_rel": 0.042,
+     "x_rel": 0.28,
+     "y_rel": 0.37
+    },
+    {
+     "text": "门",
+     "h_rel": 0.06,
+     "x_rel": 0.64,
+     "y_rel": 0.37
+    },
+    {
+     "text": "(N-S)",
+     "h_rel": 0.054,
+     "x_rel": 0.27,
+     "y_rel": 0.39
+    },
+    {
+     "text": "Ce.2",
+     "h_rel": 0.129,
+     "x_rel": 0.48,
+     "y_rel": 0.42
+    },
+    {
+     "text": "=H+",
+     "h_rel": 0.062,
+     "x_rel": 0.16,
+     "y_rel": 0.63
+    },
+    {
+     "text": "BBGKY",
+     "h_rel": 0.05,
+     "x_rel": 0.6,
+     "y_rel": 0.63
+    },
+    {
+     "text": "A solution to 3Blue1Brown's counting problem",
+     "h_rel": 0.033,
+     "x_rel": 0.13,
+     "y_rel": 0.74
+    },
+    {
+     "text": "183 views",
+     "h_rel": 0.029,
+     "x_rel": 0.13,
+     "y_rel": 0.78
+    }
+   ]
+  },
+  {
+   "t": 64.77,
+   "at": "01:04",
+   "items": [
+    {
+     "text": "show images（0)",
+     "h_rel": 0.027,
+     "x_rel": 0.29,
+     "y_rel": 0.03
+    },
+    {
+     "text": "Continuing the solution toa counting problem by/u/STEMcellYoutube",
+     "h_rel": 0.033,
+     "x_rel": 0.16,
+     "y_rel": 0.06
+    },
+    {
+     "text": "/3Ble1Broun",
+     "h_rel": 0.042,
+     "x_rel": 0.36,
+     "y_rel": 0.19
+    },
+    {
+     "text": "u/STEMcellyouthbe",
+     "h_rel": 0.042,
+     "x_rel": 0.36,
+     "y_rel": 0.23
+    },
+    {
+     "text": "C=",
+     "h_rel": 0.044,
+     "x_rel": 0.35,
+     "y_rel": 0.31
+    },
+    {
+     "text": "STemcellsequafions",
+     "h_rel": 0.046,
+     "x_rel": 0.34,
+     "y_rel": 0.34
+    },
+    {
+     "text": "arcthnata\"",
+     "h_rel": 0.04,
+     "x_rel": 0.39,
+     "y_rel": 0.39
+    },
+    {
+     "text": "V010",
+     "h_rel": 0.048,
+     "x_rel": 0.4,
+     "y_rel": 0.44
+    },
+    {
+     "text": "27T",
+     "h_rel": 0.035,
+     "x_rel": 0.29,
+     "y_rel": 0.51
+    },
+    {
+     "text": "TT-2tau（oo",
+     "h_rel": 0.042,
+     "x_rel": 0.28,
+     "y_rel": 0.55
+    },
+    {
+     "text": "abetter",
+     "h_rel": 0.029,
+     "x_rel": 0.48,
+     "y_rel": 0.58
+    },
+    {
+     "text": "2x",
+     "h_rel": 0.027,
+     "x_rel": 0.66,
+     "y_rel": 0.56
+    },
+    {
+     "text": "8.2",
+     "h_rel": 0.029,
+     "x_rel": 0.72,
+     "y_rel": 0.59
+    },
+    {
+     "text": "）",
+     "h_rel": 0.023,
+     "x_rel": 0.24,
+     "y_rel": 0.61
+    },
+    {
+     "text": "21",
+     "h_rel": 0.017,
+     "x_rel": 0.28,
+     "y_rel": 0.61
+    },
+    {
+     "text": "T10",
+     "h_rel": 0.029,
+     "x_rel": 0.41,
+     "y_rel": 0.61
+    },
+    {
+     "text": "Jesoript",
+     "h_rel": 0.021,
+     "x_rel": 0.49,
+     "y_rel": 0.6
+    },
+    {
+     "text": "-2",
+     "h_rel": 0.023,
+     "x_rel": 0.27,
+     "y_rel": 0.63
+    },
+    {
+     "text": "（10)",
+     "h_rel": 0.031,
+     "x_rel": 0.32,
+     "y_rel": 0.62
+    },
+    {
+     "text": "0992",
+     "h_rel": 0.048,
+     "x_rel": 0.69,
+     "y_rel": 0.62
+    },
+    {
+     "text": "Coo:4",
+     "h_rel": 0.033,
+     "x_rel": 0.4,
+     "y_rel": 0.67
+    },
+    {
+     "text": "C（4)a?1",
+     "h_rel": 0.035,
+     "x_rel": 0.4,
+     "y_rel": 0.69
+    },
+    {
+     "text": "2x）=9",
+     "h_rel": 0.048,
+     "x_rel": 0.65,
+     "y_rel": 0.7
+    },
+    {
+     "text": "C（s）34",
+     "h_rel": 0.042,
+     "x_rel": 0.4,
+     "y_rel": 0.73
+    }
+   ]
+  },
+  {
+   "t": 65.77,
+   "at": "01:05",
+   "items": [
+    {
+     "text": "(Calcutating Pl using Etastic Collisiens*)",
+     "h_rel": 0.027,
+     "x_rel": 0.1,
+     "y_rel": 0.06
+    },
+    {
+     "text": "(rLouis R。Wenzer,Ph.D.)",
+     "h_rel": 0.027,
+     "x_rel": 0.1,
+     "y_rel": 0.08
+    },
+    {
+     "text": "[+based",
+     "h_rel": 0.015,
+     "x_rel": 0.1,
+     "y_rel": 0.13
+    },
+    {
+     "text": "-/ (susing thePhysics Formul.as forELastic",
+     "h_rel": 0.027,
+     "x_rel": 0.08,
+     "y_rel": 0.17
+    },
+    {
+     "text": "natrlx:s)",
+     "h_rel": 0.021,
+     "x_rel": 0.23,
+     "y_rel": 0.2
+    },
+    {
+     "text": "Collis1e",
+     "h_rel": 0.015,
+     "x_rel": 0.31,
+     "y_rel": 0.18
+    },
+    {
+     "text": "celt1sf",
+     "h_rel": 0.015,
+     "x_rel": 0.83,
+     "y_rel": 0.18
+    },
+    {
+     "text": "wilt",
+     "h_rel": 0.015,
+     "x_rel": 0.89,
+     "y_rel": 0.18
+    },
+    {
+     "text": "trans ((=1）/(+1）, =2/(+1）），,(2M(x+1）, =(=#+ 1)(M+1）3）；",
+     "h_rel": 0.031,
+     "x_rel": 0.1,
+     "y_rel": 0.21
+    },
+    {
+     "text": "uingthe",
+     "h_rel": 0.015,
+     "x_rel": 0.17,
+     "y_rel": 0.2
+    },
+    {
+     "text": "orn[trans]",
+     "h_rel": 0.015,
+     "x_rel": 0.14,
+     "y_rel": 0.25
+    },
+    {
+     "text": "start =((1) , (0)):",
+     "h_rel": 0.027,
+     "x_rel": 0.1,
+     "y_rel": 0.37
+    },
+    {
+     "text": "ic- Powers Table[Ratr(xPower[trans, 1] . start, (1 , , 50)] 1",
+     "h_rel": 0.027,
+     "x_rel": 0.08,
+     "y_rel": 0.39
+    },
+    {
+     "text": "Powers2 s Partstfon[Ftaten[Powers] , 2] ;",
+     "h_rel": 0.033,
+     "x_rel": 0.1,
+     "y_rel": 0.41
+    },
+    {
+     "text": "n- (eCycteunti1=1iscompletely  turned arot",
+     "h_rel": 0.027,
+     "x_rel": 0.08,
+     "y_rel": 0.44
+    },
+    {
+     "text": "C1Takeh11e[(Poers2/. 101),，[2]]≥];",
+     "h_rel": 0.033,
+     "x_rel": 0.1,
+     "y_rel": 0.46
+    },
+    {
+     "text": "C2 =Takeh11e[(Powers2/. H÷ 10  2) ,[2]]≥0] ;",
+     "h_rel": 0.027,
+     "x_rel": 0.1,
+     "y_rel": 0.49
+    },
+    {
+     "text": "C3 = Takesh1te[(Pow",
+     "h_rel": 0.021,
+     "x_rel": 0.1,
+     "y_rel": 0.51
+    },
+    {
+     "text": "52/. → 10 *3) , [2]]≥04] ;",
+     "h_rel": 0.021,
+     "x_rel": 0.19,
+     "y_rel": 0.51
+    },
+    {
+     "text": "-- (=Plot  phase",
+     "h_rel": 0.015,
+     "x_rel": 0.09,
+     "y_rel": 0.55
+    },
+    {
+     "text": "ListPlot[(C1, C2, C3) , P",
+     "h_rel": 0.021,
+     "x_rel": 0.1,
+     "y_rel": 0.56
+    }
+   ]
+  },
+  {
+   "t": 66.77,
+   "at": "01:06",
+   "items": [
+    {
+     "text": "Throwing π at a wall",
+     "h_rel": 0.042,
+     "x_rel": 0.41,
+     "y_rel": 0.07
+    },
+    {
+     "text": "M. Z. Rafat- and D. Dobie2.",
+     "h_rel": 0.046,
+     "x_rel": 0.4,
+     "y_rel": 0.13
+    },
+    {
+     "text": "1Sgdney Instite for Astronmy, School of Phsics, Uisity f Sey, NSW 2006, Ausrali",
+     "h_rel": 0.033,
+     "x_rel": 0.28,
+     "y_rel": 0.17
+    },
+    {
+     "text": "2ATNF.CSIRO Astromy and Sp Sci,PO Boz 76,Eppi, NSWI710,Astrli",
+     "h_rel": 0.035,
+     "x_rel": 0.29,
+     "y_rel": 0.2
+    },
+    {
+     "text": "1 Thcsc asthors contributed eqguolly to this tork:",
+     "h_rel": 0.033,
+     "x_rel": 0.39,
+     "y_rel": 0.22
+    },
+    {
+     "text": "Abstract",
+     "h_rel": 0.029,
+     "x_rel": 0.47,
+     "y_rel": 0.28
+    },
+    {
+     "text": "We diss mbodf clng  sing ltie olseM",
+     "h_rel": 0.037,
+     "x_rel": 0.31,
+     "y_rel": 0.31
+    },
+    {
+     "text": "and m with X = m/  1oP(1) wbere d is an integet, and a wall The total nmber of",
+     "h_rel": 0.035,
+     "x_rel": 0.29,
+     "y_rel": 0.33
+    },
+    {
+     "text": "colisos betwn A, m and the wall corrsponds to the frst d digits of .",
+     "h_rel": 0.033,
+     "x_rel": 0.29,
+     "y_rel": 0.36
+    },
+    {
+     "text": "Introduction",
+     "h_rel": 0.04,
+     "x_rel": 0.26,
+     "y_rel": 0.39
+    },
+    {
+     "text": "Obtaining an accurate vale of = is oe of the olest problems in mathematics. Early approxj-",
+     "h_rel": 0.037,
+     "x_rel": 0.26,
+     "y_rel": 0.43
+    },
+    {
+     "text": "mations of  acurate to oe decimal place dating back carly 4000 yeas hae been discered",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.45
+    },
+    {
+     "text": "in Babylon and Egypt (Beckmann, 1971). The oldest known algorithm for calculating  is",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.48
+    },
+    {
+     "text": "atribte toArh w pl upeandl ds n is vabyibng nd",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.5
+    },
+    {
+     "text": "cieumscribing nsided regular polygons on  circle in his tratise Merent of α Circle.",
+     "h_rel": 0.037,
+     "x_rel": 0.26,
+     "y_rel": 0.52
+    },
+    {
+     "text": "The advent of computers has enabled much fster and more acurate caleulations of  and",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.54
+    },
+    {
+     "text": "thecurret best lgorith sc f ting it to22 trilion decil sArt",
+     "h_rel": 0.037,
+     "x_rel": 0.26,
+     "y_rel": 0.56
+    },
+    {
+     "text": "video published by 3BleBroum² brought our attention to an umsual method of calulating ",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.59
+    },
+    {
+     "text": "originally diseredby Galperin (2003).Whle teffecy of thismethod pals inaris",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.6
+    },
+    {
+     "text": "to modern algorithms, it is oertainly a novel approach.",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.63
+    },
+    {
+     "text": "An objct of msAfmes along a frictiols sufac tods a scn objct f msm which",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.66
+    },
+    {
+     "text": "s statry, bere ling pefeetly elastcally wih it (i  rgy is lost  the olls",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.68
+    },
+    {
+     "text": "propelling th sc objt tds n ib wll. The secn objt ergos pefecty",
+     "h_rel": 0.037,
+     "x_rel": 0.26,
+     "y_rel": 0.7
+    },
+    {
+     "text": "elastic collisin with the wll and is reeeted back offthe wll an collides again with the fist",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.72
+    },
+    {
+     "text": "mass as seen in the dingram in Figure 1. This proos repeats until both objects are mowing",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.75
+    },
+    {
+     "text": "away fromh wallnd thseedf tfistbjtxes seed f tsdGalpr",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.77
+    },
+    {
+     "text": "(2003) found that if the ratio of maso",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.79
+    }
+   ]
+  },
+  {
+   "t": 67.77,
+   "at": "01:07",
+   "items": [
+    {
+     "text": "reddit",
+     "h_rel": 0.081,
+     "x_rel": 0.0,
+     "y_rel": 0.02
+    },
+    {
+     "text": "3BLUE1BRoWN",
+     "h_rel": 0.04,
+     "x_rel": 0.09,
+     "y_rel": 0.05
+    },
+    {
+     "text": "commentsshow images(1)",
+     "h_rel": 0.033,
+     "x_rel": 0.2,
+     "y_rel": 0.06
+    },
+    {
+     "text": "29",
+     "h_rel": 0.042,
+     "x_rel": 0.01,
+     "y_rel": 0.1
+    },
+    {
+     "text": "Iprogrammed3B1B's smulation inUnity expecting itnot to work,and somehowit did (red)",
+     "h_rel": 0.04,
+     "x_rel": 0.1,
+     "y_rel": 0.09
+    },
+    {
+     "text": "0:38",
+     "h_rel": 0.029,
+     "x_rel": 0.05,
+     "y_rel": 0.12
+    },
+    {
+     "text": "#Collsions:0",
+     "h_rel": 0.048,
+     "x_rel": 0.55,
+     "y_rel": 0.26
+    },
+    {
+     "text": "100000000 kg",
+     "h_rel": 0.046,
+     "x_rel": 0.32,
+     "y_rel": 0.49
+    },
+    {
+     "text": "1 kg",
+     "h_rel": 0.04,
+     "x_rel": 0.27,
+     "y_rel": 0.52
+    }
+   ]
+  },
+  {
+   "t": 68.77,
+   "at": "01:08",
+   "items": [
+    {
+     "text": "p5",
+     "h_rel": 0.035,
+     "x_rel": 0.01,
+     "y_rel": 0.06
+    }
+   ]
+  },
+  {
+   "t": 80.6,
+   "at": "01:20",
+   "items": [
+    {
+     "text": "Phase space",
+     "h_rel": 0.092,
+     "x_rel": 0.36,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Mass ratio = 100 :1",
+     "h_rel": 0.048,
+     "x_rel": 0.14,
+     "y_rel": 0.17
+    },
+    {
+     "text": "y=√m2·v2",
+     "h_rel": 0.042,
+     "x_rel": 0.5,
+     "y_rel": 0.16
+    },
+    {
+     "text": "1416",
+     "h_rel": 0.062,
+     "x_rel": 0.42,
+     "y_rel": 0.2
+    },
+    {
+     "text": "1820",
+     "h_rel": 0.065,
+     "x_rel": 0.51,
+     "y_rel": 0.2
+    },
+    {
+     "text": "12",
+     "h_rel": 0.035,
+     "x_rel": 0.41,
+     "y_rel": 0.23
+    },
+    {
+     "text": "22",
+     "h_rel": 0.035,
+     "x_rel": 0.58,
+     "y_rel": 0.24
+    },
+    {
+     "text": "10",
+     "h_rel": 0.033,
+     "x_rel": 0.38,
+     "y_rel": 0.26
+    },
+    {
+     "text": "24",
+     "h_rel": 0.042,
+     "x_rel": 0.6,
+     "y_rel": 0.27
+    },
+    {
+     "text": "26",
+     "h_rel": 0.035,
+     "x_rel": 0.62,
+     "y_rel": 0.31
+    },
+    {
+     "text": "28",
+     "h_rel": 0.035,
+     "x_rel": 0.64,
+     "y_rel": 0.35
+    },
+    {
+     "text": "2",
+     "h_rel": 0.033,
+     "x_rel": 0.33,
+     "y_rel": 0.44
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.046,
+     "x_rel": 0.78,
+     "y_rel": 0.45
+    },
+    {
+     "text": "c=√m1·U1",
+     "h_rel": 0.042,
+     "x_rel": 0.74,
+     "y_rel": 0.49
+    },
+    {
+     "text": "29",
+     "h_rel": 0.037,
+     "x_rel": 0.65,
+     "y_rel": 0.54
+    },
+    {
+     "text": "27",
+     "h_rel": 0.046,
+     "x_rel": 0.64,
+     "y_rel": 0.59
+    },
+    {
+     "text": "25",
+     "h_rel": 0.035,
+     "x_rel": 0.63,
+     "y_rel": 0.63
+    },
+    {
+     "text": "9",
+     "h_rel": 0.029,
+     "x_rel": 0.39,
+     "y_rel": 0.68
+    },
+    {
+     "text": "23",
+     "h_rel": 0.044,
+     "x_rel": 0.6,
+     "y_rel": 0.66
+    },
+    {
+     "text": "11",
+     "h_rel": 0.037,
+     "x_rel": 0.41,
+     "y_rel": 0.7
+    },
+    {
+     "text": "1315",
+     "h_rel": 0.058,
+     "x_rel": 0.43,
+     "y_rel": 0.71
+    },
+    {
+     "text": "21",
+     "h_rel": 0.037,
+     "x_rel": 0.58,
+     "y_rel": 0.7
+    }
+   ]
+  },
+  {
+   "t": 84.27,
+   "at": "01:24",
+   "items": [
+    {
+     "text": "Phase space",
+     "h_rel": 0.121,
+     "x_rel": 0.31,
+     "y_rel": 0.04
+    },
+    {
+     "text": "Howmany",
+     "h_rel": 0.048,
+     "x_rel": 0.24,
+     "y_rel": 0.34
+    },
+    {
+     "text": "collisions?",
+     "h_rel": 0.035,
+     "x_rel": 0.24,
+     "y_rel": 0.38
+    },
+    {
+     "text": "10.000kg",
+     "h_rel": 0.042,
+     "x_rel": 0.28,
+     "y_rel": 0.41
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.025,
+     "x_rel": 0.24,
+     "y_rel": 0.45
+    }
+   ]
+  },
+  {
+   "t": 106.93,
+   "at": "01:46",
+   "items": [
+    {
+     "text": "U1 =-1.00",
+     "h_rel": 0.065,
+     "x_rel": 0.05,
+     "y_rel": 0.01
+    },
+    {
+     "text": "U1 =-0.82",
+     "h_rel": 0.065,
+     "x_rel": 0.31,
+     "y_rel": 0.01
+    },
+    {
+     "text": "V2=0.00",
+     "h_rel": 0.065,
+     "x_rel": 0.05,
+     "y_rel": 0.08
+    },
+    {
+     "text": "U2=-1.82",
+     "h_rel": 0.062,
+     "x_rel": 0.31,
+     "y_rel": 0.08
+    },
+    {
+     "text": "Conservation of energy:",
+     "h_rel": 0.069,
+     "x_rel": 0.1,
+     "y_rel": 0.29
+    },
+    {
+     "text": "m1(v1)² + m2(v2)² = const.",
+     "h_rel": 0.09,
+     "x_rel": 0.49,
+     "y_rel": 0.29
+    },
+    {
+     "text": "1",
+     "h_rel": 0.031,
+     "x_rel": 0.5,
+     "y_rel": 0.28
+    },
+    {
+     "text": "Conservation of momentum: m1v1 + m2v2 = const.",
+     "h_rel": 0.058,
+     "x_rel": 0.07,
+     "y_rel": 0.42
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.67,
+     "y_rel": 0.56
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.067,
+     "x_rel": 0.49,
+     "y_rel": 0.59
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.49,
+     "y_rel": 0.67
+    },
+    {
+     "text": "0.82",
+     "h_rel": 0.052,
+     "x_rel": 0.68,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 121.93,
+   "at": "02:01",
+   "items": [
+    {
+     "text": "-0.82",
+     "h_rel": 0.052,
+     "x_rel": 0.57,
+     "y_rel": 0.23
+    },
+    {
+     "text": "-1.82",
+     "h_rel": 0.052,
+     "x_rel": 0.75,
+     "y_rel": 0.23
+    },
+    {
+     "text": "5.00",
+     "h_rel": 0.054,
+     "x_rel": 0.89,
+     "y_rel": 0.22
+    },
+    {
+     "text": "Conservation of energy:",
+     "h_rel": 0.071,
+     "x_rel": 0.1,
+     "y_rel": 0.29
+    },
+    {
+     "text": "m2（U2)",
+     "h_rel": 0.056,
+     "x_rel": 0.69,
+     "y_rel": 0.31
+    },
+    {
+     "text": "=const.",
+     "h_rel": 0.042,
+     "x_rel": 0.84,
+     "y_rel": 0.31
+    },
+    {
+     "text": "Conservation of momentum: miU1 + m2U2 = const.",
+     "h_rel": 0.056,
+     "x_rel": 0.07,
+     "y_rel": 0.42
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.062,
+     "x_rel": 0.6,
+     "y_rel": 0.57
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.06,
+     "x_rel": 0.34,
+     "y_rel": 0.6
+    },
+    {
+     "text": "-1.82",
+     "h_rel": 0.044,
+     "x_rel": 0.34,
+     "y_rel": 0.67
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.6,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 136.93,
+   "at": "02:16",
+   "items": [
+    {
+     "text": "0.26",
+     "h_rel": 0.046,
+     "x_rel": 0.55,
+     "y_rel": 0.35
+    },
+    {
+     "text": "-3.05-0.41",
+     "h_rel": 0.079,
+     "x_rel": 0.63,
+     "y_rel": 0.33
+    },
+    {
+     "text": "Conservation of momentum: mivi + m2v2 = const.",
+     "h_rel": 0.067,
+     "x_rel": 0.07,
+     "y_rel": 0.42
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.3,
+     "y_rel": 0.56
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.071,
+     "x_rel": 0.16,
+     "y_rel": 0.59
+    },
+    {
+     "text": "-3.05",
+     "h_rel": 0.046,
+     "x_rel": 0.17,
+     "y_rel": 0.67
+    },
+    {
+     "text": "0.26",
+     "h_rel": 0.048,
+     "x_rel": 0.31,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 142.92,
+   "at": "02:22",
+   "items": [
+    {
+     "text": "0.77",
+     "h_rel": 0.052,
+     "x_rel": 0.55,
+     "y_rel": 0.34
+    },
+    {
+     "text": "2.02",
+     "h_rel": 0.052,
+     "x_rel": 0.66,
+     "y_rel": 0.34
+    },
+    {
+     "text": "9.72",
+     "h_rel": 0.052,
+     "x_rel": 0.77,
+     "y_rel": 0.33
+    },
+    {
+     "text": "Conservation of momentum: m1vi + m2v2 = const.",
+     "h_rel": 0.062,
+     "x_rel": 0.07,
+     "y_rel": 0.42
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.57,
+     "y_rel": 0.56
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.071,
+     "x_rel": 0.47,
+     "y_rel": 0.59
+    },
+    {
+     "text": "2.02",
+     "h_rel": 0.044,
+     "x_rel": 0.48,
+     "y_rel": 0.67
+    },
+    {
+     "text": "0.77",
+     "h_rel": 0.046,
+     "x_rel": 0.58,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 151.93,
+   "at": "02:31",
+   "items": [
+    {
+     "text": "0.77",
+     "h_rel": 0.052,
+     "x_rel": 0.55,
+     "y_rel": 0.34
+    },
+    {
+     "text": "-2.025.69",
+     "h_rel": 0.083,
+     "x_rel": 0.63,
+     "y_rel": 0.32
+    },
+    {
+     "text": "Conservation of momentum: mivi + m2v2 = const.",
+     "h_rel": 0.067,
+     "x_rel": 0.07,
+     "y_rel": 0.42
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.38,
+     "y_rel": 0.56
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.067,
+     "x_rel": 0.13,
+     "y_rel": 0.59
+    },
+    {
+     "text": "2.02",
+     "h_rel": 0.046,
+     "x_rel": 0.14,
+     "y_rel": 0.67
+    },
+    {
+     "text": "0.77",
+     "h_rel": 0.048,
+     "x_rel": 0.39,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 166.93,
+   "at": "02:46",
+   "items": [
+    {
+     "text": "一",
+     "h_rel": 0.025,
+     "x_rel": 0.02,
+     "y_rel": 0.03
+    },
+    {
+     "text": "m1(v1)²",
+     "h_rel": 0.079,
+     "x_rel": 0.02,
+     "y_rel": 0.04
+    },
+    {
+     "text": "2",
+     "h_rel": 0.033,
+     "x_rel": 0.02,
+     "y_rel": 0.09
+    },
+    {
+     "text": "m101+m202",
+     "h_rel": 0.033,
+     "x_rel": 0.07,
+     "y_rel": 0.21
+    },
+    {
+     "text": "const.",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.2
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.81,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.056,
+     "x_rel": 0.47,
+     "y_rel": 0.65
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.048,
+     "x_rel": 0.47,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-1.00",
+     "h_rel": 0.05,
+     "x_rel": 0.82,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 181.93,
+   "at": "03:01",
+   "items": [
+    {
+     "text": "m1(v1)²",
+     "h_rel": 0.079,
+     "x_rel": 0.02,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m2(v2)² = const.",
+     "h_rel": 0.067,
+     "x_rel": 0.16,
+     "y_rel": 0.04
+    },
+    {
+     "text": "2",
+     "h_rel": 0.031,
+     "x_rel": 0.02,
+     "y_rel": 0.09
+    },
+    {
+     "text": "m1U1+m202",
+     "h_rel": 0.033,
+     "x_rel": 0.07,
+     "y_rel": 0.21
+    },
+    {
+     "text": "const.",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.2
+    },
+    {
+     "text": "01",
+     "h_rel": 0.025,
+     "x_rel": 0.83,
+     "y_rel": 0.29
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.81,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.054,
+     "x_rel": 0.47,
+     "y_rel": 0.65
+    },
+    {
+     "text": "2.28",
+     "h_rel": 0.04,
+     "x_rel": 0.48,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.69",
+     "h_rel": 0.062,
+     "x_rel": 0.81,
+     "y_rel": 0.7
+    }
+   ]
+  },
+  {
+   "t": 195.9,
+   "at": "03:15",
+   "items": [
+    {
+     "text": "m（o）²+",
+     "h_rel": 0.04,
+     "x_rel": 0.03,
+     "y_rel": 0.04
+    },
+    {
+     "text": "n2(u2)² = const.",
+     "h_rel": 0.029,
+     "x_rel": 0.12,
+     "y_rel": 0.04
+    },
+    {
+     "text": "1 kg",
+     "h_rel": 0.025,
+     "x_rel": 0.25,
+     "y_rel": 0.33
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.031,
+     "x_rel": 0.41,
+     "y_rel": 0.31
+    },
+    {
+     "text": "Hunt for T!",
+     "h_rel": 0.056,
+     "x_rel": 0.63,
+     "y_rel": 0.34
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.025,
+     "x_rel": 0.24,
+     "y_rel": 0.36
+    }
+   ]
+  },
+  {
+   "t": 212.9,
+   "at": "03:32",
+   "items": [
+    {
+     "text": "1",
+     "h_rel": 0.027,
+     "x_rel": 0.02,
+     "y_rel": 0.03
+    },
+    {
+     "text": "m1(v)²",
+     "h_rel": 0.077,
+     "x_rel": 0.02,
+     "y_rel": 0.04
+    },
+    {
+     "text": "十",
+     "h_rel": 0.033,
+     "x_rel": 0.14,
+     "y_rel": 0.06
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.05,
+     "x_rel": 0.51,
+     "y_rel": 0.05
+    },
+    {
+     "text": "2",
+     "h_rel": 0.033,
+     "x_rel": 0.02,
+     "y_rel": 0.08
+    },
+    {
+     "text": "m101+m2U2",
+     "h_rel": 0.033,
+     "x_rel": 0.07,
+     "y_rel": 0.21
+    },
+    {
+     "text": "const.",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.2
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.044,
+     "x_rel": 0.81,
+     "y_rel": 0.27
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.81,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.058,
+     "x_rel": 0.47,
+     "y_rel": 0.65
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.048,
+     "x_rel": 0.47,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-1.00",
+     "h_rel": 0.046,
+     "x_rel": 0.82,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 218.34,
+   "at": "03:38",
+   "items": [
+    {
+     "text": "m（v)²+",
+     "h_rel": 0.071,
+     "x_rel": 0.02,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m2(v2)² = const.",
+     "h_rel": 0.071,
+     "x_rel": 0.16,
+     "y_rel": 0.04
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "2",
+     "h_rel": 0.031,
+     "x_rel": 0.02,
+     "y_rel": 0.09
+    },
+    {
+     "text": " (x² + y²) = const.",
+     "h_rel": 0.069,
+     "x_rel": 0.09,
+     "y_rel": 0.15
+    },
+    {
+     "text": "/m1·U1",
+     "h_rel": 0.044,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.81,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.058,
+     "x_rel": 0.47,
+     "y_rel": 0.65
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.046,
+     "x_rel": 0.47,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-1.00",
+     "h_rel": 0.046,
+     "x_rel": 0.82,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 227.9,
+   "at": "03:47",
+   "items": [
+    {
+     "text": "m（v)²+",
+     "h_rel": 0.071,
+     "x_rel": 0.02,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m2(v2)² = const.",
+     "h_rel": 0.071,
+     "x_rel": 0.16,
+     "y_rel": 0.04
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "2",
+     "h_rel": 0.031,
+     "x_rel": 0.02,
+     "y_rel": 0.09
+    },
+    {
+     "text": " (x2 + y²) = const.",
+     "h_rel": 0.071,
+     "x_rel": 0.09,
+     "y_rel": 0.15
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.044,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.81,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.058,
+     "x_rel": 0.47,
+     "y_rel": 0.65
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.046,
+     "x_rel": 0.47,
+     "y_rel": 0.72
+    },
+    {
+     "text": "0.97",
+     "h_rel": 0.046,
+     "x_rel": 0.82,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 253.77,
+   "at": "04:13",
+   "items": [
+    {
+     "text": "m20",
+     "h_rel": 0.027,
+     "x_rel": 0.18,
+     "y_rel": 0.06
+    },
+    {
+     "text": "const",
+     "h_rel": 0.035,
+     "x_rel": 0.32,
+     "y_rel": 0.06
+    },
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.05,
+     "x_rel": 0.51,
+     "y_rel": 0.05
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.048,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "kg",
+     "h_rel": 0.05,
+     "x_rel": 0.29,
+     "y_rel": 0.66
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.29,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 268.77,
+   "at": "04:28",
+   "items": [
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "const",
+     "h_rel": 0.04,
+     "x_rel": 0.3,
+     "y_rel": 0.06
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/mx+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.03,
+     "y_rel": 0.26
+    },
+    {
+     "text": "c=√",
+     "h_rel": 0.042,
+     "x_rel": 0.71,
+     "y_rel": 0.27
+    },
+    {
+     "text": "/m1·U1",
+     "h_rel": 0.054,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope：",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.04,
+     "x_rel": 0.26,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.046,
+     "x_rel": 0.26,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.056,
+     "x_rel": 0.28,
+     "y_rel": 0.65
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.29,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 283.77,
+   "at": "04:43",
+   "items": [
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "const",
+     "h_rel": 0.04,
+     "x_rel": 0.31,
+     "y_rel": 0.06
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/mx+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.03,
+     "y_rel": 0.26
+    },
+    {
+     "text": "/m1·V1",
+     "h_rel": 0.044,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.04,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.058,
+     "x_rel": 0.28,
+     "y_rel": 0.65
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.29,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 298.77,
+   "at": "04:58",
+   "items": [
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "const",
+     "h_rel": 0.04,
+     "x_rel": 0.31,
+     "y_rel": 0.06
+    },
+    {
+     "text": "m1U1+m2U2=const",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/m1x+√m2y=const.",
+     "h_rel": 0.048,
+     "x_rel": 0.04,
+     "y_rel": 0.26
+    },
+    {
+     "text": "/m1·U1",
+     "h_rel": 0.054,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope：",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.042,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.056,
+     "x_rel": 0.28,
+     "y_rel": 0.65
+    },
+    {
+     "text": "0.00",
+     "h_rel": 0.048,
+     "x_rel": 0.28,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-1.00",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 303.25,
+   "at": "05:03",
+   "items": [
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "const",
+     "h_rel": 0.04,
+     "x_rel": 0.31,
+     "y_rel": 0.06
+    },
+    {
+     "text": "m1U1+m2U2=const",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/m1x+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.04,
+     "y_rel": 0.26
+    },
+    {
+     "text": "m1·V1",
+     "h_rel": 0.044,
+     "x_rel": 0.81,
+     "y_rel": 0.27
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.042,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.052,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.067,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.056,
+     "x_rel": 0.28,
+     "y_rel": 0.65
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.29,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 313.77,
+   "at": "05:13",
+   "items": [
+    {
+     "text": "m2（02)",
+     "h_rel": 0.042,
+     "x_rel": 0.18,
+     "y_rel": 0.06
+    },
+    {
+     "text": "const.",
+     "h_rel": 0.035,
+     "x_rel": 0.3,
+     "y_rel": 0.06
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1U1+m2U2=const",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/m1c+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.04,
+     "y_rel": 0.26
+    },
+    {
+     "text": "c=v",
+     "h_rel": 0.035,
+     "x_rel": 0.71,
+     "y_rel": 0.28
+    },
+    {
+     "text": "/m1·U1",
+     "h_rel": 0.054,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.042,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.058,
+     "x_rel": 0.46,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.056,
+     "x_rel": 0.28,
+     "y_rel": 0.65
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.046,
+     "x_rel": 0.29,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.46,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 328.77,
+   "at": "05:28",
+   "items": [
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "const",
+     "h_rel": 0.04,
+     "x_rel": 0.31,
+     "y_rel": 0.06
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.042,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/m1α+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.04,
+     "y_rel": 0.26
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.044,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.058,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.04,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.32,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.044,
+     "x_rel": 0.12,
+     "y_rel": 0.66
+    },
+    {
+     "text": "1.82",
+     "h_rel": 0.048,
+     "x_rel": 0.12,
+     "y_rel": 0.72
+    },
+    {
+     "text": "0.82",
+     "h_rel": 0.046,
+     "x_rel": 0.33,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 343.77,
+   "at": "05:43",
+   "items": [
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.062,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.046,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/m1x+√m2y=const.",
+     "h_rel": 0.048,
+     "x_rel": 0.04,
+     "y_rel": 0.26
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.044,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.05,
+     "x_rel": 0.25,
+     "y_rel": 0.43
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.056,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.27,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.054,
+     "x_rel": 0.11,
+     "y_rel": 0.65
+    },
+    {
+     "text": "2.98",
+     "h_rel": 0.046,
+     "x_rel": 0.11,
+     "y_rel": 0.72
+    },
+    {
+     "text": "-0.34",
+     "h_rel": 0.058,
+     "x_rel": 0.27,
+     "y_rel": 0.7
+    }
+   ]
+  },
+  {
+   "t": 358.77,
+   "at": "05:58",
+   "items": [
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.06,
+     "x_rel": 0.51,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.046,
+     "x_rel": 0.05,
+     "y_rel": 0.17
+    },
+    {
+     "text": "/mx+√m2y=const.",
+     "h_rel": 0.05,
+     "x_rel": 0.03,
+     "y_rel": 0.26
+    },
+    {
+     "text": "m1·U1",
+     "h_rel": 0.054,
+     "x_rel": 0.8,
+     "y_rel": 0.27
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.054,
+     "x_rel": 0.09,
+     "y_rel": 0.46
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.04,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "m2",
+     "h_rel": 0.044,
+     "x_rel": 0.25,
+     "y_rel": 0.5
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.6,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.044,
+     "x_rel": 0.36,
+     "y_rel": 0.66
+    },
+    {
+     "text": "-0.25",
+     "h_rel": 0.048,
+     "x_rel": 0.36,
+     "y_rel": 0.72
+    },
+    {
+     "text": "1.00",
+     "h_rel": 0.052,
+     "x_rel": 0.61,
+     "y_rel": 0.7
+    }
+   ]
+  },
+  {
+   "t": 372.18,
+   "at": "06:12",
+   "items": [
+    {
+     "text": "mt+mt2",
+     "h_rel": 0.027,
+     "x_rel": 0.05,
+     "y_rel": 0.11
+    },
+    {
+     "text": " const.",
+     "h_rel": 0.021,
+     "x_rel": 0.14,
+     "y_rel": 0.11
+    },
+    {
+     "text": "Simple but powerful",
+     "h_rel": 0.067,
+     "x_rel": 0.51,
+     "y_rel": 0.2
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.031,
+     "x_rel": 0.07,
+     "y_rel": 0.24
+    },
+    {
+     "text": "Phase diagram",
+     "h_rel": 0.092,
+     "x_rel": 0.57,
+     "y_rel": 0.36
+    },
+    {
+     "text": " ",
+     "h_rel": 0.408,
+     "x_rel": 0.03,
+     "y_rel": 0.46
+    }
+   ]
+  },
+  {
+   "t": 391.63,
+   "at": "06:31",
+   "items": [
+    {
+     "text": "# Collisions: 9",
+     "h_rel": 0.069,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "10kg",
+     "h_rel": 0.065,
+     "x_rel": 0.72,
+     "y_rel": 0.46
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.062,
+     "x_rel": 0.15,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 396.23,
+   "at": "06:36",
+   "items": [
+    {
+     "text": "1kg",
+     "h_rel": 0.06,
+     "x_rel": 0.13,
+     "y_rel": 0.25
+    },
+    {
+     "text": "# Collisions: 0",
+     "h_rel": 0.071,
+     "x_rel": 0.66,
+     "y_rel": 0.68
+    }
+   ]
+  },
+  {
+   "t": 406.63,
+   "at": "06:46",
+   "items": [
+    {
+     "text": "# Collisions: 30",
+     "h_rel": 0.069,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "100kg",
+     "h_rel": 0.058,
+     "x_rel": 0.32,
+     "y_rel": 0.43
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.062,
+     "x_rel": 0.12,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 430.83,
+   "at": "07:10",
+   "items": [
+    {
+     "text": "Mass ratio =16:1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.054,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "8",
+     "h_rel": 0.054,
+     "x_rel": 0.53,
+     "y_rel": 0.06
+    },
+    {
+     "text": "6",
+     "h_rel": 0.04,
+     "x_rel": 0.41,
+     "y_rel": 0.08
+    },
+    {
+     "text": "10",
+     "h_rel": 0.044,
+     "x_rel": 0.63,
+     "y_rel": 0.12
+    },
+    {
+     "text": "End zone",
+     "h_rel": 0.054,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·V1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    }
+   ]
+  },
+  {
+   "t": 445.83,
+   "at": "07:25",
+   "items": [
+    {
+     "text": "Inscribed angle theorem",
+     "h_rel": 0.094,
+     "x_rel": 0.22,
+     "y_rel": 0.04
+    },
+    {
+     "text": "P2:",
+     "h_rel": 0.037,
+     "x_rel": 0.32,
+     "y_rel": 0.42
+    }
+   ]
+  },
+  {
+   "t": 460.83,
+   "at": "07:40",
+   "items": [
+    {
+     "text": "Inscribed angle theorem",
+     "h_rel": 0.094,
+     "x_rel": 0.22,
+     "y_rel": 0.04
+    },
+    {
+     "text": "2A",
+     "h_rel": 0.033,
+     "x_rel": 0.51,
+     "y_rel": 0.34
+    }
+   ]
+  },
+  {
+   "t": 475.83,
+   "at": "07:55",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.054,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.05,
+     "x_rel": 0.71,
+     "y_rel": 0.18
+    },
+    {
+     "text": "Slope=",
+     "h_rel": 0.075,
+     "x_rel": 0.52,
+     "y_rel": 0.2
+    },
+    {
+     "text": "/m2",
+     "h_rel": 0.056,
+     "x_rel": 0.71,
+     "y_rel": 0.25
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.056,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·U1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    },
+    {
+     "text": "16kg",
+     "h_rel": 0.065,
+     "x_rel": 0.75,
+     "y_rel": 0.62
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.062,
+     "x_rel": 0.63,
+     "y_rel": 0.66
+    },
+    {
+     "text": "1.99",
+     "h_rel": 0.048,
+     "x_rel": 0.64,
+     "y_rel": 0.73
+    },
+    {
+     "text": "0.05",
+     "h_rel": 0.046,
+     "x_rel": 0.76,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 490.83,
+   "at": "08:10",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.054,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.054,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·V1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    },
+    {
+     "text": "26",
+     "h_rel": 0.031,
+     "x_rel": 0.42,
+     "y_rel": 0.7
+    }
+   ]
+  },
+  {
+   "t": 496.62,
+   "at": "08:16",
+   "items": [
+    {
+     "text": "Mass ratio =16:1",
+     "h_rel": 0.06,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.05,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.056,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·U1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    }
+   ]
+  },
+  {
+   "t": 505.83,
+   "at": "08:25",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.05,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.056,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "C=√m1·U1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    }
+   ]
+  },
+  {
+   "t": 520.83,
+   "at": "08:40",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.054,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "20",
+     "h_rel": 0.052,
+     "x_rel": 0.4,
+     "y_rel": 0.07
+    },
+    {
+     "text": "20",
+     "h_rel": 0.052,
+     "x_rel": 0.51,
+     "y_rel": 0.06
+    },
+    {
+     "text": "20",
+     "h_rel": 0.044,
+     "x_rel": 0.62,
+     "y_rel": 0.13
+    },
+    {
+     "text": "20",
+     "h_rel": 0.046,
+     "x_rel": 0.31,
+     "y_rel": 0.17
+    },
+    {
+     "text": "20",
+     "h_rel": 0.052,
+     "x_rel": 0.69,
+     "y_rel": 0.26
+    },
+    {
+     "text": "20",
+     "h_rel": 0.056,
+     "x_rel": 0.26,
+     "y_rel": 0.33
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.054,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·U1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    },
+    {
+     "text": "20",
+     "h_rel": 0.05,
+     "x_rel": 0.26,
+     "y_rel": 0.5
+    },
+    {
+     "text": "20",
+     "h_rel": 0.05,
+     "x_rel": 0.69,
+     "y_rel": 0.57
+    },
+    {
+     "text": "20",
+     "h_rel": 0.044,
+     "x_rel": 0.31,
+     "y_rel": 0.66
+    },
+    {
+     "text": "20",
+     "h_rel": 0.044,
+     "x_rel": 0.62,
+     "y_rel": 0.71
+    },
+    {
+     "text": "20",
+     "h_rel": 0.046,
+     "x_rel": 0.41,
+     "y_rel": 0.76
+    },
+    {
+     "text": "20",
+     "h_rel": 0.05,
+     "x_rel": 0.51,
+     "y_rel": 0.77
+    }
+   ]
+  },
+  {
+   "t": 535.83,
+   "at": "08:55",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.035,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "√m2·U2",
+     "h_rel": 0.025,
+     "x_rel": 0.78,
+     "y_rel": 0.01
+    },
+    {
+     "text": "20+20+20+..·+20<2π",
+     "h_rel": 0.058,
+     "x_rel": 0.03,
+     "y_rel": 0.05
+    },
+    {
+     "text": "29",
+     "h_rel": 0.019,
+     "x_rel": 0.7,
+     "y_rel": 0.04
+    },
+    {
+     "text": "29",
+     "h_rel": 0.017,
+     "x_rel": 0.76,
+     "y_rel": 0.03
+    },
+    {
+     "text": "Max number of times?",
+     "h_rel": 0.054,
+     "x_rel": 0.03,
+     "y_rel": 0.17
+    }
+   ]
+  },
+  {
+   "t": 550.83,
+   "at": "09:10",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.046,
+     "x_rel": 0.5,
+     "y_rel": 0.0
+    },
+    {
+     "text": "20+20+20+..·+20<2π",
+     "h_rel": 0.06,
+     "x_rel": 0.03,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Max number of times?",
+     "h_rel": 0.054,
+     "x_rel": 0.03,
+     "y_rel": 0.17
+    },
+    {
+     "text": "N·θ<π",
+     "h_rel": 0.079,
+     "x_rel": 0.19,
+     "y_rel": 0.31
+    },
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.067,
+     "x_rel": 0.03,
+     "y_rel": 0.42
+    },
+    {
+     "text": "2·(0.01)=0.02<πT",
+     "h_rel": 0.062,
+     "x_rel": 0.19,
+     "y_rel": 0.58
+    }
+   ]
+  },
+  {
+   "t": 565.83,
+   "at": "09:25",
+   "items": [
+    {
+     "text": "Mass ratio = 16:1",
+     "h_rel": 0.046,
+     "x_rel": 0.5,
+     "y_rel": 0.0
+    },
+    {
+     "text": "/m·v2",
+     "h_rel": 0.023,
+     "x_rel": 0.78,
+     "y_rel": 0.01
+    },
+    {
+     "text": "20+20+20+...+20<2π",
+     "h_rel": 0.06,
+     "x_rel": 0.03,
+     "y_rel": 0.05
+    },
+    {
+     "text": "20",
+     "h_rel": 0.019,
+     "x_rel": 0.7,
+     "y_rel": 0.04
+    },
+    {
+     "text": "Max number of times?",
+     "h_rel": 0.054,
+     "x_rel": 0.03,
+     "y_rel": 0.17
+    },
+    {
+     "text": "N·0<π",
+     "h_rel": 0.073,
+     "x_rel": 0.19,
+     "y_rel": 0.31
+    },
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.067,
+     "x_rel": 0.03,
+     "y_rel": 0.42
+    },
+    {
+     "text": "314·(0.01) =3.14< T",
+     "h_rel": 0.067,
+     "x_rel": 0.15,
+     "y_rel": 0.58
+    },
+    {
+     "text": "#Collisions:0",
+     "h_rel": 0.056,
+     "x_rel": 0.7,
+     "y_rel": 0.56
+    },
+    {
+     "text": "1 kg",
+     "h_rel": 0.04,
+     "x_rel": 0.7,
+     "y_rel": 0.72
+    }
+   ]
+  },
+  {
+   "t": 579.51,
+   "at": "09:39",
+   "items": [
+    {
+     "text": "But what is 0?",
+     "h_rel": 0.067,
+     "x_rel": 0.17,
+     "y_rel": 0.33
+    }
+   ]
+  },
+  {
+   "t": 596.63,
+   "at": "09:56",
+   "items": [
+    {
+     "text": "Mass ratio = 100 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·V2",
+     "h_rel": 0.05,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "run",
+     "h_rel": 0.044,
+     "x_rel": 0.16,
+     "y_rel": 0.19
+    },
+    {
+     "text": "tan(0)",
+     "h_rel": 0.058,
+     "x_rel": 0.01,
+     "y_rel": 0.21
+    },
+    {
+     "text": "rise",
+     "h_rel": 0.044,
+     "x_rel": 0.64,
+     "y_rel": 0.21
+    },
+    {
+     "text": "m1",
+     "h_rel": 0.056,
+     "x_rel": 0.8,
+     "y_rel": 0.21
+    },
+    {
+     "text": "-rise",
+     "h_rel": 0.058,
+     "x_rel": 0.15,
+     "y_rel": 0.24
+    },
+    {
+     "text": "Slope",
+     "h_rel": 0.075,
+     "x_rel": 0.51,
+     "y_rel": 0.23
+    },
+    {
+     "text": "-10",
+     "h_rel": 0.05,
+     "x_rel": 0.89,
+     "y_rel": 0.24
+    },
+    {
+     "text": "run",
+     "h_rel": 0.044,
+     "x_rel": 0.64,
+     "y_rel": 0.29
+    },
+    {
+     "text": "/m2",
+     "h_rel": 0.065,
+     "x_rel": 0.78,
+     "y_rel": 0.28
+    },
+    {
+     "text": "c=√m1·U1",
+     "h_rel": 0.058,
+     "x_rel": 0.82,
+     "y_rel": 0.44
+    }
+   ]
+  },
+  {
+   "t": 611.63,
+   "at": "10:11",
+   "items": [
+    {
+     "text": "Mass ratio",
+     "h_rel": 0.079,
+     "x_rel": 0.03,
+     "y_rel": 0.05
+    },
+    {
+     "text": "θ formula",
+     "h_rel": 0.083,
+     "x_rel": 0.35,
+     "y_rel": 0.07
+    }
+   ]
+  },
+  {
+   "t": 622.58,
+   "at": "10:22",
+   "items": [
+    {
+     "text": "Mass ratio",
+     "h_rel": 0.083,
+     "x_rel": 0.03,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ formula",
+     "h_rel": 0.083,
+     "x_rel": 0.36,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ value",
+     "h_rel": 0.085,
+     "x_rel": 0.71,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1:m2",
+     "h_rel": 0.06,
+     "x_rel": 0.09,
+     "y_rel": 0.17
+    },
+    {
+     "text": "arctan(/m2/ √m1)",
+     "h_rel": 0.085,
+     "x_rel": 0.32,
+     "y_rel": 0.16
+    },
+    {
+     "text": "100 :1",
+     "h_rel": 0.056,
+     "x_rel": 0.1,
+     "y_rel": 0.29
+    },
+    {
+     "text": "arctan(1/10)",
+     "h_rel": 0.065,
+     "x_rel": 0.37,
+     "y_rel": 0.28
+    },
+    {
+     "text": "0.0996686524..:",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.29
+    },
+    {
+     "text": "10,000 : 1",
+     "h_rel": 0.056,
+     "x_rel": 0.08,
+     "y_rel": 0.39
+    },
+    {
+     "text": "arctan(1/100)",
+     "h_rel": 0.071,
+     "x_rel": 0.36,
+     "y_rel": 0.39
+    },
+    {
+     "text": "0.0099996666. .",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.4
+    },
+    {
+     "text": "1,000,000 : 1",
+     "h_rel": 0.05,
+     "x_rel": 0.06,
+     "y_rel": 0.51
+    },
+    {
+     "text": "arctan(1/1, 000)",
+     "h_rel": 0.062,
+     "x_rel": 0.34,
+     "y_rel": 0.5
+    },
+    {
+     "text": "0.0009999996..",
+     "h_rel": 0.048,
+     "x_rel": 0.68,
+     "y_rel": 0.51
+    },
+    {
+     "text": "100,000,000 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.04,
+     "y_rel": 0.61
+    },
+    {
+     "text": "arctan(1/10, 000)",
+     "h_rel": 0.069,
+     "x_rel": 0.33,
+     "y_rel": 0.61
+    },
+    {
+     "text": "10,000,000,000 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.02,
+     "y_rel": 0.72
+    },
+    {
+     "text": "arctan(1/100, 000)",
+     "h_rel": 0.067,
+     "x_rel": 0.33,
+     "y_rel": 0.72
+    }
+   ]
+  },
+  {
+   "t": 626.63,
+   "at": "10:26",
+   "items": [
+    {
+     "text": "Mass ratio",
+     "h_rel": 0.083,
+     "x_rel": 0.03,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ formula",
+     "h_rel": 0.083,
+     "x_rel": 0.36,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ value",
+     "h_rel": 0.085,
+     "x_rel": 0.71,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1:m2",
+     "h_rel": 0.06,
+     "x_rel": 0.09,
+     "y_rel": 0.17
+    },
+    {
+     "text": "arctan(/m2/ √m1)",
+     "h_rel": 0.085,
+     "x_rel": 0.32,
+     "y_rel": 0.16
+    },
+    {
+     "text": "100 :1",
+     "h_rel": 0.056,
+     "x_rel": 0.1,
+     "y_rel": 0.29
+    },
+    {
+     "text": "arctan(1/10)",
+     "h_rel": 0.065,
+     "x_rel": 0.37,
+     "y_rel": 0.28
+    },
+    {
+     "text": "0.0996686524...",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.29
+    },
+    {
+     "text": "10,000 : 1",
+     "h_rel": 0.056,
+     "x_rel": 0.08,
+     "y_rel": 0.39
+    },
+    {
+     "text": "arctan(1/100)",
+     "h_rel": 0.071,
+     "x_rel": 0.36,
+     "y_rel": 0.39
+    },
+    {
+     "text": "0.0099996666. .",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.4
+    },
+    {
+     "text": "1,000,000 : 1",
+     "h_rel": 0.05,
+     "x_rel": 0.06,
+     "y_rel": 0.51
+    },
+    {
+     "text": "arctan(1/1, 000)",
+     "h_rel": 0.062,
+     "x_rel": 0.34,
+     "y_rel": 0.5
+    },
+    {
+     "text": "0.0009999996..",
+     "h_rel": 0.048,
+     "x_rel": 0.68,
+     "y_rel": 0.51
+    },
+    {
+     "text": "100,000,000 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.04,
+     "y_rel": 0.61
+    },
+    {
+     "text": "arctan(1/10, 000)",
+     "h_rel": 0.075,
+     "x_rel": 0.33,
+     "y_rel": 0.61
+    },
+    {
+     "text": "0.0000999999...",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.62
+    },
+    {
+     "text": "10,000,000,000 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.02,
+     "y_rel": 0.72
+    },
+    {
+     "text": "arctan(1/100, 000)",
+     "h_rel": 0.067,
+     "x_rel": 0.33,
+     "y_rel": 0.72
+    },
+    {
+     "text": "0.0000099999...",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.73
+    }
+   ]
+  },
+  {
+   "t": 641.63,
+   "at": "10:41",
+   "items": [
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.056,
+     "x_rel": 0.22,
+     "y_rel": 0.05
+    },
+    {
+     "text": "N . 0<π= 3.1415926536..",
+     "h_rel": 0.075,
+     "x_rel": 0.34,
+     "y_rel": 0.16
+    },
+    {
+     "text": "1·(0.01) =0.01 < T",
+     "h_rel": 0.073,
+     "x_rel": 0.35,
+     "y_rel": 0.37
+    },
+    {
+     "text": "1·(0.0099996667)=0.0099996667<π",
+     "h_rel": 0.058,
+     "x_rel": 0.21,
+     "y_rel": 0.48
+    },
+    {
+     "text": "θ = arctan(1/100)",
+     "h_rel": 0.062,
+     "x_rel": 0.21,
+     "y_rel": 0.61
+    }
+   ]
+  },
+  {
+   "t": 678.53,
+   "at": "11:18",
+   "items": [
+    {
+     "text": "Mass ratio",
+     "h_rel": 0.083,
+     "x_rel": 0.03,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ formula",
+     "h_rel": 0.083,
+     "x_rel": 0.35,
+     "y_rel": 0.04
+    },
+    {
+     "text": "θ value",
+     "h_rel": 0.085,
+     "x_rel": 0.71,
+     "y_rel": 0.04
+    },
+    {
+     "text": "m1:m2",
+     "h_rel": 0.05,
+     "x_rel": 0.09,
+     "y_rel": 0.17
+    },
+    {
+     "text": "arctan(√m2/√m1)",
+     "h_rel": 0.069,
+     "x_rel": 0.32,
+     "y_rel": 0.17
+    },
+    {
+     "text": "100:",
+     "h_rel": 0.052,
+     "x_rel": 0.1,
+     "y_rel": 0.29
+    },
+    {
+     "text": "arctan(1/10)",
+     "h_rel": 0.062,
+     "x_rel": 0.37,
+     "y_rel": 0.28
+    },
+    {
+     "text": "0.0996686524",
+     "h_rel": 0.05,
+     "x_rel": 0.68,
+     "y_rel": 0.29
+    },
+    {
+     "text": "10,000 : 1",
+     "h_rel": 0.056,
+     "x_rel": 0.08,
+     "y_rel": 0.39
+    },
+    {
+     "text": "arctan(1/100)",
+     "h_rel": 0.062,
+     "x_rel": 0.36,
+     "y_rel": 0.39
+    },
+    {
+     "text": "0.0099996666. ..~ 0.01",
+     "h_rel": 0.054,
+     "x_rel": 0.66,
+     "y_rel": 0.4
+    },
+    {
+     "text": "1,000,000 : 1",
+     "h_rel": 0.06,
+     "x_rel": 0.05,
+     "y_rel": 0.5
+    },
+    {
+     "text": "arctan(1/1,000)",
+     "h_rel": 0.056,
+     "x_rel": 0.35,
+     "y_rel": 0.51
+    },
+    {
+     "text": "0.0009999996..",
+     "h_rel": 0.054,
+     "x_rel": 0.68,
+     "y_rel": 0.51
+    },
+    {
+     "text": "100,000,000 :",
+     "h_rel": 0.048,
+     "x_rel": 0.04,
+     "y_rel": 0.62
+    },
+    {
+     "text": "arctan(1/10,000)",
+     "h_rel": 0.06,
+     "x_rel": 0.34,
+     "y_rel": 0.61
+    },
+    {
+     "text": "0.0000999999.",
+     "h_rel": 0.048,
+     "x_rel": 0.68,
+     "y_rel": 0.62
+    },
+    {
+     "text": "10,000,000,000",
+     "h_rel": 0.048,
+     "x_rel": 0.02,
+     "y_rel": 0.73
+    },
+    {
+     "text": "arctan(1/100, 000)",
+     "h_rel": 0.067,
+     "x_rel": 0.33,
+     "y_rel": 0.72
+    },
+    {
+     "text": "0.0000099999.",
+     "h_rel": 0.05,
+     "x_rel": 0.68,
+     "y_rel": 0.73
+    }
+   ]
+  },
+  {
+   "t": 691.35,
+   "at": "11:31",
+   "items": [
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.056,
+     "x_rel": 0.22,
+     "y_rel": 0.05
+    },
+    {
+     "text": "N . 0<π= 3.1415926536..",
+     "h_rel": 0.075,
+     "x_rel": 0.34,
+     "y_rel": 0.16
+    },
+    {
+     "text": "1,197.(0.001) =1.197 < T",
+     "h_rel": 0.067,
+     "x_rel": 0.28,
+     "y_rel": 0.37
+    },
+    {
+     "text": "1,197·(0.0009999997)=1.1969996010 <T",
+     "h_rel": 0.058,
+     "x_rel": 0.15,
+     "y_rel": 0.48
+    },
+    {
+     "text": "θ = arctan(1/1,000)",
+     "h_rel": 0.062,
+     "x_rel": 0.19,
+     "y_rel": 0.61
+    }
+   ]
+  },
+  {
+   "t": 693.53,
+   "at": "11:33",
+   "items": [
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.056,
+     "x_rel": 0.23,
+     "y_rel": 0.05
+    },
+    {
+     "text": "N . 0<π= 3.1415926536..",
+     "h_rel": 0.075,
+     "x_rel": 0.34,
+     "y_rel": 0.16
+    },
+    {
+     "text": "2,853·(0.001)=2.853<πT",
+     "h_rel": 0.056,
+     "x_rel": 0.27,
+     "y_rel": 0.38
+    },
+    {
+     "text": "2,853·(0.0009999997)=2.8529990490< π",
+     "h_rel": 0.058,
+     "x_rel": 0.15,
+     "y_rel": 0.48
+    },
+    {
+     "text": "θ = arctan(1/1,000)",
+     "h_rel": 0.056,
+     "x_rel": 0.2,
+     "y_rel": 0.61
+    }
+   ]
+  },
+  {
+   "t": 708.53,
+   "at": "11:48",
+   "items": [
+    {
+     "text": "3,141·(0.001) =3.141 < πT",
+     "h_rel": 0.042,
+     "x_rel": 0.2,
+     "y_rel": 0.06
+    },
+    {
+     "text": "# Collisions: 0",
+     "h_rel": 0.067,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "3,141·(0.0009999997)=3.1409989530<π",
+     "h_rel": 0.042,
+     "x_rel": 0.13,
+     "y_rel": 0.12
+    },
+    {
+     "text": "0 = arctan(1/1,000)",
+     "h_rel": 0.052,
+     "x_rel": 0.16,
+     "y_rel": 0.19
+    },
+    {
+     "text": "1,000,000 kg",
+     "h_rel": 0.062,
+     "x_rel": 0.4,
+     "y_rel": 0.32
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.058,
+     "x_rel": 0.29,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 725.98,
+   "at": "12:05",
+   "items": [
+    {
+     "text": "tan（)",
+     "h_rel": 0.035,
+     "x_rel": 0.32,
+     "y_rel": 0.04
+    },
+    {
+     "text": "f（x)=",
+     "h_rel": 0.035,
+     "x_rel": 0.47,
+     "y_rel": 0.06
+    },
+    {
+     "text": "For small c",
+     "h_rel": 0.06,
+     "x_rel": 0.65,
+     "y_rel": 0.05
+    },
+    {
+     "text": "(e.g.  =0.001)",
+     "h_rel": 0.054,
+     "x_rel": 0.65,
+     "y_rel": 0.11
+    },
+    {
+     "text": "arctan(c)",
+     "h_rel": 0.042,
+     "x_rel": 0.46,
+     "y_rel": 0.17
+    },
+    {
+     "text": "arctan(a)α",
+     "h_rel": 0.06,
+     "x_rel": 0.63,
+     "y_rel": 0.27
+    },
+    {
+     "text": "π/8",
+     "h_rel": 0.031,
+     "x_rel": 0.25,
+     "y_rel": 0.44
+    },
+    {
+     "text": "π/4",
+     "h_rel": 0.033,
+     "x_rel": 0.32,
+     "y_rel": 0.44
+    },
+    {
+     "text": "3π/8",
+     "h_rel": 0.031,
+     "x_rel": 0.38,
+     "y_rel": 0.44
+    },
+    {
+     "text": "π/2",
+     "h_rel": 0.031,
+     "x_rel": 0.46,
+     "y_rel": 0.44
+    }
+   ]
+  },
+  {
+   "t": 747.8,
+   "at": "12:27",
+   "items": [
+    {
+     "text": "height",
+     "h_rel": 0.067,
+     "x_rel": 0.71,
+     "y_rel": 0.07
+    },
+    {
+     "text": "tan(θ)",
+     "h_rel": 0.067,
+     "x_rel": 0.57,
+     "y_rel": 0.1
+    },
+    {
+     "text": "width",
+     "h_rel": 0.065,
+     "x_rel": 0.72,
+     "y_rel": 0.14
+    },
+    {
+     "text": "U",
+     "h_rel": 0.027,
+     "x_rel": 0.58,
+     "y_rel": 0.45
+    }
+   ]
+  },
+  {
+   "t": 751.4,
+   "at": "12:31",
+   "items": [
+    {
+     "text": "height",
+     "h_rel": 0.067,
+     "x_rel": 0.71,
+     "y_rel": 0.07
+    },
+    {
+     "text": "tan(0)",
+     "h_rel": 0.067,
+     "x_rel": 0.57,
+     "y_rel": 0.1
+    },
+    {
+     "text": "width",
+     "h_rel": 0.065,
+     "x_rel": 0.72,
+     "y_rel": 0.14
+    }
+   ]
+  },
+  {
+   "t": 778.65,
+   "at": "12:58",
+   "items": [
+    {
+     "text": "Mass ratio = 10,000 : 1",
+     "h_rel": 0.054,
+     "x_rel": 0.01,
+     "y_rel": 0.02
+    },
+    {
+     "text": "y=√m2·U2",
+     "h_rel": 0.054,
+     "x_rel": 0.5,
+     "y_rel": 0.01
+    },
+    {
+     "text": "Endzone",
+     "h_rel": 0.054,
+     "x_rel": 0.88,
+     "y_rel": 0.39
+    },
+    {
+     "text": "c=√m1·V1",
+     "h_rel": 0.056,
+     "x_rel": 0.82,
+     "y_rel": 0.45
+    },
+    {
+     "text": "313·(0.01)=3.13<T",
+     "h_rel": 0.042,
+     "x_rel": 0.65,
+     "y_rel": 0.65
+    },
+    {
+     "text": "313.(0.0099996667)=3.1298956729<π",
+     "h_rel": 0.042,
+     "x_rel": 0.56,
+     "y_rel": 0.72
+    }
+   ]
+  },
+  {
+   "t": 802.3,
+   "at": "13:22",
+   "items": [
+    {
+     "text": "To sum up:",
+     "h_rel": 0.085,
+     "x_rel": 0.37,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Energy",
+     "h_rel": 0.092,
+     "x_rel": 0.26,
+     "y_rel": 0.3
+    },
+    {
+     "text": "2m(u) + ±m2(u) = const.",
+     "h_rel": 0.123,
+     "x_rel": 0.16,
+     "y_rel": 0.38
+    },
+    {
+     "text": "Momentum",
+     "h_rel": 0.079,
+     "x_rel": 0.21,
+     "y_rel": 0.61
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.052,
+     "x_rel": 0.21,
+     "y_rel": 0.68
+    }
+   ]
+  },
+  {
+   "t": 803.28,
+   "at": "13:23",
+   "items": [
+    {
+     "text": "To sum up:",
+     "h_rel": 0.085,
+     "x_rel": 0.37,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Energy",
+     "h_rel": 0.094,
+     "x_rel": 0.26,
+     "y_rel": 0.3
+    },
+    {
+     "text": "2m(u) + ±m2(u) = const.",
+     "h_rel": 0.123,
+     "x_rel": 0.16,
+     "y_rel": 0.38
+    },
+    {
+     "text": "Momentum",
+     "h_rel": 0.079,
+     "x_rel": 0.21,
+     "y_rel": 0.61
+    },
+    {
+     "text": "m1U1+m2U2=const.",
+     "h_rel": 0.052,
+     "x_rel": 0.21,
+     "y_rel": 0.68
+    }
+   ]
+  },
+  {
+   "t": 834.27,
+   "at": "13:54",
+   "items": [
+    {
+     "text": "To sum up:",
+     "h_rel": 0.087,
+     "x_rel": 0.37,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.075,
+     "x_rel": 0.17,
+     "y_rel": 0.22
+    },
+    {
+     "text": "N . 0< π= 3.1415926536...",
+     "h_rel": 0.085,
+     "x_rel": 0.31,
+     "y_rel": 0.35
+    },
+    {
+     "text": "3,141·(0.001) =3.141 < TT",
+     "h_rel": 0.069,
+     "x_rel": 0.23,
+     "y_rel": 0.61
+    }
+   ]
+  },
+  {
+   "t": 843.13,
+   "at": "14:03",
+   "items": [
+    {
+     "text": "To sum up:",
+     "h_rel": 0.087,
+     "x_rel": 0.37,
+     "y_rel": 0.05
+    },
+    {
+     "text": "Maximal integer?",
+     "h_rel": 0.062,
+     "x_rel": 0.24,
+     "y_rel": 0.2
+    },
+    {
+     "text": "N . 0<π= 3.1415926536...",
+     "h_rel": 0.081,
+     "x_rel": 0.35,
+     "y_rel": 0.29
+    },
+    {
+     "text": "3,141·(0.001) =3.141 < πT",
+     "h_rel": 0.056,
+     "x_rel": 0.29,
+     "y_rel": 0.5
+    },
+    {
+     "text": "3,141·(0.0009999997)=3.1409989530<π",
+     "h_rel": 0.054,
+     "x_rel": 0.17,
+     "y_rel": 0.6
+    },
+    {
+     "text": "θ = arctan(1/1,000)",
+     "h_rel": 0.067,
+     "x_rel": 0.21,
+     "y_rel": 0.71
+    }
+   ]
+  },
+  {
+   "t": 849.27,
+   "at": "14:09",
+   "items": [
+    {
+     "text": "Phase space",
+     "h_rel": 0.121,
+     "x_rel": 0.31,
+     "y_rel": 0.04
+    },
+    {
+     "text": "Howmany",
+     "h_rel": 0.052,
+     "x_rel": 0.13,
+     "y_rel": 0.42
+    },
+    {
+     "text": "d",
+     "h_rel": 0.035,
+     "x_rel": 0.39,
+     "y_rel": 0.43
+    },
+    {
+     "text": "collisions?",
+     "h_rel": 0.044,
+     "x_rel": 0.13,
+     "y_rel": 0.47
+    },
+    {
+     "text": "dt",
+     "h_rel": 0.048,
+     "x_rel": 0.39,
+     "y_rel": 0.48
+    },
+    {
+     "text": "10,000kg",
+     "h_rel": 0.048,
+     "x_rel": 0.19,
+     "y_rel": 0.53
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.05,
+     "x_rel": 0.12,
+     "y_rel": 0.57
+    },
+    {
+     "text": "do",
+     "h_rel": 0.052,
+     "x_rel": 0.37,
+     "y_rel": 0.58
+    },
+    {
+     "text": "dt",
+     "h_rel": 0.035,
+     "x_rel": 0.39,
+     "y_rel": 0.65
+    }
+   ]
+  },
+  {
+   "t": 869.71,
+   "at": "14:29",
+   "items": [
+    {
+     "text": "#Collisions:3",
+     "h_rel": 0.067,
+     "x_rel": 0.66,
+     "y_rel": 0.04
+    },
+    {
+     "text": "1,000.000",
+     "h_rel": 0.056,
+     "x_rel": 0.2,
+     "y_rel": 0.22
+    },
+    {
+     "text": "1003kg",
+     "h_rel": 0.079,
+     "x_rel": 0.24,
+     "y_rel": 0.31
+    },
+    {
+     "text": "1kg",
+     "h_rel": 0.06,
+     "x_rel": 0.12,
+     "y_rel": 0.49
+    }
+   ]
+  },
+  {
+   "t": 878.37,
+   "at": "14:38",
+   "items": [
+    {
+     "text": "Phase space",
+     "h_rel": 0.121,
+     "x_rel": 0.31,
+     "y_rel": 0.04
+    },
+    {
+     "text": "#Collisions: 3,141",
+     "h_rel": 0.035,
+     "x_rel": 0.31,
+     "y_rel": 0.25
+    },
+    {
+     "text": "Mass ratio = 100 : 1",
+     "h_rel": 0.035,
+     "x_rel": 0.55,
+     "y_rel": 0.23
+    },
+    {
+     "text": "1,000,000",
+     "h_rel": 0.042,
+     "x_rel": 0.29,
+     "y_rel": 0.31
+    },
+    {
+     "text": "100kg",
+     "h_rel": 0.046,
+     "x_rel": 0.31,
+     "y_rel": 0.34
+    },
+    {
+     "text": "Dynamics",
+     "h_rel": 0.1,
+     "x_rel": 0.04,
+     "y_rel": 0.66
+    },
+    {
+     "text": "Geometry",
+     "h_rel": 0.115,
+     "x_rel": 0.65,
+     "y_rel": 0.66
+    }
+   ]
+  },
+  {
+   "t": 887.2,
+   "at": "14:47",
+   "items": [
+    {
+     "text": "G.GALPERIN",
+     "h_rel": 0.029,
+     "x_rel": 0.28,
+     "y_rel": 0.07
+    },
+    {
+     "text": "R&C",
+     "h_rel": 0.069,
+     "x_rel": 0.68,
+     "y_rel": 0.06
+    },
+    {
+     "text": "crsity",
+     "h_rel": 0.015,
+     "x_rel": 0.42,
+     "y_rel": 0.12
+    },
+    {
+     "text": "E-mall: cfglux1.cs.elu.edu",
+     "h_rel": 0.031,
+     "x_rel": 0.28,
+     "y_rel": 0.14
+    },
+    {
+     "text": "PLAYINGPOOL WITHT",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.2
+    },
+    {
+     "text": "(THE NUMBER T FROM",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.23
+    },
+    {
+     "text": "ABILLIARDPOINTOFVIEW)",
+     "h_rel": 0.035,
+     "x_rel": 0.26,
+     "y_rel": 0.27
+    },
+    {
+     "text": " 9, 8003",
+     "h_rel": 0.021,
+     "x_rel": 0.36,
+     "y_rel": 0.32
+    },
+    {
+     "text": "DOI: 10.1070/RD2003v008n04ABEH000252",
+     "h_rel": 0.021,
+     "x_rel": 0.54,
+     "y_rel": 0.32
+    },
+    {
+     "text": "fg collisioes in a s",
+     "h_rel": 0.015,
+     "x_rel": 0.29,
+     "y_rel": 0.39
+    },
+    {
+     "text": "with two",
+     "h_rel": 0.015,
+     "x_rel": 0.47,
+     "y_rel": 0.39
+    },
+    {
+     "text": "?",
+     "h_rel": 0.037,
+     "x_rel": 0.66,
+     "y_rel": 0.54
+    },
+    {
+     "text": "It's irrational but well-rounded.",
+     "h_rel": 0.033,
+     "x_rel": 0.58,
+     "y_rel": 0.57
+    },
+    {
+     "text": "found on a printed T-shirt",
+     "h_rel": 0.033,
+     "x_rel": 0.63,
+     "y_rel": 0.6
+    },
+    {
+     "text": "1.Introduction",
+     "h_rel": 0.029,
+     "x_rel": 0.26,
+     "y_rel": 0.65
+    },
+    {
+     "text": "The remarkable book of V.I Arnold on diffeential quations 1] starts with the following sentenoe:",
+     "h_rel": 0.037,
+     "x_rel": 0.26,
+     "y_rel": 0.69
+    },
+    {
+     "text": "the problm is formulated and soed. The result of this article confrms Arnold’s idea to use config-",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.74
+    },
+    {
+     "text": "uration space for anotber problem, the problem of caleulating the mumber  with any precision.",
+     "h_rel": 0.033,
+     "x_rel": 0.26,
+     "y_rel": 0.76
+    },
+    {
+     "text": "There",
+     "h_rel": 0.021,
+     "x_rel": 0.28,
+     "y_rel": 0.79
+    }
+   ]
+  },
+  {
+   "t": 893.1,
+   "at": "14:53",
+   "items": []
+  },
+  {
+   "t": 905.85,
+   "at": "15:05",
+   "items": [
+    {
+     "text": " Clicky Stuffs",
+     "h_rel": 0.092,
+     "x_rel": 0.28,
+     "y_rel": 0.02
+    },
+    {
+     "text": "总共有多少次碰撞？",
+     "h_rel": 0.042,
+     "x_rel": 0.74,
+     "y_rel": 0.19
+    },
+    {
+     "text": "10,000 kg",
+     "h_rel": 0.048,
+     "x_rel": 0.82,
+     "y_rel": 0.27
+    },
+    {
+     "text": "3BluelBrown频道",
+     "h_rel": 0.052,
+     "x_rel": 0.03,
+     "y_rel": 0.3
+    },
+    {
+     "text": "个计数谜题的意外答案",
+     "h_rel": 0.042,
+     "x_rel": 0.44,
+     "y_rel": 0.31
+    },
+    {
+     "text": "1 kg",
+     "h_rel": 0.04,
+     "x_rel": 0.75,
+     "y_rel": 0.31
+    },
+    {
+     "text": "www.youtube.com/c/3blue1brown",
+     "h_rel": 0.048,
+     "x_rel": 0.03,
+     "y_rel": 0.34
+    },
+    {
+     "text": "(av40873215)",
+     "h_rel": 0.044,
+     "x_rel": 0.42,
+     "y_rel": 0.34
+    },
+    {
+     "text": "space.bilibili.com/88461692",
+     "h_rel": 0.05,
+     "x_rel": 0.03,
+     "y_rel": 0.38
+    },
+    {
+     "text": "youtu.be/HEfHFsfGXjs",
+     "h_rel": 0.052,
+     "x_rel": 0.42,
+     "y_rel": 0.38
+    },
+    {
+     "text": "Funded by the community, with special thanks to:",
+     "h_rel": 0.048,
+     "x_rel": 0.23,
+     "y_rel": 0.47
+    },
+    {
+     "text": "Hal Hildebrand",
+     "h_rel": 0.035,
+     "x_rel": 0.24,
+     "y_rel": 0.55
+    },
+    {
+     "text": "Jeff Straathof",
+     "h_rel": 0.048,
+     "x_rel": 0.51,
+     "y_rel": 0.54
+    },
+    {
+     "text": "David Clark",
+     "h_rel": 0.042,
+     "x_rel": 0.78,
+     "y_rel": 0.54
+    },
+    {
+     "text": "Eryq Ouithaqueue",
+     "h_rel": 0.042,
+     "x_rel": 0.23,
+     "y_rel": 0.6
+    },
+    {
+     "text": "Britt Selvitelle",
+     "h_rel": 0.048,
+     "x_rel": 0.5,
+     "y_rel": 0.6
+    },
+    {
+     "text": "Luc Ritchie",
+     "h_rel": 0.044,
+     "x_rel": 0.78,
+     "y_rel": 0.6
+    },
+    {
+     "text": "Kanan Gill",
+     "h_rel": 0.042,
+     "x_rel": 0.26,
+     "y_rel": 0.67
+    },
+    {
+     "text": "FedericoLebron",
+     "h_rel": 0.042,
+     "x_rel": 0.5,
+     "y_rel": 0.67
+    },
+    {
+     "text": "Ludwig Schubert",
+     "h_rel": 0.048,
+     "x_rel": 0.75,
+     "y_rel": 0.66
+    },
+    {
+     "text": "Joseph Kelly",
+     "h_rel": 0.054,
+     "x_rel": 0.25,
+     "y_rel": 0.72
+    },
+    {
+     "text": "Roy Larson",
+     "h_rel": 0.054,
+     "x_rel": 0.52,
+     "y_rel": 0.72
+    },
+    {
+     "text": "Mrton Vaitkus",
+     "h_rel": 0.054,
+     "x_rel": 0.76,
+     "y_rel": 0.72
+    },
+    {
+     "text": "在Patreon上赞助",
+     "h_rel": 0.042,
+     "x_rel": 0.03,
+     "y_rel": 0.78
+    },
+    {
+     "text": "ArtIanuzzi",
+     "h_rel": 0.048,
+     "x_rel": 0.26,
+     "y_rel": 0.79
+    },
+    {
+     "text": "Soekul",
+     "h_rel": 0.05,
+     "x_rel": 0.54,
+     "y_rel": 0.79
+    },
+    {
+     "text": "Jan Pijpers",
+     "h_rel": 0.058,
+     "x_rel": 0.78,
+     "y_rel": 0.78
+    }
+   ]
+  }
+ ],
+ "frames_with_text_share": 0.986,
+ "big_text_frames_share": 0.11,
+ "median_text_h_rel": 0.05
+}

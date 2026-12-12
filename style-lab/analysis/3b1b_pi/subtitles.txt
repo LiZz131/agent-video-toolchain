@@ -1,0 +1,291 @@
+[00:04] 上期视频里我留给了你们一个问题  ||  LastvideoI leftyouwith apuzzle.
+[00:06] 在一个完全理想化的世界中有两个滑块  ||  Thesetupinvolvestwoslidingblocks inaperfectlyidealizedworld,
+[00:10] 那里没有摩擦所有的碰撞也都是弹性的  ||  where there'snofriction,and allcollisions areperfectly elastic,
+[00:13] 换言之没有能量损失  ||  meaningno energy is lost.
+[00:15]   ||  # Collisions: 0
+[00:15] 将大滑块往静止的小滑块上面撞  ||  One block is sent towards another smaller one,which starts off stationary,
+[00:19] 小块就会在大块和一道墙之间来回振荡  ||  andthere'sawallbehinditsothatthesmallblockbouncesbackandforth
+[00:23] 直到大滑块的动量足以掉头  ||  untilitredirectsthebigblock'smomentumenoughtofullyturnaround,
+[00:27] 远离那道墙  ||  sailing away from the wall.
+[00:28] 如果第一块的质量是第二块质量的100的某次方倍  ||  Ifthatfirstblockhasamasswhichisapowerof1ootimesthemassofthesecond，
+[00:33] 比如说是100万倍  ||  for example,10oooo0 times as much,
+[00:36] 那么一个惊人的结果就会突然出现  ||  aninsanelysurprisingfactpoppedout:
+[00:38] 滑块和滑块加上滑块和墙之间的碰撞总数  ||  The total numberof collisions,including thosebetween the second mass and the wall,
+[00:42] 和T的前几位数字刚好相等  ||  has the same startingdigits asT.
+[00:45] 在这个例子中就是3141次碰撞  ||  In this example,that's 3141 collisions.
+[00:48] 而如果质量是1万亿倍  ||  If that first blockwas a trillion times the mass,
+[00:51] 那么就会有3141592次碰撞  ||  it would be 3141592 collisions before this happens,
+[00:57] 其中绝大多数都发生在一个不现实的巨大爆发中  ||  almost allofwhichhappeninonehugeunrealisticburst.
+[01:00] 说到意料之外的大爆发  ||  And speaking ofunexpectedly big bursts,
+[01:02] 上次视频发布后仅过了很短一段时间  ||  intheshorttimesincethatvideowentout,
+[01:04] 很多人都分享了他们的答案解题步骤以及模拟方法  ||  lots of people havebeen sharing solutions,attempts,and simulations,
+[01:08] 这真是太棒了  ||   subscribe all 26 comments navigate by which is awesome.
+[01:10] 所以这究竟是怎么回事呢？  ||  Sowhydoes thishappen?!
+[01:12] 为什么T会如此意外地出现  ||  Whyshouldπshowupinsuchan unexpectedplace,
+[01:14] 表现方式也如此意外呢？  ||  andinsuchanunexpectedmanner?
+[01:17] 这节课最重要地是学会相空间  ||  Foremost, this is a lesson about using“phase space",
+[01:19] 也常被叫做构形空间  ||  alsocommonly called"configuration space",，
+[01:21] 并用它解决问题  ||  to solve problems.
+[01:23] 所以请放心  ||  So rest assured that
+[01:24] 你不只是在学一些关于计算T的偏门算法  ||  you're notjustlearning about some esoteric algorithmfor T,
+[01:27] 这个技巧也是许多其他领域的核心  ||  thistactichereiscoretomanyotherfields,
+[01:30] 是个你值得掌握的工具  ||  and it's a useful tool to keep in your belt.
+[01:32] 首先当一个滑块撞到另一个滑块时  ||  To start,when one block hits another,
+[01:34] 如何算出碰撞后每一块的速度呢？  ||  howdoyoufigureoutthevelocityofeachoneafterthecollision?
+[01:38] 关键是应用能量守恒和动量守恒  ||  Thekey is touse theconservation ofenergy，together with theconservation of momentum.
+[01:43] 设它们的质量分别为m1m2  ||  Let's go ahead and calltheir masses m and m2,
+[01:46] 速度是V1V2  ||  and their velocities V1 and v2,
+[01:49] 在整个过程中作为变量会不断变化  ||  whichwillbethevariableschangingthroughouttheprocess.
+[01:52] 在任何时刻总动能为mv²/2+m2V22/2  ||  2+1/2m2V2² At anygiven point,the total kineticenergyis1/2mv1
+[02:01] 虽然在滑块撞来撞去时V1V2会不断发生变化  ||  Soeven thoughVandv2will bechangingas theblocksgetbumpedaround,
+[02:05] 但这个表达式的值一定是常数  ||  thevalueofthisexpressionmustremainconstant.
+[02:10] 两个滑块的总动量为m1V+m2V2  ||  The total momentum of the two blocks is miv1+m2V2-
+[02:16] 同样在滑块相撞时它也是常数  ||  This alsohas toremains constant when theblockshit each other,
+[02:19] 但是它会在第二块从墙上弹开时发生变化  ||  butitcanchangeasthesecondblockbouncesoffthewall.
+[02:22] 在现实中第二块会在这次碰撞中把动量转移给墙  ||  Inreality,thesecondblockwouldtransferitsmomentumtothewallduringthiscollision.
+[02:26] 我们再次作理想化处理  ||  And againwe're beingidealistic,
+[02:28] 假设墙有无穷大的质量  ||  say thinking of the wall as having infinite mass,
+[02:31] 所以这次动量转移并不会实际上移动那堵墙  ||  sosuch a momentum transferwon't actuallymove thewall.
+[02:35] 好了我们有了两个方程两个未知数  ||  Sohere,wehavetwoequations and twounknowns.
+[02:38] 要想利用好这些我们试试看通过绘图来表达方程组  ||  Toput these to use,try drawing a picture torepresent the equations.
+[02:42] 你也许会首先注意到这个能量守恒  ||  You might start by focusing on this energy equation.
+[02:45] 因为v和v2是在变化的  ||  Since V1 and v2 are changing,
+[02:47] 所以你也许会想用坐标平面来表达：  ||  maybeyouthinktorepresenttheequationonacoordinateplane
+[02:50] x坐标代表v1y坐标代表v2  ||  wherexis equal tov1,and y isequal to v2
+[02:54] 所以在这个平面上的每个点代表两个滑块各自的速度  ||  Soindividualpointsonthisplaneencodethepairofvelocitiesofourblock.
+[02:59] 这样能量守恒定律代表一个椭圆  ||  Inthatcase,theenergy equationrepresentsan ellipse,
+[03:02] 上面的每一点告诉你一对速度  ||  whereeachpoint of this ellipsegivesyou apair ofvelocities,
+[03:06] 而它们的总动能是一样的  ||  all ofwhich correspond tothesame total kinetic energy.
+[03:10] 事实上我们可以把坐标改下  ||  Infact,let's actually change our coordinates a little bit
+[03:12] 画出一个完美的圆  ||  tomakethisintoaperfectcircle,
+[03:14] 毕竟我们就是要来寻找π的  ||  sinceweknowwe'reon a hunt for T.
+[03:17] 所以不是让x坐标代表v，而是让它代表√m*v1  ||  Instead of having the x-coordinate represent v,let it be sqrt(m)*v1,
+[03:23] 在这个例子中我们把×方向的拉伸了√10倍  ||  whichforthisexampleshownstretchesthefigureinthex-directionbysqrt(10).
+[03:27] 同样让y坐标代表√m2*V2  ||  Likewise, have the y-coordinate represent sqrt(m2)*v2.
+[03:32] 这样你再看能量守恒定律时  ||  That way,when you look at the conservation of energy equation,
+[03:35] 它代表%（x²+y²)是某些常数  ||  what it's saying is 1/2(x²+y²)=(some constant),
+[03:40] 也就是圆的方程  ||  which is the equationfor a circle,
+[03:42] 而具体是哪个圆取决于总能量  ||  which specific circle depends on the total energy,
+[03:45] 不过在我们的例子中并不是很重要  ||  but that actually doesn'tmatterfor our problem.
+[03:48] 在一开始  ||  At the beginning,
+[03:48] 第一个滑向左边第二个是静止的  ||  whenthefirstblockisslidingto theleft and thesecondoneisstationary，
+[03:52] 我们在圆周的最左端对吧  ||  we are at theleftmost point on the circle,right?
+[03:55] 此时x坐标是负的y坐标是0  ||  Where thex-coordinate is negative and they-coordinate is 0.
+[03:58] 那么碰撞后的那一瞬间怎么知道发生了什么  ||  What about right afterthecollision,how do weknow what happens?
+[04:02] 能量守恒告诉我们一定会跳到圆周上的另一点  ||  Conservationof energy tellsusthatwemustjumpto some otherpoint on thiscircle,
+[04:05] 但具体是哪个点呢？  ||  but which one?
+[04:07] 用动量守恒就可以了！  ||  Well, use the conservation of momentum!
+[04:09] 它告诉我们在碰撞前后  ||  Thistellsusthatbefore and after the collision,
+[04:12] m1V+m2V2的值一定是常数  ||  the value of mv1+m2V2 must stay constant.
+[04:17] 在我们修正后的坐标轴中  ||  Inourrescaled coordinates,
+[04:19] 这看起来像在说√m*×+√m2*y是某个常数  ||  that looks like saying sqrt(m)*x+ sqrt（m2)*y =(some constant),
+[04:26] 而这就是直线的方程  ||  andthat'stheequationforaline,
+[04:27] 具体来说是斜率为-V（m/m2）的直线  ||  specifically a line with a slope of -sqrt(m/m2).
+[04:33] 你也许会问到底是哪条直线  ||  You might ask which specific line,
+[04:35] 而这是由总的动量决定的  ||  and thatdependsonwhattheconstantmomentumis.
+[04:38] 但是我们知道它一定会穿过第一个点  ||  But weknow thatit must pass through our first point,
+[04:41] 所以除了这条线之外就别无选择了  ||  and that locksusinto one choice.
+[04:43] 所以再明确一下我们在讨论什么  ||  So, just to be clear about what all this is saying:
+[04:45] 总动量相等的其他速度对（V1，V2）都在这条直线上  ||  Allotherpairsofvelocitieswhichwouldgivethesamemomentum liveonthisline,
+[04:50] 而且总能量相等的所有速度对  ||  in just the same way as all otherpairs ofvelocities that give the same energy
+[04:54] 都在这个圆周上  ||  live on this circle.
+[04:55] 请注意这就让我们能跳向的点有且仅有一个  ||  So notice,this gives us one and only one other point that we could jump to.
+[05:00] 而且这也可以直观理解  ||  And it should make sense that
+[05:01] 因为x坐标变得不那么负  ||  it'ssomethingwhere thex-coordinategets a littleless negative,
+[05:03] 而y坐标变成负的了  ||  and they-coordinatebecomesnegative,
+[05:06] 毕竟这代表着大滑块慢了一点  ||  sincethatcorrespondstothebigblockslowingdownalittle,
+[05:09] 同时小滑块正向墙的方向冲去  ||  whilethelittleblockzoomsofftowardsthewall.
+[05:12] 从这里开始事情的发展就变得非常有趣了  ||  From here,it's quite fun to see how the things play out.
+[05:14] 在第二块在墙壁上碰撞的时候  ||  When thesecondblockbouncesoff thewall,
+[05:16] 它的速度保持不变但是大小从负的变成了正的对吧  ||  its speed staysthesame,butit goesfrom negative topositive,right?
+[05:23] 所以在这张图中对应着关于x轴对称  ||  So in this diagram,that corresponds to reflecting about the x-axis,
+[05:27] 因为y坐标乘上了-1  ||  since the y-coordinate getsmultiplied by-1.
+[05:30] 同样的下一次碰撞  ||  Then once more,the next collision
+[05:32] 对应着沿斜率为-√（m/m2）的直线来跳跃  ||  corresponds to a jump along a line with slope -sqrt(m/m2),
+[05:37] 因为在图中的这条线就代表着动量守恒  ||  since staying on such a line iswhat conservation ofmomentumlookslikein this diagram.
+[05:42] 从这里你就可以自己完成  ||  Andfrom hereyoucan fill in therestfor
+[05:44] 关于滑块对撞和图像中跳跃点的对应  ||  how the block collisions correspond to hopping around the circle in our picture,
+[05:48] 我们持续这么做  ||  where we keep going like this
+[05:49] 直到小滑块的速度已经成为正的  ||  until thevelocity of thatsmallerblock isbothpositive，
+[05:53] 同时还小于大滑块的速度这样它们就再也不会相撞了  ||  andsmallerthan thevelocityof thebigone,meaningtheyllnever touch again.
+[05:58] 这对应了图中右上角的这个三角区域  ||  That correspondsto this triangularregionin the upper-right of the diagram,
+[06:02] 所以在整个过程中滑块会持续碰撞直到进入这块区域才停下  ||  soin ourprocess,wekeepbouncinguntil weland in that region.
+[06:08] 我们在这里画的就是所谓的“相图”  ||  What we've drawn here is called a“phase diagram”,
+[06:11] 在数学中是一个简单而又强大的想法  ||  whichisasimplebutpowerfulideainmath
+[06:13] 可以描绘出一个系统的状态  ||  whereyouencodethestateofsomesystem,
+[06:16] 在这个例子中  ||  in this case,
+[06:16] 我们滑块的速度就是抽象空间中的一个点  ||  the velocities of our sliding blocks,as a singlepoint in some abstract space.
+[06:21] 它的强大之处在于  ||  What'spowerful hereis that
+[06:22] 可以让动力学的问题变成了几何学的问题  ||  it turns questions about dynamicsinto questions about geometry.
+[06:26] 在这个例子中  ||  In this case,
+[06:27] 动力学的观点是所有可能的速度对都能量守恒  ||  the dynamical idea of all possible pairs of velocities that conserve energy
+[06:31] 对应着几何学观点的圆  ||  correspondstothegeometricideaofacircle,
+[06:34] 而总共的碰撞次数  ||  andcountingthetotalnumberofcollisions
+[06:36] 对应了在这些线上的跳跃次数  ||  kg turnsintocountingthetotalnumberofhopsalongtheselines,
+[06:40] 不断地在垂直线和斜对角线间轮流切换  ||  alternatingbetweenvertical anddiagonal.
+[06:46] 不过回到最初的问题  ||  But our question remains,
+[06:47] 为什么当滑块质量之比为100的幂时  ||  whyisitthatwhenthatmassratioisapowerof100,
+[06:51] 总碰撞次数会是T的前几位数呢？  ||  thetotalnumberofstepsshowsthedigitsofr?
+[06:55] 如果你仔细看看这张图  ||  Well,if you stare at this picture,
+[06:57] 或许只是或许你会发现  ||  maybe,just maybe,you'd notice that
+[07:00] 圆内每两个相邻点之间的弧长是相等的  ||  all of the arc-lengthsbetween thepoints of thiscircle seemtobeabout the same.
+[07:05] 虽然这结论并非显而易见  ||  It'snotimmediatelyobviousthatthisshouldbetrue,
+[07:07] 但如果这是正确的便意味着  ||  but if it is,it means that
+[07:08] 只需要计算出一个弧长即可知道  ||  computingthevalueofonesucharclengthshouldbeenoughtofigureout
+[07:12] 直到停下来后总共的碰撞次数  ||  how many total collisions it takes toget us into that end zone.
+[07:16] 解决问题的关键就是圆周角定理：  ||  Thekeyhere is to use the ever-helpful inscribed angle theorem,
+[07:20] 当你用圆上三个点P1，P2，P3组成一个角时  ||  whichsaysthatwheneveryouforminganangleusing three points ona circleP，P2andPlike this,
+[07:26] 该角将会恰好是P1，圆心，P形成的角的一半  ||  it will be exactly half of the angleformed byP，the circle's center,and P3-
+[07:33] 只要P2是除P和P圆弧之外的任意一点  ||  P2canbeanywhereon this circle,anywhereexceptbetweenPandP3，
+[07:37] 这个结论就一定是正确的  ||  andthislovelylittlefactwillbetrue.
+[07:41] 现在我们回到相空间  ||  So nowlook back at our phase space,
+[07:42] 并将注意力集中在这三个点上  ||  and focus specifically on three points like these.
+[07:46] 记不记得第一条竖直线代表着小方块撞到墙壁并反弹  ||  Remember,thatfirstverticalhop corresponds tothesecond blockbouncingoffthewall,
+[07:50] 第二条斜率为-V（m/m2）的直线  ||  and thatsecondhopalongaslopeof-sqrt(m/m2)
+[07:54] 代表着滑块碰撞的动量始终守恒  ||  correspondstoamomentum-conservingblockcollision.
+[07:57] 我们现在将这两条直线之间的夹角称作日  ||  Let'scalltheanglebetweenthismomentumlineandtheverticalθ.
+[08:02] 现在你大概发现利用圆周角定理我们可以得出  ||  And now maybe you see it, using the inscribed angle theorem,
+[08:05] 底下两点所形成的弧长将是2日弧度（单位圆上）  ||  thisarclengthbetweenthosebottompoints,measuredinradians,willbe20.
+[08:11] 注意从圆的上方跳跃到底部的  ||  And importantly,since the momentum linehas the same slope
+[08:14] 所有动量斜线的斜率都相等  ||  forallofthosejumpsfromthetopofthecircletothebottom,
+[08:17] 因此这些圆弧的长度都是2日  ||  thesamereasoningmeansthatallofthesearcslengthmustalsobe20.
+[08:24] 对于每次跳跃如果我们放下一条新的弧像这样  ||  Soforeachhop,if we drop down a new arc,like so,
+[08:28] 那么在每次的碰撞后圆上就将多一条弧度为2日的圆弧  ||  thenaftereachcollision,wecoveranother20radiansofthecircle.
+[08:32] 当触碰到了右边的黄色停止区域我们即停止  ||  2θ Westoponcewe'reinthatendzoneontheright,
+[08:34] 别忘了停止区域代表着两个方块都向右  ||  whichremember,corresponds tobothblocks moving totheright,
+[08:37] 而且小滑块的速度更慢  ||  with the smaller one going slower.
+[08:39] 不过你也可以换一种想法  ||  But you can also think of this as
+[08:41] 如果再加一条2日的圆弧覆盖了原有的圆弧那就停止  ||  stopping at the point when adding one more arc of 20 would overlap with a previous one.
+[08:47] 换个方式问  ||  In other words,
+[08:48] 在覆盖满整个圆的2T弧度前  ||  howmanytimesdoyouhave toadd20toitselfbefore
+[08:52] 你可以添加多少个2日弧度？  ||  itcoversmorethanthewholecircle,morethan2tradians？
+[08:56] 这个问题的答案将与滑块的碰撞次数相等  ||  The answer to this would bethesame as the number of collisionsbetweenourblocks.
+[09:00] 或者更简洁地说  ||  Or, to say the same thing more compactly,
+[09:03] 在不大于π的情况下日的最大整数倍是多少？  ||  what's thelargest integermultiple of θ that doesn't surpass π?
+[09:08] 举个例子如果日等于0.01弧度  ||  For example, if θ was 0.01 radians,
+[09:12] 那么只要你的乘数小于314结果就不会大于π  ||  then multiplying it by as much as 314 would keep you below TT,
+[09:16] 但假设你乘以315结果将超过π  ||  but multiplyingby315wouldbringyou overthatvalue.
+[09:20] 所以最大整数倍是314  ||  So the answer would be 314,
+[09:23] 也就是说如果滑块的质量之比使得日等于0.01  ||  meaningifourmassratiowasonesuchthattheangle0inourdiagramwasO.01,
+[09:30] 那么小方块的碰撞次数将是314次  ||  thentheblockswould collide314times.
+[09:35] 现在你已经知道我们应该做什么了  ||  So now,you know what we need to do,
+[09:37] 那么我们现在来真正地计算日的值  ||  let'sgo ahead and actually compute thevalue 0,
+[09:40] 比如说滑块的质量之比是100:1  ||  say when the mass ratio is 100:1.
+[09:43] 注意这条斜线的斜率的值等于-√（m/m2)  ||  Remember thisrise-over-run slope of that constant momentum linewas-sqrt(m/m2),
+[09:51] 代入数据斜率就是-10  ||  which in this example is -10.
+[09:54] 这就代表着tan（θ）也就是对边除以邻边  ||  Thatwould mean the tangentof this angle0,opposite over adjacent,
+[09:59] 将会是横移量除以上升量的相反数在这个例子里是1/10  ||  is therun overthe negative rise,so to speak,which is 1/10 in this example.
+[10:06] 所以日就等于arctan(1/10)  ||  So 0 is gonna be the arctan(1/10).
+[10:11] 一般来说  ||  Speaking more generally,
+[10:13] 日是大质量除以小质量的平方根的反正切值  ||  it'llbetheinversetangentofthesquarerootofthe smallmassoverthesquarerootofthebigmass.
+[10:19] 如果你用计算器计算这些数值  ||  Ifyou go ahead andplug these into a calculator,
+[10:21] 你会发现对于很小的质量之比的平方根  ||  whatyou'llnoticethattheinversetangentofeachsuchsmallvalue
+[10:25] 它们的反正切值和它们本身非常接近  ||  isactuallyquiteclosetothevalueitself.
+[10:27] 举个例子arctan(1/100)对应着10000:1的滑块质量比  ||  For example,arctan(1/100),corresponding to a big mass of 100o0 kilograms,
+[10:33] 而它非常接近0.01  ||  is extremely close to 0.01.
+[10:37] 其实这已经相当接近了  ||  Infact,it's so close that
+[10:38] 为了解决我们的问题我们不妨把它当成0.01  ||  forthesakeofour centralquestion,itmightaswellbeO.01.
+[10:43] 我想表达的意思是  ||  AndwhatI meanbythat is
+[10:45] 刚刚我们也看到了  ||  analogous towhatwe saw a moment ago,
+[10:47] 这个数重复相加314次不会大于π  ||  adding this to itself as many as 314 times won't surpass TT,
+[10:52] 但是如果加上315次结果则会大于π  ||  butthe315thtimewould.
+[10:55] 别忘了我们的目的是  ||  Andremember,unravelingwhywe're doing all this,
+[10:57] 通过计算相图上从开始到终止过程的所有跳跃次数  ||  that'sawayofcountinghowmanyofourjumps onthephasediagramgetsusintotheendzone,
+[11:02] 从而得到滑块的总碰撞次数  ||  whichinturn,isawayofcountinghowmanytimestheblockscollide
+[11:08] 这就是质量之比为10000：1时会发生314次碰撞的原因  ||  f10000gives314collisions. Sothat,myfriends,iswhy
+[11:15] 同理当质量之比为1000000:1时  ||  Likewise,a mass ratio of 1000000 to 1
+[11:18] θ的值就是arctan(1/1000)  ||  will give an angle 0equals arctan(1/1000).
+[11:22] 这个数值非常接近0.001  ||  This is extremely close to 0.001.
+[11:26] 类似地如果我们要找出  ||  And again,if we ask about
+[11:27] 不大于π情况下日的最大整数倍是多少  ||  thelargest integermultiple of this angle that doesn't surpass TT,
+[11:32] 这个角度0可以直接当成0.001因此最大整数倍是3141  ||  valueof0.001,namely3141. it'sthesameasitwouldbefor
+[11:39] T的前四位数字正好就是这么定义的  ||  Thesearethefirstfourdigitsofπ,becausethat isbydefinitionwhatdigitsofanumbermean.
+[11:46] 这也解释了为什么质量之比为1000000：1时 会碰撞3141次  ||  This explains why when the mass ratio is10oooo0,the number of collisions is 3141.
+[11:57] 你也许会发现这些过程都依赖一个前提：  ||  Youmight notice that allof thisrelies onthehope that
+[11:59] 对于一个很小的值来说它的反正切值会跟它本身足够接近  ||  theinversetanofasmallvalueissufficientlyclosetothevalueitself,
+[12:04] 换句话说一个微小的数的正切值约等于它本身  ||  whichisanotherwayofsayingthatthetangentof asmallvalueisapproximatelythatvalueitself.
+[12:09] 这有一个非常直观的原因  ||  Intuitively,there's areally nice reason this is true.
+[12:12] 在单位圆中  ||  If you look at a unit circle,
+[12:14] 一个角的正切值等于这个小三角形的高除以它的底  ||  thetangentof anygivenangleistheheightofthis littletriangleI'vedrawndividedbyitswidth.
+[12:20] 当这个角非常小时  ||  And when that angle is really small,
+[12:22] 底的长度基本上就是1也就是单位圆的半径  ||  thewidth isbasically1,the radiusof yourcircle,
+[12:25] 而三角形的高基本上就是圆弧的长度  ||  andtheheightisbasicallythesameasthearclengthalongthatcircle,
+[12:29] 根据定义这段弧长就是日  ||  and by definition that arclength is 0.
+[12:32] 更准确地说  ||  To be more precise about it,
+[12:34] tan（θ）的泰勒级数展开式告诉我们  ||  theTaylorseries expansionof tan(e)showsthat
+[12:37] 这种近似方法只有立方级的误差  ||  thisapproximationwill haveonlya cubic error term.
+[12:41] 例如tan（1/100）和1/100的差是1/1000000数量级的  ||  Sofor example,tan(1/100)differsfrom1/100by somethingon the orderof1/1000000.
+[12:49] 所以当我们在计算该角度的跳跃数时  ||  So evenifwewere toconsider314stepswith this angle,
+[12:52] arctan（1/100）与1/100之间误差的量级太小了  ||  θ=arctan(1/100) theerrorbetweentheactualvalueofarctan(1/1o0)andtheapproximationof0.01,
+[13:00] 它还不足以大到凑成一个整数  ||  θ=arctan(1/100) it's justwon't have a chance toaccumulatehigh enough tobebig as aninteger.
+[13:03]   ||  0=arctan(1/100)
+[13:05] 好的我们现在来总结一下  ||  So, let's zoom out and sum up:
+[13:07] 当滑块碰撞的时候  ||  When blocks collide,
+[13:08] 你可以在速度的相图的圆上画一条直线  ||  youcanfigureouthowtheirvelocitiesby slicinga linethrough a circle
+[13:12] 来了解速度的变化情况  ||  inavelocityphase diagram,
+[13:15] 而图中的圆和直线都代表着一个守恒定律  ||  whereeachthesecurvesrepresentsaconservationlaw.
+[13:18] 尤其是圆所对应的能量守恒定律  ||  Most notably，theconservationof energy
+[13:20] 解释了为什么碰撞次数最终会跟T有关系  ||  iswhatplantsthatcircularseedthatultimatelyblossoms intotheTrthatwefindinthefinalcount.
+[13:25] 更明确来说根据圆周角定理  ||  Specifically,dueto someinscribed anglegeometry，
+[13:29] 圆上的点是均匀分布的  ||  thepoints thatwehit of the circle arespaced out evenly,
+[13:32] 相邻两点的间距都为2日  ||  separatedby an angle thatwewere calling20.
+[13:35] 因此我们计算碰撞次数的问题就可以转换为  ||  Thisletsusrephrasethequestionofcountingcollisionsasinstead
+[13:39] 计算最多可以重复加多少次2日使得和不超过2π  ||  askinghowmany timesmustweadd20toitselfbeforeit surpasses2tr.
+[13:45] 如果0恰好是类似于0.001这样的数  ||  Ifθlookslikesomethinglike0.o01,
+[13:48] 那么该问题的答案将与T的前几位数字完全相同  ||  theanswertothatquestionhasthesamefirstdigitsasT.
+[13:52] 而当质量之比是100的n次方时  ||  And when the mass ratiois some power of100,
+[13:54] 因为当x非常小时arctan(x)和x之间的差别足够小  ||  because arctan(x) is so well approximated by x for small values,
+[13:59] 使得θ=arctan（x）可以用x良好近似  ||  θissufficientlyclose tothisvalue that
+[14:01] 并且不会对最终答案产生影响  ||  itgivesthesamefinalcount.
+[14:04] 我想要再次强调相空间的应用  ||  I'llemphasizes again what thisphase space allowed us to do,
+[14:06] 如我之前所说的相空间在各种数学领域都非常有用  ||  alessonusefulforallsortsofmath, becauseasIsaid,thisisa
+[14:10] 比如微分方程混沌理论以及其它动力学  ||  likedifferentialequations,chaostheory，andotherflavorsofdynamics:
+[14:14] 通过把系统的状态转换为抽象空间的一个点  ||  Byrepresentingtherelevantstateofyour systemasasinglepoint in an abstractspace,
+[14:20] 它能帮助你将动力学问题转换为几何问题  ||  itletsyoutranslateproblemsofdynamicsintoproblemsofgeometry.
+[14:24] 我重申这些的原因是  ||  Irepeatmyselfbecause
+[14:25] 我不只想让你记住  ||  Idon't wantyou to come away
+[14:26] 为什么T会出现在令人意想不到的地方  ||  justrememberinganeatpuzzlewhereshowsupunexpectedly,
+[14:30] 而是希望你记住  ||  Iwantyoutoremember
+[14:31] 这个惊喜的背后隐藏着更深刻的数学联系  ||  thissurprise appearance asa distilledremnantof thedeeperrelationship atplay.
+[14:36] 但如果你对这个解答感到满足的话那就不应该了  ||  Andifthissolutionleavesyoufeelingsatisfied,itshouldn't.
+[14:40] 因为还有另外一种解法  ||  Because thereis anotherperspective,
+[14:41] 比这种解法更聪明更漂亮  ||  more clever and pretty than this one,
+[14:43] 这种解法是Galperin在他的论文中提到的  ||  dueto Galperin inhis originalpaper on thisphenomenon,
+[14:46] 竟然把方块的移动与光束在两面镜子间的反射联系了起来  ||  whichinvitesustodrawastrikingparallelbetweenthedynamicsoftheseblocks,
+[14:53] 相信我我把这个话题最有趣的部分留到了最后  ||  Trustme,I've saved thebest for last onthis topic,
+[14:56] 所以我们下一期视频中再见  ||  soI hope to see you again in the next video.
+[14:58]   ||  haughnessy Roobie esai www.patreon.com/3blue1brown TacohMaonuson Iordan Scoloc ClnE70
+[14:58]   ||  Solara570 Jacob Tagnuson nrdanScales www.patreon.com/3blue1brown Peter Mcinernev Ionathan Wilson
+[14:59]   ||  lstviewmaths ilson Jonat lan www.patreon.com/3blue1brown Burt Humhuro Dave Nicnonski DovD
+[14:59]   ||  DaveB onsKl www.patreon.com/3blue1brown Matt Lanoford MathewBramson ZochCordwall
+[15:00]   ||  Bramson Zach Cardwell www.patreon.com/3blue1brown Ryan Williams Omar Zrien BorieVoselinovich
+[15:00]   ||  Boris eselinovich Omar Zrien www.patreon.com/3blue1brown Eaglle Jason Hise Michaol Hardol
+[15:01]   ||  Hardel Eaglle ason Michael www.patreon.com/3blue1brown Ripta Pasav Kanstnv Dehiswas Ikas -krtek.net- Novv
+[15:01]   ||  Lukas www.patreon.com/3blue1brown Antonio.Juarez Arthur Zey SongGao
+[15:02]   ||  Gao www.patreon.com/3blue1brown .Jeff Linse Clark Gaebel Manricio Collares
+[15:02]   ||  llares vaur www.patreon.com/3blue1brown MichaelFaust Rish Kundalia NeroIi
+[15:03]   ||  www.patreon.com/3blue1brown Evan Phillips Nathan .Jessrun Xavier Bernard
+[15:03]   ||  www.patreon.com/3blue1brown HalHildebrand .JeffStraathof David Clark
+[15:04]   ||  www.patreon.com/3blue1brown Eryq Ouithaqueue Luc Ritchie Britt Selvitelle
+[15:04]   ||  www.patreon.com/3blue1brown FedericoLebron LudwigSchubert Kanan Gill
+[15:05]   ||  www.patreon.com/3blue1brown RoyLarson Mrton Vaitkus JosephKelly
+[15:05]   ||  www.patreon.com/3blue1brown JanPijpers Soekul Artlanuzzi
+[15:06]   ||  www.patreon.com/3blue1brown Linh Tran ValeriySkobelev Graham
+[15:06]   ||  www.patreon.com/3blue1brown MagnusDahlstrm StevieMetke Adrian Robinson
+[15:07]   ||  www.patreon.com/3blue1brown Yana Chernobilsky Florian Chudigiewitsch JuanBenet
+[15:07]   ||  www.patreon.com/3blue1brown Ali Yahya VasslPhilippov JohnVWertheim
+[15:08]   ||  www.patreon.com/3blue1brown Chris Connett UwuuCapbell-moore Magister Mugit
+[15:08]   ||  www.patreon.com/3blue1brown. Joseph John Cox DawgerDai MattRoveto
+[15:09]   ||  www.patreon.com/3blue1brown.. Ted Suzman Christian Kaiser
+[15:09]   ||  www.patreon.com/3blue1brown. Jonathan Eppele JameelSyed
+[15:10]   ||  L0j1k Yu Jun
+[15:10]   ||  www.patreon.com/3blue1brown.t Magnus Lysfjord prowertTeed Sindre Reino Trosterud
+[15:11]   ||  www.patreon.com/3blue1brown Giovanni Filippi David Gow Cnaprowboutherland
+[15:11]   ||  www.patreon.com/3blue1brown JEduardoPerez Lukas Biewald
+[15:12]   ||  YawEtse Scott Walter,Ph.d.
+[15:12]   ||  www.patreon.com/3bluelbrownAtallah Awoo Alexis Olson
+[15:13]   ||  Matthew Cocke Mustafa Mahdi
+[15:13]   ||  James Hughes John Griffith
+[15:14]   ||  www.patreon.com/3blue1brown.J Ankalagon Richard Barthel
+[15:14]   ||  www.patreon.com/3bluelbrown.Comish Yinyangbalance.asia Mathias Jansson
+[15:15]   ||  www.patreon.com/3blue1brown

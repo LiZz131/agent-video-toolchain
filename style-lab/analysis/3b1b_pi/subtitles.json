@@ -1,0 +1,1748 @@
+[
+ {
+  "start": 4.0,
+  "end": 6.0,
+  "zh": "上期视频里我留给了你们一个问题",
+  "en": "LastvideoI leftyouwith apuzzle."
+ },
+ {
+  "start": 6.0,
+  "end": 10.0,
+  "zh": "在一个完全理想化的世界中有两个滑块",
+  "en": "Thesetupinvolvestwoslidingblocks inaperfectlyidealizedworld,"
+ },
+ {
+  "start": 10.0,
+  "end": 13.5,
+  "zh": "那里没有摩擦所有的碰撞也都是弹性的",
+  "en": "where there'snofriction,and allcollisions areperfectly elastic,"
+ },
+ {
+  "start": 13.5,
+  "end": 15.0,
+  "zh": "换言之没有能量损失",
+  "en": "meaningno energy is lost."
+ },
+ {
+  "start": 15.0,
+  "end": 15.5,
+  "zh": "",
+  "en": "# Collisions: 0"
+ },
+ {
+  "start": 15.5,
+  "end": 19.0,
+  "zh": "将大滑块往静止的小滑块上面撞",
+  "en": "One block is sent towards another smaller one,which starts off stationary,"
+ },
+ {
+  "start": 19.0,
+  "end": 23.0,
+  "zh": "小块就会在大块和一道墙之间来回振荡",
+  "en": "andthere'sawallbehinditsothatthesmallblockbouncesbackandforth"
+ },
+ {
+  "start": 23.0,
+  "end": 27.0,
+  "zh": "直到大滑块的动量足以掉头",
+  "en": "untilitredirectsthebigblock'smomentumenoughtofullyturnaround,"
+ },
+ {
+  "start": 27.0,
+  "end": 28.0,
+  "zh": "远离那道墙",
+  "en": "sailing away from the wall."
+ },
+ {
+  "start": 28.5,
+  "end": 33.5,
+  "zh": "如果第一块的质量是第二块质量的100的某次方倍",
+  "en": "Ifthatfirstblockhasamasswhichisapowerof1ootimesthemassofthesecond，"
+ },
+ {
+  "start": 33.5,
+  "end": 36.0,
+  "zh": "比如说是100万倍",
+  "en": "for example,10oooo0 times as much,"
+ },
+ {
+  "start": 36.0,
+  "end": 38.0,
+  "zh": "那么一个惊人的结果就会突然出现",
+  "en": "aninsanelysurprisingfactpoppedout:"
+ },
+ {
+  "start": 38.0,
+  "end": 42.0,
+  "zh": "滑块和滑块加上滑块和墙之间的碰撞总数",
+  "en": "The total numberof collisions,including thosebetween the second mass and the wall,"
+ },
+ {
+  "start": 42.0,
+  "end": 45.0,
+  "zh": "和T的前几位数字刚好相等",
+  "en": "has the same startingdigits asT."
+ },
+ {
+  "start": 45.0,
+  "end": 48.5,
+  "zh": "在这个例子中就是3141次碰撞",
+  "en": "In this example,that's 3141 collisions."
+ },
+ {
+  "start": 48.5,
+  "end": 51.5,
+  "zh": "而如果质量是1万亿倍",
+  "en": "If that first blockwas a trillion times the mass,"
+ },
+ {
+  "start": 51.5,
+  "end": 57.0,
+  "zh": "那么就会有3141592次碰撞",
+  "en": "it would be 3141592 collisions before this happens,"
+ },
+ {
+  "start": 57.0,
+  "end": 60.0,
+  "zh": "其中绝大多数都发生在一个不现实的巨大爆发中",
+  "en": "almost allofwhichhappeninonehugeunrealisticburst."
+ },
+ {
+  "start": 60.0,
+  "end": 62.5,
+  "zh": "说到意料之外的大爆发",
+  "en": "And speaking ofunexpectedly big bursts,"
+ },
+ {
+  "start": 62.5,
+  "end": 64.5,
+  "zh": "上次视频发布后仅过了很短一段时间",
+  "en": "intheshorttimesincethatvideowentout,"
+ },
+ {
+  "start": 64.5,
+  "end": 68.0,
+  "zh": "很多人都分享了他们的答案解题步骤以及模拟方法",
+  "en": "lots of people havebeen sharing solutions,attempts,and simulations,"
+ },
+ {
+  "start": 68.0,
+  "end": 69.5,
+  "zh": "这真是太棒了",
+  "en": " subscribe all 26 comments navigate by which is awesome."
+ },
+ {
+  "start": 70.5,
+  "end": 72.0,
+  "zh": "所以这究竟是怎么回事呢？",
+  "en": "Sowhydoes thishappen?!"
+ },
+ {
+  "start": 72.0,
+  "end": 74.5,
+  "zh": "为什么T会如此意外地出现",
+  "en": "Whyshouldπshowupinsuchan unexpectedplace,"
+ },
+ {
+  "start": 74.5,
+  "end": 76.5,
+  "zh": "表现方式也如此意外呢？",
+  "en": "andinsuchanunexpectedmanner?"
+ },
+ {
+  "start": 77.0,
+  "end": 79.5,
+  "zh": "这节课最重要地是学会相空间",
+  "en": "Foremost, this is a lesson about using“phase space\","
+ },
+ {
+  "start": 79.5,
+  "end": 81.5,
+  "zh": "也常被叫做构形空间",
+  "en": "alsocommonly called\"configuration space\",，"
+ },
+ {
+  "start": 81.5,
+  "end": 83.0,
+  "zh": "并用它解决问题",
+  "en": "to solve problems."
+ },
+ {
+  "start": 83.0,
+  "end": 84.0,
+  "zh": "所以请放心",
+  "en": "So rest assured that"
+ },
+ {
+  "start": 84.0,
+  "end": 87.0,
+  "zh": "你不只是在学一些关于计算T的偏门算法",
+  "en": "you're notjustlearning about some esoteric algorithmfor T,"
+ },
+ {
+  "start": 87.0,
+  "end": 90.0,
+  "zh": "这个技巧也是许多其他领域的核心",
+  "en": "thistactichereiscoretomanyotherfields,"
+ },
+ {
+  "start": 90.0,
+  "end": 92.0,
+  "zh": "是个你值得掌握的工具",
+  "en": "and it's a useful tool to keep in your belt."
+ },
+ {
+  "start": 92.5,
+  "end": 94.5,
+  "zh": "首先当一个滑块撞到另一个滑块时",
+  "en": "To start,when one block hits another,"
+ },
+ {
+  "start": 94.5,
+  "end": 97.5,
+  "zh": "如何算出碰撞后每一块的速度呢？",
+  "en": "howdoyoufigureoutthevelocityofeachoneafterthecollision?"
+ },
+ {
+  "start": 98.0,
+  "end": 102.5,
+  "zh": "关键是应用能量守恒和动量守恒",
+  "en": "Thekey is touse theconservation ofenergy，together with theconservation of momentum."
+ },
+ {
+  "start": 103.0,
+  "end": 106.5,
+  "zh": "设它们的质量分别为m1m2",
+  "en": "Let's go ahead and calltheir masses m and m2,"
+ },
+ {
+  "start": 106.5,
+  "end": 109.0,
+  "zh": "速度是V1V2",
+  "en": "and their velocities V1 and v2,"
+ },
+ {
+  "start": 109.0,
+  "end": 111.5,
+  "zh": "在整个过程中作为变量会不断变化",
+  "en": "whichwillbethevariableschangingthroughouttheprocess."
+ },
+ {
+  "start": 112.5,
+  "end": 121.0,
+  "zh": "在任何时刻总动能为mv²/2+m2V22/2",
+  "en": "2+1/2m2V2² At anygiven point,the total kineticenergyis1/2mv1"
+ },
+ {
+  "start": 121.0,
+  "end": 125.0,
+  "zh": "虽然在滑块撞来撞去时V1V2会不断发生变化",
+  "en": "Soeven thoughVandv2will bechangingas theblocksgetbumpedaround,"
+ },
+ {
+  "start": 125.0,
+  "end": 128.0,
+  "zh": "但这个表达式的值一定是常数",
+  "en": "thevalueofthisexpressionmustremainconstant."
+ },
+ {
+  "start": 130.0,
+  "end": 135.5,
+  "zh": "两个滑块的总动量为m1V+m2V2",
+  "en": "The total momentum of the two blocks is miv1+m2V2-"
+ },
+ {
+  "start": 136.0,
+  "end": 139.0,
+  "zh": "同样在滑块相撞时它也是常数",
+  "en": "This alsohas toremains constant when theblockshit each other,"
+ },
+ {
+  "start": 139.0,
+  "end": 142.0,
+  "zh": "但是它会在第二块从墙上弹开时发生变化",
+  "en": "butitcanchangeasthesecondblockbouncesoffthewall."
+ },
+ {
+  "start": 142.5,
+  "end": 146.5,
+  "zh": "在现实中第二块会在这次碰撞中把动量转移给墙",
+  "en": "Inreality,thesecondblockwouldtransferitsmomentumtothewallduringthiscollision."
+ },
+ {
+  "start": 146.5,
+  "end": 148.5,
+  "zh": "我们再次作理想化处理",
+  "en": "And againwe're beingidealistic,"
+ },
+ {
+  "start": 148.5,
+  "end": 151.5,
+  "zh": "假设墙有无穷大的质量",
+  "en": "say thinking of the wall as having infinite mass,"
+ },
+ {
+  "start": 151.5,
+  "end": 154.5,
+  "zh": "所以这次动量转移并不会实际上移动那堵墙",
+  "en": "sosuch a momentum transferwon't actuallymove thewall."
+ },
+ {
+  "start": 155.5,
+  "end": 158.5,
+  "zh": "好了我们有了两个方程两个未知数",
+  "en": "Sohere,wehavetwoequations and twounknowns."
+ },
+ {
+  "start": 158.5,
+  "end": 162.0,
+  "zh": "要想利用好这些我们试试看通过绘图来表达方程组",
+  "en": "Toput these to use,try drawing a picture torepresent the equations."
+ },
+ {
+  "start": 162.5,
+  "end": 165.0,
+  "zh": "你也许会首先注意到这个能量守恒",
+  "en": "You might start by focusing on this energy equation."
+ },
+ {
+  "start": 165.0,
+  "end": 167.0,
+  "zh": "因为v和v2是在变化的",
+  "en": "Since V1 and v2 are changing,"
+ },
+ {
+  "start": 167.0,
+  "end": 170.5,
+  "zh": "所以你也许会想用坐标平面来表达：",
+  "en": "maybeyouthinktorepresenttheequationonacoordinateplane"
+ },
+ {
+  "start": 170.5,
+  "end": 174.5,
+  "zh": "x坐标代表v1y坐标代表v2",
+  "en": "wherexis equal tov1,and y isequal to v2"
+ },
+ {
+  "start": 174.5,
+  "end": 179.5,
+  "zh": "所以在这个平面上的每个点代表两个滑块各自的速度",
+  "en": "Soindividualpointsonthisplaneencodethepairofvelocitiesofourblock."
+ },
+ {
+  "start": 179.5,
+  "end": 182.5,
+  "zh": "这样能量守恒定律代表一个椭圆",
+  "en": "Inthatcase,theenergy equationrepresentsan ellipse,"
+ },
+ {
+  "start": 182.5,
+  "end": 186.0,
+  "zh": "上面的每一点告诉你一对速度",
+  "en": "whereeachpoint of this ellipsegivesyou apair ofvelocities,"
+ },
+ {
+  "start": 186.0,
+  "end": 189.0,
+  "zh": "而它们的总动能是一样的",
+  "en": "all ofwhich correspond tothesame total kinetic energy."
+ },
+ {
+  "start": 190.0,
+  "end": 192.0,
+  "zh": "事实上我们可以把坐标改下",
+  "en": "Infact,let's actually change our coordinates a little bit"
+ },
+ {
+  "start": 192.0,
+  "end": 194.0,
+  "zh": "画出一个完美的圆",
+  "en": "tomakethisintoaperfectcircle,"
+ },
+ {
+  "start": 194.0,
+  "end": 196.5,
+  "zh": "毕竟我们就是要来寻找π的",
+  "en": "sinceweknowwe'reon a hunt for T."
+ },
+ {
+  "start": 197.0,
+  "end": 203.0,
+  "zh": "所以不是让x坐标代表v，而是让它代表√m*v1",
+  "en": "Instead of having the x-coordinate represent v,let it be sqrt(m)*v1,"
+ },
+ {
+  "start": 203.0,
+  "end": 207.0,
+  "zh": "在这个例子中我们把×方向的拉伸了√10倍",
+  "en": "whichforthisexampleshownstretchesthefigureinthex-directionbysqrt(10)."
+ },
+ {
+  "start": 207.5,
+  "end": 211.5,
+  "zh": "同样让y坐标代表√m2*V2",
+  "en": "Likewise, have the y-coordinate represent sqrt(m2)*v2."
+ },
+ {
+  "start": 212.0,
+  "end": 215.0,
+  "zh": "这样你再看能量守恒定律时",
+  "en": "That way,when you look at the conservation of energy equation,"
+ },
+ {
+  "start": 215.0,
+  "end": 219.5,
+  "zh": "它代表%（x²+y²)是某些常数",
+  "en": "what it's saying is 1/2(x²+y²)=(some constant),"
+ },
+ {
+  "start": 220.5,
+  "end": 222.0,
+  "zh": "也就是圆的方程",
+  "en": "which is the equationfor a circle,"
+ },
+ {
+  "start": 222.5,
+  "end": 225.0,
+  "zh": "而具体是哪个圆取决于总能量",
+  "en": "which specific circle depends on the total energy,"
+ },
+ {
+  "start": 225.0,
+  "end": 227.5,
+  "zh": "不过在我们的例子中并不是很重要",
+  "en": "but that actually doesn'tmatterfor our problem."
+ },
+ {
+  "start": 228.0,
+  "end": 228.5,
+  "zh": "在一开始",
+  "en": "At the beginning,"
+ },
+ {
+  "start": 228.5,
+  "end": 232.0,
+  "zh": "第一个滑向左边第二个是静止的",
+  "en": "whenthefirstblockisslidingto theleft and thesecondoneisstationary，"
+ },
+ {
+  "start": 232.0,
+  "end": 235.0,
+  "zh": "我们在圆周的最左端对吧",
+  "en": "we are at theleftmost point on the circle,right?"
+ },
+ {
+  "start": 235.0,
+  "end": 238.0,
+  "zh": "此时x坐标是负的y坐标是0",
+  "en": "Where thex-coordinate is negative and they-coordinate is 0."
+ },
+ {
+  "start": 238.5,
+  "end": 241.5,
+  "zh": "那么碰撞后的那一瞬间怎么知道发生了什么",
+  "en": "What about right afterthecollision,how do weknow what happens?"
+ },
+ {
+  "start": 242.0,
+  "end": 245.5,
+  "zh": "能量守恒告诉我们一定会跳到圆周上的另一点",
+  "en": "Conservationof energy tellsusthatwemustjumpto some otherpoint on thiscircle,"
+ },
+ {
+  "start": 245.5,
+  "end": 246.5,
+  "zh": "但具体是哪个点呢？",
+  "en": "but which one?"
+ },
+ {
+  "start": 247.0,
+  "end": 249.5,
+  "zh": "用动量守恒就可以了！",
+  "en": "Well, use the conservation of momentum!"
+ },
+ {
+  "start": 249.5,
+  "end": 252.0,
+  "zh": "它告诉我们在碰撞前后",
+  "en": "Thistellsusthatbefore and after the collision,"
+ },
+ {
+  "start": 252.0,
+  "end": 257.5,
+  "zh": "m1V+m2V2的值一定是常数",
+  "en": "the value of mv1+m2V2 must stay constant."
+ },
+ {
+  "start": 257.5,
+  "end": 259.0,
+  "zh": "在我们修正后的坐标轴中",
+  "en": "Inourrescaled coordinates,"
+ },
+ {
+  "start": 259.0,
+  "end": 266.0,
+  "zh": "这看起来像在说√m*×+√m2*y是某个常数",
+  "en": "that looks like saying sqrt(m)*x+ sqrt（m2)*y =(some constant),"
+ },
+ {
+  "start": 266.0,
+  "end": 267.5,
+  "zh": "而这就是直线的方程",
+  "en": "andthat'stheequationforaline,"
+ },
+ {
+  "start": 267.5,
+  "end": 273.0,
+  "zh": "具体来说是斜率为-V（m/m2）的直线",
+  "en": "specifically a line with a slope of -sqrt(m/m2)."
+ },
+ {
+  "start": 273.5,
+  "end": 275.0,
+  "zh": "你也许会问到底是哪条直线",
+  "en": "You might ask which specific line,"
+ },
+ {
+  "start": 275.0,
+  "end": 278.0,
+  "zh": "而这是由总的动量决定的",
+  "en": "and thatdependsonwhattheconstantmomentumis."
+ },
+ {
+  "start": 278.0,
+  "end": 281.0,
+  "zh": "但是我们知道它一定会穿过第一个点",
+  "en": "But weknow thatit must pass through our first point,"
+ },
+ {
+  "start": 281.0,
+  "end": 283.0,
+  "zh": "所以除了这条线之外就别无选择了",
+  "en": "and that locksusinto one choice."
+ },
+ {
+  "start": 283.0,
+  "end": 285.5,
+  "zh": "所以再明确一下我们在讨论什么",
+  "en": "So, just to be clear about what all this is saying:"
+ },
+ {
+  "start": 285.5,
+  "end": 290.5,
+  "zh": "总动量相等的其他速度对（V1，V2）都在这条直线上",
+  "en": "Allotherpairsofvelocitieswhichwouldgivethesamemomentum liveonthisline,"
+ },
+ {
+  "start": 290.5,
+  "end": 294.0,
+  "zh": "而且总能量相等的所有速度对",
+  "en": "in just the same way as all otherpairs ofvelocities that give the same energy"
+ },
+ {
+  "start": 294.0,
+  "end": 295.0,
+  "zh": "都在这个圆周上",
+  "en": "live on this circle."
+ },
+ {
+  "start": 295.5,
+  "end": 299.5,
+  "zh": "请注意这就让我们能跳向的点有且仅有一个",
+  "en": "So notice,this gives us one and only one other point that we could jump to."
+ },
+ {
+  "start": 300.0,
+  "end": 301.0,
+  "zh": "而且这也可以直观理解",
+  "en": "And it should make sense that"
+ },
+ {
+  "start": 301.0,
+  "end": 303.5,
+  "zh": "因为x坐标变得不那么负",
+  "en": "it'ssomethingwhere thex-coordinategets a littleless negative,"
+ },
+ {
+  "start": 303.5,
+  "end": 306.0,
+  "zh": "而y坐标变成负的了",
+  "en": "and they-coordinatebecomesnegative,"
+ },
+ {
+  "start": 306.0,
+  "end": 309.0,
+  "zh": "毕竟这代表着大滑块慢了一点",
+  "en": "sincethatcorrespondstothebigblockslowingdownalittle,"
+ },
+ {
+  "start": 309.0,
+  "end": 311.5,
+  "zh": "同时小滑块正向墙的方向冲去",
+  "en": "whilethelittleblockzoomsofftowardsthewall."
+ },
+ {
+  "start": 312.0,
+  "end": 314.5,
+  "zh": "从这里开始事情的发展就变得非常有趣了",
+  "en": "From here,it's quite fun to see how the things play out."
+ },
+ {
+  "start": 314.5,
+  "end": 316.0,
+  "zh": "在第二块在墙壁上碰撞的时候",
+  "en": "When thesecondblockbouncesoff thewall,"
+ },
+ {
+  "start": 316.0,
+  "end": 320.0,
+  "zh": "它的速度保持不变但是大小从负的变成了正的对吧",
+  "en": "its speed staysthesame,butit goesfrom negative topositive,right?"
+ },
+ {
+  "start": 323.0,
+  "end": 327.0,
+  "zh": "所以在这张图中对应着关于x轴对称",
+  "en": "So in this diagram,that corresponds to reflecting about the x-axis,"
+ },
+ {
+  "start": 327.0,
+  "end": 329.5,
+  "zh": "因为y坐标乘上了-1",
+  "en": "since the y-coordinate getsmultiplied by-1."
+ },
+ {
+  "start": 330.0,
+  "end": 332.0,
+  "zh": "同样的下一次碰撞",
+  "en": "Then once more,the next collision"
+ },
+ {
+  "start": 332.0,
+  "end": 337.0,
+  "zh": "对应着沿斜率为-√（m/m2）的直线来跳跃",
+  "en": "corresponds to a jump along a line with slope -sqrt(m/m2),"
+ },
+ {
+  "start": 337.0,
+  "end": 342.5,
+  "zh": "因为在图中的这条线就代表着动量守恒",
+  "en": "since staying on such a line iswhat conservation ofmomentumlookslikein this diagram."
+ },
+ {
+  "start": 342.5,
+  "end": 344.5,
+  "zh": "从这里你就可以自己完成",
+  "en": "Andfrom hereyoucan fill in therestfor"
+ },
+ {
+  "start": 344.5,
+  "end": 348.0,
+  "zh": "关于滑块对撞和图像中跳跃点的对应",
+  "en": "how the block collisions correspond to hopping around the circle in our picture,"
+ },
+ {
+  "start": 348.0,
+  "end": 349.5,
+  "zh": "我们持续这么做",
+  "en": "where we keep going like this"
+ },
+ {
+  "start": 349.5,
+  "end": 353.5,
+  "zh": "直到小滑块的速度已经成为正的",
+  "en": "until thevelocity of thatsmallerblock isbothpositive，"
+ },
+ {
+  "start": 353.5,
+  "end": 357.5,
+  "zh": "同时还小于大滑块的速度这样它们就再也不会相撞了",
+  "en": "andsmallerthan thevelocityof thebigone,meaningtheyllnever touch again."
+ },
+ {
+  "start": 358.0,
+  "end": 362.0,
+  "zh": "这对应了图中右上角的这个三角区域",
+  "en": "That correspondsto this triangularregionin the upper-right of the diagram,"
+ },
+ {
+  "start": 362.0,
+  "end": 365.5,
+  "zh": "所以在整个过程中滑块会持续碰撞直到进入这块区域才停下",
+  "en": "soin ourprocess,wekeepbouncinguntil weland in that region."
+ },
+ {
+  "start": 368.0,
+  "end": 371.0,
+  "zh": "我们在这里画的就是所谓的“相图”",
+  "en": "What we've drawn here is called a“phase diagram”,"
+ },
+ {
+  "start": 371.0,
+  "end": 373.5,
+  "zh": "在数学中是一个简单而又强大的想法",
+  "en": "whichisasimplebutpowerfulideainmath"
+ },
+ {
+  "start": 373.5,
+  "end": 376.0,
+  "zh": "可以描绘出一个系统的状态",
+  "en": "whereyouencodethestateofsomesystem,"
+ },
+ {
+  "start": 376.0,
+  "end": 376.5,
+  "zh": "在这个例子中",
+  "en": "in this case,"
+ },
+ {
+  "start": 376.5,
+  "end": 381.0,
+  "zh": "我们滑块的速度就是抽象空间中的一个点",
+  "en": "the velocities of our sliding blocks,as a singlepoint in some abstract space."
+ },
+ {
+  "start": 381.5,
+  "end": 382.5,
+  "zh": "它的强大之处在于",
+  "en": "What'spowerful hereis that"
+ },
+ {
+  "start": 382.5,
+  "end": 386.5,
+  "zh": "可以让动力学的问题变成了几何学的问题",
+  "en": "it turns questions about dynamicsinto questions about geometry."
+ },
+ {
+  "start": 386.5,
+  "end": 387.0,
+  "zh": "在这个例子中",
+  "en": "In this case,"
+ },
+ {
+  "start": 387.0,
+  "end": 391.5,
+  "zh": "动力学的观点是所有可能的速度对都能量守恒",
+  "en": "the dynamical idea of all possible pairs of velocities that conserve energy"
+ },
+ {
+  "start": 391.5,
+  "end": 394.5,
+  "zh": "对应着几何学观点的圆",
+  "en": "correspondstothegeometricideaofacircle,"
+ },
+ {
+  "start": 394.5,
+  "end": 396.5,
+  "zh": "而总共的碰撞次数",
+  "en": "andcountingthetotalnumberofcollisions"
+ },
+ {
+  "start": 396.5,
+  "end": 400.0,
+  "zh": "对应了在这些线上的跳跃次数",
+  "en": "kg turnsintocountingthetotalnumberofhopsalongtheselines,"
+ },
+ {
+  "start": 400.0,
+  "end": 402.5,
+  "zh": "不断地在垂直线和斜对角线间轮流切换",
+  "en": "alternatingbetweenvertical anddiagonal."
+ },
+ {
+  "start": 406.5,
+  "end": 407.5,
+  "zh": "不过回到最初的问题",
+  "en": "But our question remains,"
+ },
+ {
+  "start": 407.5,
+  "end": 411.0,
+  "zh": "为什么当滑块质量之比为100的幂时",
+  "en": "whyisitthatwhenthatmassratioisapowerof100,"
+ },
+ {
+  "start": 411.0,
+  "end": 415.0,
+  "zh": "总碰撞次数会是T的前几位数呢？",
+  "en": "thetotalnumberofstepsshowsthedigitsofr?"
+ },
+ {
+  "start": 415.5,
+  "end": 417.5,
+  "zh": "如果你仔细看看这张图",
+  "en": "Well,if you stare at this picture,"
+ },
+ {
+  "start": 417.5,
+  "end": 420.5,
+  "zh": "或许只是或许你会发现",
+  "en": "maybe,just maybe,you'd notice that"
+ },
+ {
+  "start": 420.5,
+  "end": 424.5,
+  "zh": "圆内每两个相邻点之间的弧长是相等的",
+  "en": "all of the arc-lengthsbetween thepoints of thiscircle seemtobeabout the same."
+ },
+ {
+  "start": 425.0,
+  "end": 427.5,
+  "zh": "虽然这结论并非显而易见",
+  "en": "It'snotimmediatelyobviousthatthisshouldbetrue,"
+ },
+ {
+  "start": 427.5,
+  "end": 428.5,
+  "zh": "但如果这是正确的便意味着",
+  "en": "but if it is,it means that"
+ },
+ {
+  "start": 428.5,
+  "end": 432.5,
+  "zh": "只需要计算出一个弧长即可知道",
+  "en": "computingthevalueofonesucharclengthshouldbeenoughtofigureout"
+ },
+ {
+  "start": 432.5,
+  "end": 436.0,
+  "zh": "直到停下来后总共的碰撞次数",
+  "en": "how many total collisions it takes toget us into that end zone."
+ },
+ {
+  "start": 436.5,
+  "end": 440.5,
+  "zh": "解决问题的关键就是圆周角定理：",
+  "en": "Thekeyhere is to use the ever-helpful inscribed angle theorem,"
+ },
+ {
+  "start": 440.5,
+  "end": 446.5,
+  "zh": "当你用圆上三个点P1，P2，P3组成一个角时",
+  "en": "whichsaysthatwheneveryouforminganangleusing three points ona circleP，P2andPlike this,"
+ },
+ {
+  "start": 446.5,
+  "end": 452.5,
+  "zh": "该角将会恰好是P1，圆心，P形成的角的一半",
+  "en": "it will be exactly half of the angleformed byP，the circle's center,and P3-"
+ },
+ {
+  "start": 453.0,
+  "end": 457.5,
+  "zh": "只要P2是除P和P圆弧之外的任意一点",
+  "en": "P2canbeanywhereon this circle,anywhereexceptbetweenPandP3，"
+ },
+ {
+  "start": 457.5,
+  "end": 459.5,
+  "zh": "这个结论就一定是正确的",
+  "en": "andthislovelylittlefactwillbetrue."
+ },
+ {
+  "start": 461.0,
+  "end": 462.5,
+  "zh": "现在我们回到相空间",
+  "en": "So nowlook back at our phase space,"
+ },
+ {
+  "start": 462.5,
+  "end": 466.0,
+  "zh": "并将注意力集中在这三个点上",
+  "en": "and focus specifically on three points like these."
+ },
+ {
+  "start": 466.0,
+  "end": 470.0,
+  "zh": "记不记得第一条竖直线代表着小方块撞到墙壁并反弹",
+  "en": "Remember,thatfirstverticalhop corresponds tothesecond blockbouncingoffthewall,"
+ },
+ {
+  "start": 470.0,
+  "end": 474.5,
+  "zh": "第二条斜率为-V（m/m2）的直线",
+  "en": "and thatsecondhopalongaslopeof-sqrt(m/m2)"
+ },
+ {
+  "start": 474.5,
+  "end": 477.0,
+  "zh": "代表着滑块碰撞的动量始终守恒",
+  "en": "correspondstoamomentum-conservingblockcollision."
+ },
+ {
+  "start": 477.5,
+  "end": 481.5,
+  "zh": "我们现在将这两条直线之间的夹角称作日",
+  "en": "Let'scalltheanglebetweenthismomentumlineandtheverticalθ."
+ },
+ {
+  "start": 482.0,
+  "end": 485.0,
+  "zh": "现在你大概发现利用圆周角定理我们可以得出",
+  "en": "And now maybe you see it, using the inscribed angle theorem,"
+ },
+ {
+  "start": 485.0,
+  "end": 490.0,
+  "zh": "底下两点所形成的弧长将是2日弧度（单位圆上）",
+  "en": "thisarclengthbetweenthosebottompoints,measuredinradians,willbe20."
+ },
+ {
+  "start": 491.0,
+  "end": 494.0,
+  "zh": "注意从圆的上方跳跃到底部的",
+  "en": "And importantly,since the momentum linehas the same slope"
+ },
+ {
+  "start": 494.0,
+  "end": 497.5,
+  "zh": "所有动量斜线的斜率都相等",
+  "en": "forallofthosejumpsfromthetopofthecircletothebottom,"
+ },
+ {
+  "start": 497.5,
+  "end": 502.0,
+  "zh": "因此这些圆弧的长度都是2日",
+  "en": "thesamereasoningmeansthatallofthesearcslengthmustalsobe20."
+ },
+ {
+  "start": 504.0,
+  "end": 508.0,
+  "zh": "对于每次跳跃如果我们放下一条新的弧像这样",
+  "en": "Soforeachhop,if we drop down a new arc,like so,"
+ },
+ {
+  "start": 508.0,
+  "end": 512.0,
+  "zh": "那么在每次的碰撞后圆上就将多一条弧度为2日的圆弧",
+  "en": "thenaftereachcollision,wecoveranother20radiansofthecircle."
+ },
+ {
+  "start": 512.0,
+  "end": 514.5,
+  "zh": "当触碰到了右边的黄色停止区域我们即停止",
+  "en": "2θ Westoponcewe'reinthatendzoneontheright,"
+ },
+ {
+  "start": 514.5,
+  "end": 517.5,
+  "zh": "别忘了停止区域代表着两个方块都向右",
+  "en": "whichremember,corresponds tobothblocks moving totheright,"
+ },
+ {
+  "start": 517.5,
+  "end": 519.0,
+  "zh": "而且小滑块的速度更慢",
+  "en": "with the smaller one going slower."
+ },
+ {
+  "start": 519.5,
+  "end": 521.0,
+  "zh": "不过你也可以换一种想法",
+  "en": "But you can also think of this as"
+ },
+ {
+  "start": 521.0,
+  "end": 527.0,
+  "zh": "如果再加一条2日的圆弧覆盖了原有的圆弧那就停止",
+  "en": "stopping at the point when adding one more arc of 20 would overlap with a previous one."
+ },
+ {
+  "start": 527.5,
+  "end": 528.5,
+  "zh": "换个方式问",
+  "en": "In other words,"
+ },
+ {
+  "start": 528.5,
+  "end": 532.5,
+  "zh": "在覆盖满整个圆的2T弧度前",
+  "en": "howmanytimesdoyouhave toadd20toitselfbefore"
+ },
+ {
+  "start": 532.5,
+  "end": 535.5,
+  "zh": "你可以添加多少个2日弧度？",
+  "en": "itcoversmorethanthewholecircle,morethan2tradians？"
+ },
+ {
+  "start": 536.5,
+  "end": 540.0,
+  "zh": "这个问题的答案将与滑块的碰撞次数相等",
+  "en": "The answer to this would bethesame as the number of collisionsbetweenourblocks."
+ },
+ {
+  "start": 540.5,
+  "end": 543.0,
+  "zh": "或者更简洁地说",
+  "en": "Or, to say the same thing more compactly,"
+ },
+ {
+  "start": 543.0,
+  "end": 547.5,
+  "zh": "在不大于π的情况下日的最大整数倍是多少？",
+  "en": "what's thelargest integermultiple of θ that doesn't surpass π?"
+ },
+ {
+  "start": 548.0,
+  "end": 552.0,
+  "zh": "举个例子如果日等于0.01弧度",
+  "en": "For example, if θ was 0.01 radians,"
+ },
+ {
+  "start": 552.0,
+  "end": 556.5,
+  "zh": "那么只要你的乘数小于314结果就不会大于π",
+  "en": "then multiplying it by as much as 314 would keep you below TT,"
+ },
+ {
+  "start": 556.5,
+  "end": 560.5,
+  "zh": "但假设你乘以315结果将超过π",
+  "en": "but multiplyingby315wouldbringyou overthatvalue."
+ },
+ {
+  "start": 560.5,
+  "end": 563.5,
+  "zh": "所以最大整数倍是314",
+  "en": "So the answer would be 314,"
+ },
+ {
+  "start": 563.5,
+  "end": 570.0,
+  "zh": "也就是说如果滑块的质量之比使得日等于0.01",
+  "en": "meaningifourmassratiowasonesuchthattheangle0inourdiagramwasO.01,"
+ },
+ {
+  "start": 570.0,
+  "end": 573.0,
+  "zh": "那么小方块的碰撞次数将是314次",
+  "en": "thentheblockswould collide314times."
+ },
+ {
+  "start": 575.5,
+  "end": 577.5,
+  "zh": "现在你已经知道我们应该做什么了",
+  "en": "So now,you know what we need to do,"
+ },
+ {
+  "start": 577.5,
+  "end": 580.5,
+  "zh": "那么我们现在来真正地计算日的值",
+  "en": "let'sgo ahead and actually compute thevalue 0,"
+ },
+ {
+  "start": 580.5,
+  "end": 583.0,
+  "zh": "比如说滑块的质量之比是100:1",
+  "en": "say when the mass ratio is 100:1."
+ },
+ {
+  "start": 583.5,
+  "end": 590.5,
+  "zh": "注意这条斜线的斜率的值等于-√（m/m2)",
+  "en": "Remember thisrise-over-run slope of that constant momentum linewas-sqrt(m/m2),"
+ },
+ {
+  "start": 591.5,
+  "end": 593.5,
+  "zh": "代入数据斜率就是-10",
+  "en": "which in this example is -10."
+ },
+ {
+  "start": 594.5,
+  "end": 599.5,
+  "zh": "这就代表着tan（θ）也就是对边除以邻边",
+  "en": "Thatwould mean the tangentof this angle0,opposite over adjacent,"
+ },
+ {
+  "start": 599.5,
+  "end": 605.5,
+  "zh": "将会是横移量除以上升量的相反数在这个例子里是1/10",
+  "en": "is therun overthe negative rise,so to speak,which is 1/10 in this example."
+ },
+ {
+  "start": 606.0,
+  "end": 609.0,
+  "zh": "所以日就等于arctan(1/10)",
+  "en": "So 0 is gonna be the arctan(1/10)."
+ },
+ {
+  "start": 611.5,
+  "end": 613.0,
+  "zh": "一般来说",
+  "en": "Speaking more generally,"
+ },
+ {
+  "start": 613.0,
+  "end": 618.5,
+  "zh": "日是大质量除以小质量的平方根的反正切值",
+  "en": "it'llbetheinversetangentofthesquarerootofthe smallmassoverthesquarerootofthebigmass."
+ },
+ {
+  "start": 619.0,
+  "end": 621.5,
+  "zh": "如果你用计算器计算这些数值",
+  "en": "Ifyou go ahead andplug these into a calculator,"
+ },
+ {
+  "start": 621.5,
+  "end": 625.0,
+  "zh": "你会发现对于很小的质量之比的平方根",
+  "en": "whatyou'llnoticethattheinversetangentofeachsuchsmallvalue"
+ },
+ {
+  "start": 625.0,
+  "end": 627.0,
+  "zh": "它们的反正切值和它们本身非常接近",
+  "en": "isactuallyquiteclosetothevalueitself."
+ },
+ {
+  "start": 627.5,
+  "end": 633.5,
+  "zh": "举个例子arctan(1/100)对应着10000:1的滑块质量比",
+  "en": "For example,arctan(1/100),corresponding to a big mass of 100o0 kilograms,"
+ },
+ {
+  "start": 633.5,
+  "end": 636.5,
+  "zh": "而它非常接近0.01",
+  "en": "is extremely close to 0.01."
+ },
+ {
+  "start": 637.0,
+  "end": 638.5,
+  "zh": "其实这已经相当接近了",
+  "en": "Infact,it's so close that"
+ },
+ {
+  "start": 638.5,
+  "end": 643.0,
+  "zh": "为了解决我们的问题我们不妨把它当成0.01",
+  "en": "forthesakeofour centralquestion,itmightaswellbeO.01."
+ },
+ {
+  "start": 643.5,
+  "end": 645.0,
+  "zh": "我想表达的意思是",
+  "en": "AndwhatI meanbythat is"
+ },
+ {
+  "start": 645.0,
+  "end": 647.0,
+  "zh": "刚刚我们也看到了",
+  "en": "analogous towhatwe saw a moment ago,"
+ },
+ {
+  "start": 647.0,
+  "end": 652.0,
+  "zh": "这个数重复相加314次不会大于π",
+  "en": "adding this to itself as many as 314 times won't surpass TT,"
+ },
+ {
+  "start": 652.0,
+  "end": 654.5,
+  "zh": "但是如果加上315次结果则会大于π",
+  "en": "butthe315thtimewould."
+ },
+ {
+  "start": 655.0,
+  "end": 657.5,
+  "zh": "别忘了我们的目的是",
+  "en": "Andremember,unravelingwhywe're doing all this,"
+ },
+ {
+  "start": 657.5,
+  "end": 662.0,
+  "zh": "通过计算相图上从开始到终止过程的所有跳跃次数",
+  "en": "that'sawayofcountinghowmanyofourjumps onthephasediagramgetsusintotheendzone,"
+ },
+ {
+  "start": 662.5,
+  "end": 668.0,
+  "zh": "从而得到滑块的总碰撞次数",
+  "en": "whichinturn,isawayofcountinghowmanytimestheblockscollide"
+ },
+ {
+  "start": 668.5,
+  "end": 674.5,
+  "zh": "这就是质量之比为10000：1时会发生314次碰撞的原因",
+  "en": "f10000gives314collisions. Sothat,myfriends,iswhy"
+ },
+ {
+  "start": 675.0,
+  "end": 678.0,
+  "zh": "同理当质量之比为1000000:1时",
+  "en": "Likewise,a mass ratio of 1000000 to 1"
+ },
+ {
+  "start": 678.0,
+  "end": 682.0,
+  "zh": "θ的值就是arctan(1/1000)",
+  "en": "will give an angle 0equals arctan(1/1000)."
+ },
+ {
+  "start": 682.0,
+  "end": 686.0,
+  "zh": "这个数值非常接近0.001",
+  "en": "This is extremely close to 0.001."
+ },
+ {
+  "start": 686.0,
+  "end": 687.5,
+  "zh": "类似地如果我们要找出",
+  "en": "And again,if we ask about"
+ },
+ {
+  "start": 687.5,
+  "end": 692.0,
+  "zh": "不大于π情况下日的最大整数倍是多少",
+  "en": "thelargest integermultiple of this angle that doesn't surpass TT,"
+ },
+ {
+  "start": 692.0,
+  "end": 699.0,
+  "zh": "这个角度0可以直接当成0.001因此最大整数倍是3141",
+  "en": "valueof0.001,namely3141. it'sthesameasitwouldbefor"
+ },
+ {
+  "start": 699.5,
+  "end": 705.5,
+  "zh": "T的前四位数字正好就是这么定义的",
+  "en": "Thesearethefirstfourdigitsofπ,becausethat isbydefinitionwhatdigitsofanumbermean."
+ },
+ {
+  "start": 706.0,
+  "end": 712.0,
+  "zh": "这也解释了为什么质量之比为1000000：1时 会碰撞3141次",
+  "en": "This explains why when the mass ratio is10oooo0,the number of collisions is 3141."
+ },
+ {
+  "start": 717.0,
+  "end": 719.5,
+  "zh": "你也许会发现这些过程都依赖一个前提：",
+  "en": "Youmight notice that allof thisrelies onthehope that"
+ },
+ {
+  "start": 719.5,
+  "end": 724.0,
+  "zh": "对于一个很小的值来说它的反正切值会跟它本身足够接近",
+  "en": "theinversetanofasmallvalueissufficientlyclosetothevalueitself,"
+ },
+ {
+  "start": 724.0,
+  "end": 729.0,
+  "zh": "换句话说一个微小的数的正切值约等于它本身",
+  "en": "whichisanotherwayofsayingthatthetangentof asmallvalueisapproximatelythatvalueitself."
+ },
+ {
+  "start": 729.5,
+  "end": 732.0,
+  "zh": "这有一个非常直观的原因",
+  "en": "Intuitively,there's areally nice reason this is true."
+ },
+ {
+  "start": 732.5,
+  "end": 734.0,
+  "zh": "在单位圆中",
+  "en": "If you look at a unit circle,"
+ },
+ {
+  "start": 734.0,
+  "end": 739.5,
+  "zh": "一个角的正切值等于这个小三角形的高除以它的底",
+  "en": "thetangentof anygivenangleistheheightofthis littletriangleI'vedrawndividedbyitswidth."
+ },
+ {
+  "start": 740.0,
+  "end": 742.0,
+  "zh": "当这个角非常小时",
+  "en": "And when that angle is really small,"
+ },
+ {
+  "start": 742.0,
+  "end": 745.5,
+  "zh": "底的长度基本上就是1也就是单位圆的半径",
+  "en": "thewidth isbasically1,the radiusof yourcircle,"
+ },
+ {
+  "start": 745.5,
+  "end": 749.5,
+  "zh": "而三角形的高基本上就是圆弧的长度",
+  "en": "andtheheightisbasicallythesameasthearclengthalongthatcircle,"
+ },
+ {
+  "start": 749.5,
+  "end": 752.0,
+  "zh": "根据定义这段弧长就是日",
+  "en": "and by definition that arclength is 0."
+ },
+ {
+  "start": 752.5,
+  "end": 754.0,
+  "zh": "更准确地说",
+  "en": "To be more precise about it,"
+ },
+ {
+  "start": 754.0,
+  "end": 757.5,
+  "zh": "tan（θ）的泰勒级数展开式告诉我们",
+  "en": "theTaylorseries expansionof tan(e)showsthat"
+ },
+ {
+  "start": 757.5,
+  "end": 761.0,
+  "zh": "这种近似方法只有立方级的误差",
+  "en": "thisapproximationwill haveonlya cubic error term."
+ },
+ {
+  "start": 761.0,
+  "end": 768.5,
+  "zh": "例如tan（1/100）和1/100的差是1/1000000数量级的",
+  "en": "Sofor example,tan(1/100)differsfrom1/100by somethingon the orderof1/1000000."
+ },
+ {
+  "start": 769.0,
+  "end": 772.5,
+  "zh": "所以当我们在计算该角度的跳跃数时",
+  "en": "So evenifwewere toconsider314stepswith this angle,"
+ },
+ {
+  "start": 772.5,
+  "end": 780.0,
+  "zh": "arctan（1/100）与1/100之间误差的量级太小了",
+  "en": "θ=arctan(1/100) theerrorbetweentheactualvalueofarctan(1/1o0)andtheapproximationof0.01,"
+ },
+ {
+  "start": 780.0,
+  "end": 783.5,
+  "zh": "它还不足以大到凑成一个整数",
+  "en": "θ=arctan(1/100) it's justwon't have a chance toaccumulatehigh enough tobebig as aninteger."
+ },
+ {
+  "start": 783.5,
+  "end": 785.0,
+  "zh": "",
+  "en": "0=arctan(1/100)"
+ },
+ {
+  "start": 785.0,
+  "end": 787.5,
+  "zh": "好的我们现在来总结一下",
+  "en": "So, let's zoom out and sum up:"
+ },
+ {
+  "start": 787.5,
+  "end": 788.5,
+  "zh": "当滑块碰撞的时候",
+  "en": "When blocks collide,"
+ },
+ {
+  "start": 788.5,
+  "end": 792.5,
+  "zh": "你可以在速度的相图的圆上画一条直线",
+  "en": "youcanfigureouthowtheirvelocitiesby slicinga linethrough a circle"
+ },
+ {
+  "start": 792.5,
+  "end": 795.0,
+  "zh": "来了解速度的变化情况",
+  "en": "inavelocityphase diagram,"
+ },
+ {
+  "start": 795.0,
+  "end": 798.0,
+  "zh": "而图中的圆和直线都代表着一个守恒定律",
+  "en": "whereeachthesecurvesrepresentsaconservationlaw."
+ },
+ {
+  "start": 798.0,
+  "end": 800.5,
+  "zh": "尤其是圆所对应的能量守恒定律",
+  "en": "Most notably，theconservationof energy"
+ },
+ {
+  "start": 800.5,
+  "end": 805.5,
+  "zh": "解释了为什么碰撞次数最终会跟T有关系",
+  "en": "iswhatplantsthatcircularseedthatultimatelyblossoms intotheTrthatwefindinthefinalcount."
+ },
+ {
+  "start": 805.5,
+  "end": 809.0,
+  "zh": "更明确来说根据圆周角定理",
+  "en": "Specifically,dueto someinscribed anglegeometry，"
+ },
+ {
+  "start": 809.0,
+  "end": 812.5,
+  "zh": "圆上的点是均匀分布的",
+  "en": "thepoints thatwehit of the circle arespaced out evenly,"
+ },
+ {
+  "start": 812.5,
+  "end": 815.0,
+  "zh": "相邻两点的间距都为2日",
+  "en": "separatedby an angle thatwewere calling20."
+ },
+ {
+  "start": 815.5,
+  "end": 819.0,
+  "zh": "因此我们计算碰撞次数的问题就可以转换为",
+  "en": "Thisletsusrephrasethequestionofcountingcollisionsasinstead"
+ },
+ {
+  "start": 819.0,
+  "end": 824.5,
+  "zh": "计算最多可以重复加多少次2日使得和不超过2π",
+  "en": "askinghowmany timesmustweadd20toitselfbeforeit surpasses2tr."
+ },
+ {
+  "start": 825.0,
+  "end": 828.0,
+  "zh": "如果0恰好是类似于0.001这样的数",
+  "en": "Ifθlookslikesomethinglike0.o01,"
+ },
+ {
+  "start": 828.0,
+  "end": 831.5,
+  "zh": "那么该问题的答案将与T的前几位数字完全相同",
+  "en": "theanswertothatquestionhasthesamefirstdigitsasT."
+ },
+ {
+  "start": 832.0,
+  "end": 834.5,
+  "zh": "而当质量之比是100的n次方时",
+  "en": "And when the mass ratiois some power of100,"
+ },
+ {
+  "start": 834.5,
+  "end": 839.0,
+  "zh": "因为当x非常小时arctan(x)和x之间的差别足够小",
+  "en": "because arctan(x) is so well approximated by x for small values,"
+ },
+ {
+  "start": 839.0,
+  "end": 841.5,
+  "zh": "使得θ=arctan（x）可以用x良好近似",
+  "en": "θissufficientlyclose tothisvalue that"
+ },
+ {
+  "start": 841.5,
+  "end": 843.0,
+  "zh": "并且不会对最终答案产生影响",
+  "en": "itgivesthesamefinalcount."
+ },
+ {
+  "start": 844.0,
+  "end": 846.5,
+  "zh": "我想要再次强调相空间的应用",
+  "en": "I'llemphasizes again what thisphase space allowed us to do,"
+ },
+ {
+  "start": 846.5,
+  "end": 850.0,
+  "zh": "如我之前所说的相空间在各种数学领域都非常有用",
+  "en": "alessonusefulforallsortsofmath, becauseasIsaid,thisisa"
+ },
+ {
+  "start": 850.0,
+  "end": 854.5,
+  "zh": "比如微分方程混沌理论以及其它动力学",
+  "en": "likedifferentialequations,chaostheory，andotherflavorsofdynamics:"
+ },
+ {
+  "start": 854.5,
+  "end": 860.0,
+  "zh": "通过把系统的状态转换为抽象空间的一个点",
+  "en": "Byrepresentingtherelevantstateofyour systemasasinglepoint in an abstractspace,"
+ },
+ {
+  "start": 860.0,
+  "end": 863.5,
+  "zh": "它能帮助你将动力学问题转换为几何问题",
+  "en": "itletsyoutranslateproblemsofdynamicsintoproblemsofgeometry."
+ },
+ {
+  "start": 864.0,
+  "end": 865.0,
+  "zh": "我重申这些的原因是",
+  "en": "Irepeatmyselfbecause"
+ },
+ {
+  "start": 865.0,
+  "end": 866.5,
+  "zh": "我不只想让你记住",
+  "en": "Idon't wantyou to come away"
+ },
+ {
+  "start": 866.5,
+  "end": 870.0,
+  "zh": "为什么T会出现在令人意想不到的地方",
+  "en": "justrememberinganeatpuzzlewhereshowsupunexpectedly,"
+ },
+ {
+  "start": 870.0,
+  "end": 871.0,
+  "zh": "而是希望你记住",
+  "en": "Iwantyoutoremember"
+ },
+ {
+  "start": 871.0,
+  "end": 875.5,
+  "zh": "这个惊喜的背后隐藏着更深刻的数学联系",
+  "en": "thissurprise appearance asa distilledremnantof thedeeperrelationship atplay."
+ },
+ {
+  "start": 876.0,
+  "end": 880.0,
+  "zh": "但如果你对这个解答感到满足的话那就不应该了",
+  "en": "Andifthissolutionleavesyoufeelingsatisfied,itshouldn't."
+ },
+ {
+  "start": 880.0,
+  "end": 881.5,
+  "zh": "因为还有另外一种解法",
+  "en": "Because thereis anotherperspective,"
+ },
+ {
+  "start": 881.5,
+  "end": 883.5,
+  "zh": "比这种解法更聪明更漂亮",
+  "en": "more clever and pretty than this one,"
+ },
+ {
+  "start": 883.5,
+  "end": 886.5,
+  "zh": "这种解法是Galperin在他的论文中提到的",
+  "en": "dueto Galperin inhis originalpaper on thisphenomenon,"
+ },
+ {
+  "start": 886.5,
+  "end": 893.5,
+  "zh": "竟然把方块的移动与光束在两面镜子间的反射联系了起来",
+  "en": "whichinvitesustodrawastrikingparallelbetweenthedynamicsoftheseblocks,"
+ },
+ {
+  "start": 893.5,
+  "end": 896.0,
+  "zh": "相信我我把这个话题最有趣的部分留到了最后",
+  "en": "Trustme,I've saved thebest for last onthis topic,"
+ },
+ {
+  "start": 896.0,
+  "end": 898.0,
+  "zh": "所以我们下一期视频中再见",
+  "en": "soI hope to see you again in the next video."
+ },
+ {
+  "start": 898.0,
+  "end": 898.5,
+  "zh": "",
+  "en": "haughnessy Roobie esai www.patreon.com/3blue1brown TacohMaonuson Iordan Scoloc ClnE70"
+ },
+ {
+  "start": 898.5,
+  "end": 899.0,
+  "zh": "",
+  "en": "Solara570 Jacob Tagnuson nrdanScales www.patreon.com/3blue1brown Peter Mcinernev Ionathan Wilson"
+ },
+ {
+  "start": 899.0,
+  "end": 899.5,
+  "zh": "",
+  "en": "lstviewmaths ilson Jonat lan www.patreon.com/3blue1brown Burt Humhuro Dave Nicnonski DovD"
+ },
+ {
+  "start": 899.5,
+  "end": 900.0,
+  "zh": "",
+  "en": "DaveB onsKl www.patreon.com/3blue1brown Matt Lanoford MathewBramson ZochCordwall"
+ },
+ {
+  "start": 900.0,
+  "end": 900.5,
+  "zh": "",
+  "en": "Bramson Zach Cardwell www.patreon.com/3blue1brown Ryan Williams Omar Zrien BorieVoselinovich"
+ },
+ {
+  "start": 900.5,
+  "end": 901.0,
+  "zh": "",
+  "en": "Boris eselinovich Omar Zrien www.patreon.com/3blue1brown Eaglle Jason Hise Michaol Hardol"
+ },
+ {
+  "start": 901.0,
+  "end": 901.5,
+  "zh": "",
+  "en": "Hardel Eaglle ason Michael www.patreon.com/3blue1brown Ripta Pasav Kanstnv Dehiswas Ikas -krtek.net- Novv"
+ },
+ {
+  "start": 901.5,
+  "end": 902.0,
+  "zh": "",
+  "en": "Lukas www.patreon.com/3blue1brown Antonio.Juarez Arthur Zey SongGao"
+ },
+ {
+  "start": 902.0,
+  "end": 902.5,
+  "zh": "",
+  "en": "Gao www.patreon.com/3blue1brown .Jeff Linse Clark Gaebel Manricio Collares"
+ },
+ {
+  "start": 902.5,
+  "end": 903.0,
+  "zh": "",
+  "en": "llares vaur www.patreon.com/3blue1brown MichaelFaust Rish Kundalia NeroIi"
+ },
+ {
+  "start": 903.0,
+  "end": 903.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Evan Phillips Nathan .Jessrun Xavier Bernard"
+ },
+ {
+  "start": 903.5,
+  "end": 904.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown HalHildebrand .JeffStraathof David Clark"
+ },
+ {
+  "start": 904.0,
+  "end": 904.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Eryq Ouithaqueue Luc Ritchie Britt Selvitelle"
+ },
+ {
+  "start": 904.5,
+  "end": 905.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown FedericoLebron LudwigSchubert Kanan Gill"
+ },
+ {
+  "start": 905.0,
+  "end": 905.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown RoyLarson Mrton Vaitkus JosephKelly"
+ },
+ {
+  "start": 905.5,
+  "end": 906.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown JanPijpers Soekul Artlanuzzi"
+ },
+ {
+  "start": 906.0,
+  "end": 906.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Linh Tran ValeriySkobelev Graham"
+ },
+ {
+  "start": 906.5,
+  "end": 907.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown MagnusDahlstrm StevieMetke Adrian Robinson"
+ },
+ {
+  "start": 907.0,
+  "end": 907.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Yana Chernobilsky Florian Chudigiewitsch JuanBenet"
+ },
+ {
+  "start": 907.5,
+  "end": 908.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Ali Yahya VasslPhilippov JohnVWertheim"
+ },
+ {
+  "start": 908.0,
+  "end": 908.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Chris Connett UwuuCapbell-moore Magister Mugit"
+ },
+ {
+  "start": 908.5,
+  "end": 909.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown. Joseph John Cox DawgerDai MattRoveto"
+ },
+ {
+  "start": 909.0,
+  "end": 909.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown.. Ted Suzman Christian Kaiser"
+ },
+ {
+  "start": 909.5,
+  "end": 910.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown. Jonathan Eppele JameelSyed"
+ },
+ {
+  "start": 910.0,
+  "end": 910.5,
+  "zh": "",
+  "en": "L0j1k Yu Jun"
+ },
+ {
+  "start": 910.5,
+  "end": 911.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown.t Magnus Lysfjord prowertTeed Sindre Reino Trosterud"
+ },
+ {
+  "start": 911.0,
+  "end": 911.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown Giovanni Filippi David Gow Cnaprowboutherland"
+ },
+ {
+  "start": 911.5,
+  "end": 912.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown JEduardoPerez Lukas Biewald"
+ },
+ {
+  "start": 912.0,
+  "end": 912.5,
+  "zh": "",
+  "en": "YawEtse Scott Walter,Ph.d."
+ },
+ {
+  "start": 912.5,
+  "end": 913.0,
+  "zh": "",
+  "en": "www.patreon.com/3bluelbrownAtallah Awoo Alexis Olson"
+ },
+ {
+  "start": 913.0,
+  "end": 913.5,
+  "zh": "",
+  "en": "Matthew Cocke Mustafa Mahdi"
+ },
+ {
+  "start": 913.5,
+  "end": 914.0,
+  "zh": "",
+  "en": "James Hughes John Griffith"
+ },
+ {
+  "start": 914.0,
+  "end": 914.5,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown.J Ankalagon Richard Barthel"
+ },
+ {
+  "start": 914.5,
+  "end": 915.0,
+  "zh": "",
+  "en": "www.patreon.com/3bluelbrown.Comish Yinyangbalance.asia Mathias Jansson"
+ },
+ {
+  "start": 915.0,
+  "end": 916.0,
+  "zh": "",
+  "en": "www.patreon.com/3blue1brown"
+ }
+]

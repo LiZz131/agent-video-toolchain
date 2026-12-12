@@ -1,0 +1,31 @@
+{
+ "id": "3b1b_pi",
+ "creator": "3b1b",
+ "duration_s": 915.6,
+ "speech_ratio": 0.895,
+ "words_per_min": 196.0,
+ "subtitle_lines": 291,
+ "shots": 30,
+ "cuts_per_min": 1.9,
+ "shot_len_median_s": 12.75,
+ "shot_len_mean_s": 30.52,
+ "shot_len_p90_s": 83.91,
+ "motion_mean": 3.07,
+ "motion_static_share": 0.577,
+ "motion_high_share": 0.032,
+ "screen_text_frames_share": 0.986,
+ "big_text_frames_share": 0.11,
+ "palette_top3": [
+  "#000000",
+  "#252723",
+  "#121210"
+ ],
+ "dark_share": 0.861,
+ "danmaku_total": 518,
+ "danmaku_cv": 0.401,
+ "danmaku_first_minute_share": 0.089,
+ "loudness_mean_db": -28.5,
+ "loudness_range_db": 7.7,
+ "keyframes": 73,
+ "contact_sheets": 7
+}

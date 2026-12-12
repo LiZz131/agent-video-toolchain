@@ -1,0 +1,199 @@
+[00:03] Last video I left you with a puzzle. The setup involves two sliding blocks in a perfectly
+[00:08] idealized world where there's no friction and all collisions are perfectly elastic,
+[00:12] meaning no energy is lost. One block is sent towards another smaller one, which starts off
+[00:18] stationary and there's a wall behind it, so that the smaller block bounces back and forth until it
+[00:23] redirects the big block's momentum enough to fully turn around, sailing away from the wall.
+[00:28] If that first block has a mass which is a power of 100 times the mass of the second,
+[00:33] for example, a million times as much, an insanely surprising fact popped out.
+[00:37] The total number of collisions, including those between the second mass and the wall,
+[00:41] has the same starting digits as pi. In this example, that's 3,141 collisions.
+[00:48] If that first block was a trillion times the mass, it would be 3,141,592 collisions before
+[00:55] this happens, almost all of which happen in one huge, unrealistic burst.
+[00:59] And speaking of unexpectedly big bursts, in the short time since that video went
+[01:03] out lots of people have been sharing solutions and attempts and simulations
+[01:07] which is awesome. So why does this happen? Why should pi show up in such an
+[01:13] unexpected place and in such an unexpected manner? Foremost this is a
+[01:17] lesson about using phase space, also commonly called configuration space, to
+[01:21] solve problems. So rest assured that you're not just learning about some
+[01:24] esoteric algorithm for pi, this tactic here is core to many other fields, and it's a useful
+[01:30] tool to keep in your belt. To start, when one block hits another, how do you figure out the
+[01:35] velocity of each one after the collision? The key is to use the conservation of energy together with
+[01:40] the conservation of momentum. Let's go ahead and call their masses m1 and m2, and their velocities
+[01:47] v1 and v2, which will be the variables changing throughout the process. At any given point,
+[01:53] the total kinetic energy is 1 half m1 times v1 squared plus 1 half m2 times v2 squared.
+[02:00] So even though v1 and v2 will be changing as the blocks get bumped around, the value of this expression must remain constant.
+[02:09] The total momentum of the two blocks is m1 times v1 plus m2 times v2.
+[02:15] This also has to remain constant when the blocks hit each other,
+[02:18] but it can change as the second block bounces off the wall.
+[02:22] In reality the second block would transfer its momentum to the wall during this collision,
+[02:26] and again we're being idealistic, say thinking of that wall as having infinite mass,
+[02:30] so such a momentum transfer won't actually move the wall.
+[02:34] So here we have two equations and two unknowns. To put these to use, try drawing a picture to
+[02:40] represent the equations. You might start by focusing on the energy equation. Since v1 and
+[02:45] v2 are changing, maybe you think to represent the equation on a coordinate plane where x is equal to
+[02:51] v1 and y is equal to v2. So individual points on this plane encode the pair of velocities of
+[02:58] our block. In that case the energy equation represents an ellipse where each point of this
+[03:03] ellipse gives you a pair of velocities all of which correspond to the same total kinetic energy.
+[03:09] In fact let's actually change our coordinates a little bit to make this into a perfect circle
+[03:13] since we know that we're on a hunt for pi. Instead of having the x-coordinate represent v1
+[03:18] v1, let it be the square root of m1 times v1, which for this example shown stretches
+[03:24] the figure in the x direction by the square root of 10.
+[03:26] Likewise have the y coordinate represent square root of m2 times v2.
+[03:31] That way, when you look at the conservation of energy equation, what it's saying is
+[03:35] 1 half equals some constant.
+[03:40] Which is the equation for a circle.
+[03:42] Which specific circle depends on the total energy, but that actually doesn't matter
+[03:46] for our problem.
+[03:46] problem.
+[03:47] At the beginning, when the first block is sliding to the left and the second one is
+[03:50] stationary, we're at the leftmost point on the circle, right?
+[03:54] Where the x-coordinate is negative and the y-coordinate is zero.
+[03:58] What about right after the collision?
+[04:00] How do we know what happens?
+[04:01] Conservation of energy tells us that we must jump to some other point of the circle, but
+[04:05] which one?
+[04:06] Well, use the conservation of momentum!
+[04:09] This tells us that before and after the collision, the value of m1 times v1 plus m2 times v2
+[04:15] must stay constant. In our rescaled coordinates that looks like saying
+[04:19] square root of m1 times x plus square root of m2 times y equals some constant.
+[04:25] And that's the equation for a line, specifically a line with a slope of
+[04:29] negative square root of m1 over m2. You might ask which specific line and that
+[04:35] depends on what the constant momentum is, but we know that it must pass through
+[04:39] our first point and that locks us into one choice. So just to be clear about
+[04:44] what all this is saying, all other pairs of velocities which would give the same momentum
+[04:48] live on this line, in just the same way that all other pairs of velocities that give the same
+[04:52] energy live on this circle. So notice this gives us one and only one other point that we could jump
+[04:58] to, and it should make sense that it's something where the x-coordinate gets a little less negative
+[05:03] and the y-coordinate becomes negative since that corresponds to the big block slowing down a little
+[05:08] while the little block zooms off towards the wall. From here it's quite fun to see how things play
+[05:13] play out.
+[05:13] When the second block bounces off the wall, its speed stays the same, but it goes from
+[05:18] negative to positive, right?
+[05:22] So in this diagram, that corresponds to reflecting about the x-axis, since the y-coordinate gets
+[05:27] multiplied by negative 1.
+[05:29] Then once more, the next collision corresponds to a jump along a line with slope negative
+[05:34] square root of m1 over m2, since staying on such a line is what conservation of momentum
+[05:39] looks like in this diagram.
+[05:41] diagram, and from here you can fill in the rest for how the block collisions correspond
+[05:45] to hopping around the circle in our picture, where we keep going like this until the velocity
+[05:50] of that smaller block is both positive and smaller than the velocity of the big one,
+[05:55] meaning they'll never touch again.
+[05:57] That corresponds to this triangular region in the upper right of the diagram, so in our
+[06:02] process we keep bouncing until we land in that region.
+[06:07] What we've drawn here is called a phase diagram, which is a simple but powerful idea
+[06:12] in math where you encode the state of some system, in this case the velocities
+[06:16] of our sliding blocks, as a single point in some abstract space. What's powerful
+[06:21] here is that it turns questions about dynamics into questions about geometry.
+[06:25] In this case the dynamical idea of all possible pairs of velocities that
+[06:30] conserve energy corresponds to the geometric idea of a circle, and counting
+[06:34] the total number of collisions turns into counting the total number of hops
+[06:38] drops along these lines, alternating between vertical and diagonal.
+[06:45] But our question remains, why is it that when that mass ratio is a power of 100, the total
+[06:51] number of steps shows the digits of pi?
+[06:55] Well, if you stare at this picture, maybe, just maybe, you'd notice that all of the
+[07:00] arc lengths between the points on this circle seem to be about the same.
+[07:04] It's not immediately obvious that this should be true, but if it is, it means that computing
+[07:08] Computing the value of one such arc length should be enough to figure out how many total
+[07:12] collisions it takes to get us into that end zone.
+[07:16] The key here is to use the ever-helpful inscribed angle theorem, which says that whenever you're
+[07:21] forming an angle using three points on a circle, P1, P2, and P3, like this, it will be exactly
+[07:27] half of the angle formed by P1, the circle's center, and P3.
+[07:32] P2 can be anywhere on this circle, anywhere except between P1 and P3, and this lovely
+[07:37] lovely little fact will be true.
+[07:40] So now look back at our phase space, and focus specifically on three points like these.
+[07:45] Remember that first vertical hop corresponds to the second block bouncing off the wall,
+[07:49] and that second hop, along a slope of negative square root of m1 over m2, corresponds to
+[07:54] a momentum-conserving block collision.
+[07:57] Let's call the angle between this momentum line and the vertical line theta.
+[08:01] And now maybe you see it, using the inscribed angle theorem, this arc length between those
+[08:06] two bottom points, measured in radians, will be 2 theta. And importantly, since the momentum line
+[08:12] has the same slope for all of those jumps from the top of the circle to the bottom,
+[08:16] the same reasoning means that all of these arc lengths must also be 2 theta. So for each hop,
+[08:24] if we drop down a new arc like so, then after each collision we cover another 2 theta radians
+[08:30] of the circle. We stop once we're in that end zone on the right, which remember corresponds
+[08:35] responds to both blocks moving to the right with the smaller one going slower.
+[08:38] But you can also think of this as stopping at the point when adding one more arc of 2
+[08:44] theta would overlap with the previous one.
+[08:47] In other words, how many times do you have to add 2 theta to itself before it covers
+[08:52] more than the whole circle, more than 2 pi radians?
+[08:55] The answer to this will be the same as the number of collisions between our blocks.
+[08:59] Or, to say the same thing more compactly, what's the largest integer multiple of theta
+[09:05] that doesn't surpass pi?
+[09:07] For example, if theta was 0.01 radians, then multiplying it by as much as 314 would keep
+[09:15] you below pi, but multiplying by 315 would bring you over that value.
+[09:20] So the answer would be 314, meaning if our mass ratio was one such that the angle theta
+[09:26] theta in our diagram was 0.01, then the blocks would collide 314 times.
+[09:34] So now you know what we need to do, let's go ahead and actually compute the value theta,
+[09:39] say when the mass ratio is 100 to 1.
+[09:42] Remember this rise over run slope of that constant momentum line was the negative square
+[09:48] root of m1 over m2, which in this example is negative 10.
+[09:54] That would mean that the tangent of this angle theta, opposite over adjacent, is the run
+[10:00] over the negative rise, so to speak, which is 1 divided by 10 in this example.
+[10:05] So theta is going to be the arctan of 1 tenth.
+[10:11] Speaking more generally, it'll be the inverse tangent of the square root of the small mass
+[10:16] over the square root of the big mass.
+[10:18] If you go ahead and plug these into a calculator, what you'd notice is that the inverse tangent
+[10:23] tangent of such a small value is actually quite close to the value itself. For example,
+[10:27] arc tan of 1 over 100, corresponding to a big mass of 10,000 kilograms, is extremely
+[10:34] close to 0.01. In fact, it's so close that for the sake of our central question, it might
+[10:40] as well be 0.01. And what I mean by that is, analogous to what we saw a moment ago, adding
+[10:46] Adding this to itself as many as 314 times won't surpass pi, but the 315th time would.
+[10:54] And remember, unraveling why we're doing all this, that's a way of counting how many
+[10:58] jumps on the phase diagram gets us into the end zone, which in turn is a way of counting
+[11:03] how many times the blocks collide until they're sailing off never to touch again.
+[11:08] So that, my friends, is why a mass ratio of 10,000 gives 314 collisions.
+[11:13] collisions.
+[11:14] Likewise, a mass ratio of a million to one will give an angle theta equals the inverse
+[11:19] tangent of 1 over 1000.
+[11:21] This is extremely close to 0.001, and again, if we ask about the largest integer multiple
+[11:28] of this angle that doesn't surpass pi, it's the same as it would be for a precise value
+[11:34] of 0.001, namely 3141.
+[11:38] These are the first four digits of pi because that is, by definition, what digits of a number
+[11:44] mean.
+[11:45] This explains why when the mass ratio is a million, the number of collisions is 3141.
+[11:56] And you might notice that all of this relies on the hope that the inverse tangent of a
+[12:00] small value is sufficiently close to the value itself, which is another way of saying that
+[12:05] the tangent of a small value is approximately that value itself.
+[12:09] Intuitively, there's a really nice reason this is true.
+[12:11] If you look at a unit circle, the tangent of any given angle is the height of this little
+[12:16] triangle I've drawn, divided by its width.
+[12:19] And when that angle is really small, the width is basically 1, the radius of your circle,
+[12:24] and the height is basically the same as the arc length along that circle.
+[12:29] And by definition, that arc length is theta.
+[12:32] To be more precise about it, the Taylor series expansion of tangent of theta shows that this
+[12:37] approximation will have only a cubic error term.
+[12:40] So for example, the tangent of 1 100th differs from 1 100th itself by something on the order of
+[12:46] 1 1 millionth. So even if we were to consider 314 steps with this angle, the error between the
+[12:53] actual value of arctan 1 over 100 and the approximation of 0.01, it just won't have a
+[13:00] chance to accumulate high enough to be as big as an integer. So let's zoom out and sum up. When
+[13:07] When blocks collide, you can figure out their new velocities by slicing a line through a
+[13:11] circle in a velocity phase diagram, where each of these curves represents a conservation
+[13:16] law.
+[13:17] Most notably, the conservation of energy is what plants that circular seed that ultimately
+[13:22] blossoms into the pie that we find in the final count.
+[13:25] Specifically, due to some inscribed angle geometry, the points that we hit of this circle
+[13:30] are spaced out evenly, separated by an angle that we were calling 2 theta.
+[13:34] theta.
+[13:34] This lets us rephrase the question of counting collisions, as instead asking how many times
+[13:40] must we add 2 theta to itself before it surpasses 2 pi?
+[13:44] If theta looks something like 0.001, the answer to that question has the same first digits
+[13:50] as pi, and when the mass ratio is some power of 100, because arctan is so well approximated
+[13:56] by x for small values, theta is sufficiently close to this value that it gives the same
+[14:01] final count.
+[14:03] I'll emphasize again what this phase space allowed us to do, because as I said this is
+[14:07] a lesson useful for all sorts of math like differential equations and chaos theory and
+[14:12] other flavors of dynamics. By representing the relevant state of your system as a single point
+[14:17] in an abstract space, it lets you translate problems of dynamics into problems of geometry.
+[14:23] I repeat myself because I don't want you to come away just remembering a neat puzzle where pi shows
+[14:28] shows up unexpectedly.
+[14:29] I want you to remember this surprise appearance
+[14:31] as a distilled remnant of the deeper relationship at play.
+[14:35] And if this solution leaves you feeling satisfied,
+[14:38] it shouldn't, because there is another perspective,
+[14:41] more clever and pretty than this one,
+[14:43] due to Galperin in his original paper on this phenomenon,
+[14:46] which invites us to draw a striking parallel
+[14:48] between the dynamics of these blocks
+[14:49] and that of a beam of light bouncing between two mirrors.
+[14:53] Trust me, I've saved the best for last on this topic,
+[14:55] so I hope to see you again in the next video.
